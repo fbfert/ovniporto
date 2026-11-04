@@ -1,6 +1,6 @@
-import { render, screen } from '@testing-library/react';
+import { cleanup, render, screen } from '@testing-library/react';
 import type { ReactNode } from 'react';
-import { describe, expect, it, vi } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { t } from '@/i18n/pt-BR';
 import { Footer } from './Footer';
 
@@ -15,6 +15,8 @@ vi.mock('@inertiajs/react', () => ({
     }),
 }));
 
+afterEach(cleanup);
+
 describe('Footer', () => {
     it('places the future runway in the Pedras Brancas locality', () => {
         render(<Footer />);
@@ -26,5 +28,16 @@ describe('Footer', () => {
     it('uses the same locality on the cover of /o-lugar', () => {
         expect(t.placePage.eyebrow).toBe('Na Localidade Pedras Brancas');
         expect(JSON.stringify(t)).not.toMatch(/Vila das Pedras/);
+    });
+});
+
+describe('Footer game link', () => {
+    it('opens the game outside the site, in a new tab', () => {
+        render(<Footer />);
+
+        const link = screen.getByRole('link', { name: new RegExp(`^${t.nav.game}`) });
+        expect(link.getAttribute('href')).toBe('https://ovniporto.xiax.com.br/');
+        expect(link.getAttribute('target')).toBe('_blank');
+        expect(link.getAttribute('rel')).toBe('noopener noreferrer');
     });
 });

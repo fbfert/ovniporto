@@ -1,4 +1,3 @@
-import { Link } from '@inertiajs/react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useRef } from 'react';
 import { Starfield } from '@/Components/Scene/Starfield';
@@ -8,6 +7,7 @@ import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { t } from '@/i18n/pt-BR';
 import { ease } from '@/lib/motion';
 import { useCommunityChannels } from './community';
+import { NavLink } from './NavLink';
 import { JOIN_HREF, allLinks } from './nav';
 
 /** Origin of the circular reveal: the menu button (top-right of the pill). */
@@ -67,13 +67,11 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                                 animate={{ opacity: 1, transform: 'translateY(0px)' }}
                                 transition={{ delay: 0.12 + i * 0.04, duration: 0.4, ease: ease.snap }}
                             >
-                                <Link
-                                    href={link.href}
+                                <NavLink
+                                    link={link}
                                     onClick={onClose}
                                     className="block py-2 font-display text-[clamp(1.35rem,6vw,2rem)] leading-tight font-bold tracking-[0.04em] uppercase active:text-beam"
-                                >
-                                    {link.label}
-                                </Link>
+                                />
                             </motion.li>
                         ))}
                     </ul>

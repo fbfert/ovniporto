@@ -8,6 +8,7 @@ import { CartButton } from '@/Components/Store/CartDrawer';
 import { t } from '@/i18n/pt-BR';
 import { duration, ease } from '@/lib/motion';
 import { MobileMenu } from './MobileMenu';
+import { NavLink } from './NavLink';
 import { primaryLinks } from './nav';
 
 /**
@@ -75,17 +76,16 @@ export function Header() {
                     <ul className="hidden items-center gap-0.5 xl:flex">
                         {primaryLinks.map((link) => (
                             <li key={link.href}>
-                                <Link
-                                    href={link.href}
+                                <NavLink
+                                    link={link}
                                     prefetch
                                     className="group relative inline-flex h-11 items-center rounded-full px-3 text-[0.92rem] font-medium"
                                 >
-                                    {link.label}
                                     <span
                                         aria-hidden
                                         className="absolute inset-x-3 bottom-2.5 h-px origin-left scale-x-0 bg-current transition-transform duration-300 ease-snap group-hover:scale-x-100"
                                     />
-                                </Link>
+                                </NavLink>
                             </li>
                         ))}
                     </ul>

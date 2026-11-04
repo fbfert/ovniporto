@@ -6,6 +6,7 @@ import { Eyebrow } from '@/Components/Ui/Typography';
 import { t } from '@/i18n/pt-BR';
 import { useCommunityChannels } from './community';
 import { allLinks } from './nav';
+import { NavLink } from './NavLink';
 
 const MAP_URL = 'https://www.openstreetmap.org/?mlat=-27.85495&mlon=-50.21841#map=14/-27.85495/-50.21841';
 
@@ -43,12 +44,10 @@ export function Footer() {
                         <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-1 md:grid-cols-1">
                             {allLinks.map((link) => (
                                 <li key={link.href}>
-                                    <Link
-                                        href={link.href}
+                                    <NavLink
+                                        link={link}
                                         className="inline-flex min-h-9 items-center text-moonlight/85 hover:text-beam-glow"
-                                    >
-                                        {link.label}
-                                    </Link>
+                                    />
                                 </li>
                             ))}
                         </ul>

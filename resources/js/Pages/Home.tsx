@@ -2,6 +2,7 @@ import { usePage } from '@inertiajs/react';
 import type { ReactNode } from 'react';
 import { AbductionHero } from '@/Components/Home/AbductionHero';
 import { CommunitySection } from '@/Components/Home/CommunitySection';
+import { GameSection } from '@/Components/Home/GameSection';
 import { OriginSection } from '@/Components/Home/OriginSection';
 import { LogbookSection } from '@/Components/Home/LogbookSection';
 import { PlaceSection } from '@/Components/Home/PlaceSection';
@@ -46,10 +47,12 @@ export default function Home({
             {/* 08 */}
             <RelatoSection opening={relatoOpening} />
             {/* 09 */}
-            <RegionSection partners={partners} contactEmail={community.email} />
+            <GameSection />
             {/* 10 */}
+            <RegionSection partners={partners} contactEmail={community.email} />
+            {/* 11 */}
             <CommunitySection />
-            {/* 11: footer lives in the layout */}
+            {/* 12: footer lives in the layout */}
         </>
     );
 }
