@@ -4,10 +4,11 @@ import { SeoHead } from '@/Components/Layout/SeoHead';
 import { NightBanner } from '@/Components/Scene/NightBanner';
 import { Button } from '@/Components/Ui/Button';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.unsubscribe;
+const copy = lazySection(() => t.unsubscribe);
 
 type Props = {
     list: string;
@@ -47,13 +48,13 @@ export default function Unsubscribe({ list, email, done }: Props) {
                         <Button type="submit" size="lg" loading={form.processing}>
                             {copy.confirm}
                         </Button>
-                        <Button href="/" variant="ghost" tone="dark">
+                        <Button href={localizePath('/')} variant="ghost" tone="dark">
                             {copy.keep}
                         </Button>
                     </form>
                 ) : (
                     <div className="mt-10">
-                        <Button href="/">{copy.back}</Button>
+                        <Button href={localizePath('/')}>{copy.back}</Button>
                     </div>
                 )}
             </NightBanner>

@@ -2,6 +2,7 @@
 
 namespace App\Mail;
 
+use App\Mail\Support\LocalizedMailView;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Mail\Mailable;
@@ -16,11 +17,11 @@ class SightingReceivedMail extends Mailable implements ShouldQueue
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'Relato na torre de controle');
+        return new Envelope(subject: __('Relato na torre de controle'));
     }
 
     public function content(): Content
     {
-        return new Content(view: 'mail.sighting-received');
+        return new Content(view: LocalizedMailView::for('mail.sighting-received'));
     }
 }

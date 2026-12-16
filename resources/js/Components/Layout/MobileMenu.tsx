@@ -4,11 +4,13 @@ import { Starfield } from '@/Components/Scene/Starfield';
 import { Button } from '@/Components/Ui/Button';
 import { useAuthMember } from '@/Components/Members/auth';
 import { useFocusTrap } from '@/hooks/useFocusTrap';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { ease } from '@/lib/motion';
 import { useCommunityChannels } from './community';
 import { NavLink } from './NavLink';
+import { LanguageRow } from './LanguageSwitcher';
 import { JOIN_HREF, allLinks } from './nav';
+import { localizePath } from '@/i18n/paths';
 
 /** Origin of the circular reveal: the menu button (top-right of the pill). */
 const ORIGIN = 'calc(100% - 2.6rem) 2.6rem';
@@ -77,11 +79,15 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                     </ul>
                     <div className="relative mt-auto flex flex-col gap-3 px-6 pt-10 pb-[max(2rem,env(safe-area-inset-bottom))]">
                         {member ? (
-                            <Button href={member.complete ? '/conta' : '/boas-vindas'} size="lg" onClick={onClose}>
+                            <Button
+                                href={localizePath(member.complete ? '/conta' : '/boas-vindas')}
+                                size="lg"
+                                onClick={onClose}
+                            >
                                 {member.complete ? t.members.account : t.members.finishProfile}
                             </Button>
                         ) : (
-                            <Button href={JOIN_HREF} size="lg" onClick={onClose}>
+                            <Button href={localizePath(JOIN_HREF)} size="lg" onClick={onClose}>
                                 {t.nav.join}
                             </Button>
                         )}
@@ -105,6 +111,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                                 </li>
                             ))}
                         </ul>
+                        <LanguageRow className="flex justify-center" />
                         <p className="text-center font-script text-xl text-beam-glow">{t.brand.signoff}</p>
                     </div>
                 </motion.div>

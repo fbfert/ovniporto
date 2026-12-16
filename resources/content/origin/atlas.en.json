@@ -1,0 +1,1890 @@
+{
+    "title": "World Atlas of Ovnipuertos",
+    "subtitle": "From St Paul and Cachi to Lages",
+    "summary": "Documentary inventory of 12 cases  |  39 cataloged sources  |  12 embedded images",
+    "revision": "October 4, 2026",
+    "scope": [
+        "This dossier gathers the documentary material available for twelve places associated with the idea of an extraterrestrial landing strip, pad, monument, route or reception area. The cases do not form a uniform physical category. The set includes public works, monuments, private attractions, a reinterpreted natural formation, a renamed conventional airport, unbuilt proposals and a project that still has no verifiable public documentation.",
+        "The physical or administrative existence of several of these places is documented. That does not prove landings, contacts or an extraterrestrial origin. The document keeps official acts, physical evidence, testimony, local traditions and UFO interpretations separate.",
+        "Each chapter contains the available summary, the licensed image or a context map, the cataloged sources and the questions still open. When a photograph of the specific site is not available under a suitable license, the figure is labeled as a location map and not as a record of the structure."
+    ],
+    "method": [
+        "The research prioritized public acts, institutional pages, municipal archives, contemporary press, retrospective press, and UFO sources only to document the history of the narratives. Searches were done in Portuguese, Spanish, English, French, Swedish, Polish and Dutch.",
+        "Wikipedia was used as a discovery lead, not as the main basis for verification.",
+        "Dates of idea, decision, construction, opening, renovation and abandonment were kept separate when the sources allowed.",
+        "Claims of contact or landing were recorded as attributed accounts, not as proven facts.",
+        "Crowdsourced coordinates were kept with a caveat when official confirmation was missing.",
+        "Each embedded image was checked at the file level, with author, license and source page.",
+        "Newly found cases remain candidates and were not automatically added to the main selection."
+    ],
+    "grades": [
+        {
+            "grade": "A",
+            "use": "primary source or official act"
+        },
+        {
+            "grade": "B",
+            "use": "institutional source or very solid secondary documentation"
+        },
+        {
+            "grade": "C",
+            "use": "press or literature with verifiable information"
+        },
+        {
+            "grade": "D",
+            "use": "eyewitness account or interview with a protagonist"
+        },
+        {
+            "grade": "E",
+            "use": "local tradition or UFO interpretation"
+        },
+        {
+            "grade": "F",
+            "use": "unconfirmed information"
+        }
+    ],
+    "cases": [
+        {
+            "slug": "st-paul",
+            "number": 1,
+            "name": "St. Paul UFO Landing Pad",
+            "country": "Canada",
+            "image": {
+                "file": "atlas-st-paul",
+                "source": "image1.jpg",
+                "caption": "The St. Paul landing pad in Alberta, opened in 1967.",
+                "author": "Line Fault",
+                "date": "2015-07-11 19:04:11",
+                "license": "CC BY-SA 4.0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "built public landing pad."
+                },
+                {
+                    "label": "Confirmed chronology",
+                    "value": "proposed and built in 1967; opened on June 3, 1967; adjacent information center opened in the 1990s."
+                },
+                {
+                    "label": "Reference coordinates",
+                    "value": "53.990765, -111.305710 (location of the Commons photo; check the monument's exact position before the final map)."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "municipal centennial project and official opening."
+                },
+                {
+                    "label": "Narrative",
+                    "value": "a site symbolically open to extraterrestrial visitors."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "stpaul-town-landing-pad, stpaul-museum-centennial, trent-canada-ufo-history."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "A/B."
+                }
+            ],
+            "confidence": "A/B",
+            "seal": "A/B",
+            "coordinates": {
+                "lat": 53.990765,
+                "lng": -111.30571,
+                "approximate": true,
+                "note": "53.990765, -111.305710 (location of the Commons photo; check the monument's exact position before the final map)."
+            },
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "stpaul-town-landing-pad",
+                "stpaul-museum-centennial",
+                "trent-canada-ufo-history",
+                "commons-stpaul-image"
+            ],
+            "openQuestions": [
+                "Locate the original proposal, design/blueprint, municipal minutes and budget.",
+                "Confirm who designed the structure in a primary document.",
+                "Locate the full text of Paul Hellyer's June 3, 1967 speech in the archive cited by the thesis.",
+                "Confirm the exact opening date of the adjacent visitor center in the 1990s."
+            ]
+        },
+        {
+            "slug": "angelholm",
+            "number": 2,
+            "name": "Ängelholm UFO Memorial",
+            "country": "Sweden",
+            "image": {
+                "file": "atlas-angelholm",
+                "source": "image2.jpg",
+                "caption": "The Ängelholm monument, erected in reference to Gösta Carlsson's account.",
+                "author": "ShwSie (talk)",
+                "date": "15 August 2008 (original upload date)",
+                "license": "CC BY 3.0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "memorial that reproduces the marks of an alleged landing."
+                },
+                {
+                    "label": "Confirmed chronology",
+                    "value": "account dated May 18, 1946; monument erected in September 1972; vandalized and repaired in 2008."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "56.231944, 12.820833."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "the monument's existence, shape and date."
+                },
+                {
+                    "label": "Protagonist's account",
+                    "value": "Carlsson's encounter with a craft and its crew."
+                },
+                {
+                    "label": "Critical assessment",
+                    "value": "an investigation by Clas Svahn/UFO-Sverige reports inconsistencies and a lack of proof."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "ufo-sverige-gosta, sr-angelholm-repair, commons-angelholm-category."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "B for the monument; D/E for the alleged encounter."
+                }
+            ],
+            "confidence": "B for the monument; D/E for the alleged encounter",
+            "seal": "B",
+            "coordinates": {
+                "lat": 56.231944,
+                "lng": 12.820833,
+                "approximate": false,
+                "note": "56.231944, 12.820833."
+            },
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "ufo-sverige-gosta",
+                "sr-angelholm-repair",
+                "angelholm-municipality-gosta",
+                "commons-angelholm-category"
+            ],
+            "openQuestions": [
+                "Confirm the full RAÄ Strövelstorp 47:1 entry in the Swedish heritage register.",
+                "Locate the document for the September 1972 construction and the agreement with the landowner.",
+                "Clarify the current legal ownership and maintenance."
+            ]
+        },
+        {
+            "slug": "ares",
+            "number": 3,
+            "name": "Ovniport d’Arès",
+            "country": "France",
+            "image": {
+                "file": "atlas-ares",
+                "source": "image3.jpg",
+                "caption": "The ovniport site at Arès, in the Gironde, with its later physical installation.",
+                "author": "Henry SALOMÉ",
+                "date": "03/07/2009",
+                "license": "CC BY-SA 4.0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "officially reserved municipal area."
+                },
+                {
+                    "label": "Confirmed chronology",
+                    "value": "civic initiative in 1975; decision/opening on August 15, 1976; later physical additions in 2006/2010/2016 according to local tourism sources. Sources disagree on the year of the stele (1996 or 2006)."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "44.7608283, -1.1427497."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "a decision by mayor Christian Raymond, approved by the town council, reserving the site."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "ares-tourism-ovniport, siba-ares-2011, telescope-ares-history."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "A/B for the reservation and opening; C for details of the process and the stele."
+                }
+            ],
+            "confidence": "A/B for the reservation and opening; C for details of the process and the stele",
+            "seal": "A/B",
+            "coordinates": {
+                "lat": 44.7608283,
+                "lng": -1.1427497,
+                "approximate": false,
+                "note": "44.7608283, -1.1427497."
+            },
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "ares-tourism-ovniport",
+                "siba-ares-2011",
+                "telescope-ares-history"
+            ],
+            "openQuestions": [
+                "Obtain the town council minutes and mayor Christian Raymond's decision.",
+                "Resolve the stele discrepancy: 1996 in a print source, 2006 in local tourism sources.",
+                "Identify the makers and licenses of the 2010 and 2016 sculptures."
+            ]
+        },
+        {
+            "slug": "wycliffe-well",
+            "number": 4,
+            "name": "Wycliffe Well UFO Landing Pad",
+            "country": "Australia",
+            "image": {
+                "file": "atlas-wycliffe-well",
+                "source": "image4.jpg",
+                "caption": "An abandoned building of the Wycliffe Well tourist complex after the site fell into decay.",
+                "author": "Wycliffewellvisitor",
+                "date": "2023-06-22 09:06:10",
+                "license": "CC0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "private tourist attraction/roadside attraction."
+                },
+                {
+                    "label": "Confirmed chronology",
+                    "value": "bought by Lew Farkas in 1985; UFO makeover in the late 1980s; sold around 2009–2010; flooded and abandoned in 2022."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "not confirmed by documents for the specific pad."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "there was a small landing pad and a large private themed complex."
+                },
+                {
+                    "label": "Current status",
+                    "value": "complex abandoned and vandalized after the flood."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "nt-tourism-wycliffe, abc-wycliffe-2024, ausgeo-wycliffe-2025, vice-wycliffe-2017."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "B/C; the pad's exact date remains F."
+                }
+            ],
+            "confidence": "B/C; the pad's exact date remains F",
+            "seal": "B/C",
+            "coordinates": null,
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "nt-tourism-wycliffe",
+                "abc-wycliffe-2024",
+                "ausgeo-wycliffe-2025",
+                "vice-wycliffe-2017"
+            ],
+            "openQuestions": [
+                "Determine when Lew Farkas installed the landing pad.",
+                "Confirm the coordinates of the specific pad and its physical condition after 2022.",
+                "Locate the original Tennant Times report from the late 1980s.",
+                "Check who kept the sighting logbooks and what became of them."
+            ]
+        },
+        {
+            "slug": "green-river",
+            "number": 5,
+            "name": "Greater Green River Intergalactic Spaceport",
+            "country": "United States",
+            "image": {
+                "file": "atlas-green-river",
+                "source": "image5.jpg",
+                "caption": "Location of Green River in Sweetwater County. The map does not depict any physical installation at the airport.",
+                "author": "DemocraticLuntz",
+                "date": "",
+                "license": "CC BY-SA 4.0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "conventional public airport, symbolically renamed."
+                },
+                {
+                    "label": "Confirmed chronology",
+                    "value": "airport opened in 1963; Resolution R94-23 signed on July 5, 1994; later resolution R13-02 included in the master plan."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "41.4579556, -109.4901986 (aviation record derived from FAA data)."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "official name and municipal ownership."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "green-river-master-plan, faa-48u-record."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "A."
+                }
+            ],
+            "confidence": "A",
+            "seal": "A",
+            "coordinates": {
+                "lat": 41.4579556,
+                "lng": -109.4901986,
+                "approximate": true,
+                "note": "41.4579556, -109.4901986 (aviation record derived from FAA data)."
+            },
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "green-river-master-plan",
+                "faa-48u-record"
+            ],
+            "openQuestions": [
+                "Fully transcribe and catalog resolutions R94-23 and R13-02 from the master plan appendix.",
+                "Confirm whether there was any physical installation beyond renaming the airport."
+            ]
+        },
+        {
+            "slug": "barra-do-garcas",
+            "number": 6,
+            "name": "Discoporto de Barra do Garças",
+            "country": "Brazil",
+            "image": {
+                "file": "atlas-barra-do-garcas",
+                "source": "image6.jpg",
+                "caption": "The Barra do Garças Discoporto in Serra Azul State Park, photographed in 2007.",
+                "author": "Adelano Lázaro",
+                "date": "2007",
+                "license": "Public domain"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "area reserved by municipal law and a built attraction."
+                },
+                {
+                    "label": "Confirmed chronology",
+                    "value": "Law No. 1,840 of September 5, 1995; first panels/physical representation in 1997; revitalization in 2022."
+                },
+                {
+                    "label": "OSM reference coordinates",
+                    "value": "-15.85421, -52.26937; still needs municipal/land-registry confirmation."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "an area reserved for a UFO landing airfield in Serra Azul State Park."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "barra-law-1840, barra-prefeitura-2021, barra-prefeitura-2022."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "A for the law; B for construction and renovation."
+                }
+            ],
+            "confidence": "A for the law; B for construction and renovation",
+            "seal": "A",
+            "coordinates": {
+                "lat": -15.85421,
+                "lng": -52.26937,
+                "approximate": true,
+                "note": "-15.85421, -52.26937; still needs municipal/land-registry confirmation."
+            },
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "barra-law-1840",
+                "barra-prefeitura-2021",
+                "barra-prefeitura-2022"
+            ],
+            "openQuestions": [
+                "Extract and transcribe the full PDF of Law No. 1,840.",
+                "Locate the bill, the voting record and the signing into law.",
+                "Confirm the area's dimensions and official boundary; the 2021 news item says “approximately 2.2 thousand meters” without a clear unit.",
+                "Photograph-document the 1997, pre-renovation and 2022 phases.",
+                "Confirm who made each visual element after the revitalization."
+            ]
+        },
+        {
+            "slug": "lajas",
+            "number": 7,
+            "name": "Ovnipuerto and Ruta Extraterrestre de Lajas",
+            "country": "Puerto Rico",
+            "image": {
+                "file": "atlas-lajas",
+                "source": "image7.jpg",
+                "caption": "Present-day signage for the Ruta Extraterrestre in the Lajas area, Puerto Rico.",
+                "author": "Ligocsicnarf89",
+                "date": "2025-04-21 17:40:13",
+                "license": "CC BY 4.0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "municipal tourist route and a proposed, unbuilt ovnipuerto."
+                },
+                {
+                    "label": "Documented chronology",
+                    "value": "route proclaimed on April 9, 2005; airport proposal reported in September 2005; by 2010 there was only a sign overgrown with vegetation."
+                },
+                {
+                    "label": "Sign coordinates",
+                    "value": "approximately 17.984717, -67.105550, derived from the published waypoint; do not treat as the coordinates of a landing strip that does not exist."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "the route and the sign."
+                },
+                {
+                    "label": "Unconfirmed",
+                    "value": "any built landing strip."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "cbs-ap-lajas-2005, primera-hora-lajas-2010."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "B/C for the route and for it not being built; F for the landing strip."
+                }
+            ],
+            "confidence": "B/C for the route and for it not being built; F for the landing strip",
+            "seal": "B/C",
+            "coordinates": {
+                "lat": 17.984717,
+                "lng": -67.10555,
+                "approximate": true,
+                "note": "approximately 17.984717, -67.105550, derived from the published waypoint; do not treat as the coordinates of a landing strip that does not exist."
+            },
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "cbs-ap-lajas-2005",
+                "primera-hora-lajas-2010"
+            ],
+            "openQuestions": [
+                "Obtain the April 9, 2005 municipal proclamation.",
+                "Locate the documentation of DTOP's refusal to make the PR-303 name official.",
+                "Identify the proponent, ownership and design of the landing strip announced in 2005.",
+                "Check the current condition of the sign and the route after hurricanes and road changes."
+            ]
+        },
+        {
+            "slug": "el-enladrillado",
+            "number": 8,
+            "name": "El Enladrillado and Ruta Ufológica",
+            "country": "Chile",
+            "image": {
+                "file": "atlas-el-enladrillado",
+                "source": "image8.jpg",
+                "caption": "El Enladrillado and the Descabezado Grande volcano in the Altos de Lircay National Reserve.",
+                "author": "Natalia Reyes Escobar",
+                "date": "2017-04-17 13:51:16",
+                "license": "CC BY-SA 4.0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "reinterpreted natural formation and tourist route."
+                },
+                {
+                    "label": "Chronology",
+                    "value": "formal creation date of the route not found in this round."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "not confirmed in this round."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "the municipality promotes a Ruta Ufológica whose destination is El Enladrillado."
+                },
+                {
+                    "label": "Tradition/interpretation",
+                    "value": "the formation is said to be an extraterrestrial landing strip."
+                },
+                {
+                    "label": "Key source",
+                    "value": "san-clemente-ruta-ufologica."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "A/B for the tourist route; E for the extraterrestrial interpretation."
+                }
+            ],
+            "confidence": "A/B for the tourist route; E for the extraterrestrial interpretation",
+            "seal": "A/B",
+            "coordinates": null,
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "san-clemente-ruta-ufologica"
+            ],
+            "openQuestions": [
+                "Locate the date, administrative act and launch materials of the Ruta Ufológica.",
+                "Confirm the coordinates of the natural site called El Enladrillado in an official cartographic source.",
+                "Separate documented geology/archaeology from the “extraterrestrial landing strip” traditions."
+            ]
+        },
+        {
+            "slug": "cachi",
+            "number": 9,
+            "name": "Ovnipuerto de Cachi",
+            "country": "Argentina",
+            "image": {
+                "file": "cachi-aereo",
+                "source": "image9.jpg",
+                "caption": "Aerial view of the Ovnipuerto de Cachi, known as the Estrella de la Esperanza.",
+                "author": "nraliessi",
+                "date": "2014-03-20 01:11:36",
+                "license": "CC BY 2.0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "private large-scale land art on state-owned land, turned into a tourist attraction."
+                },
+                {
+                    "label": "Chronology",
+                    "value": "alleged encounter on November 24, 2008; construction started in 2008 and continued for about four years; departure in December 2013; return in July 2019; death of Werner Jaisli in December 2021."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "-25.098778, -66.171722 (Wikimedia/OpenStreetMap; confirm against the land registry before final publication)."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "a work of twelve stars, main star with 36 points and 48 m across according to a report with testimony and photographs; located on Catastro 319, state-owned land, according to the Diario de Sesiones."
+                },
+                {
+                    "label": "Protagonist's account",
+                    "value": "telepathic message and sightings."
+                },
+                {
+                    "label": "“Werner's disappearance”",
+                    "value": "a local absence, not an unexplained disappearance; he reappeared in 2019 and later returned to Switzerland, where he died."
+                },
+                {
+                    "label": "Heritage protection",
+                    "value": "there was a declaration of interest/proposal to add it to the protection system; the final heritage-listing act was not found."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "visit-salta-cachi, la-nacion-cachi-2021, salta-legislature-cachi, el-tribuno-jaisli-death, radio-nacional-cachi."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "B/C for the work and chronology; D/E for the alleged contact; A for the content of the legislative debate."
+                }
+            ],
+            "confidence": "B/C for the work and chronology; D/E for the alleged contact; A for the content of the legislative debate",
+            "seal": "B/C",
+            "coordinates": {
+                "lat": -25.098778,
+                "lng": -66.171722,
+                "approximate": true,
+                "note": "-25.098778, -66.171722 (Wikimedia/OpenStreetMap; confirm against the land registry before final publication)."
+            },
+            "claims": [
+                {
+                    "grade": "B",
+                    "kind": "documented fact",
+                    "text": "The Estrella de la Esperanza is an existing large-scale installation at Fuerte Alto, promoted as a Cachi tourist attraction.",
+                    "sources": [
+                        "visit-salta-cachi",
+                        "la-nacion-cachi-2021"
+                    ]
+                },
+                {
+                    "grade": "C",
+                    "kind": "documented fact",
+                    "text": "Construction began in 2008 and went on for about four years.",
+                    "sources": [
+                        "la-nacion-cachi-2021",
+                        "radio-nacional-cachi"
+                    ]
+                },
+                {
+                    "grade": "C",
+                    "kind": "documented fact",
+                    "text": "The composition brings together twelve stars; the main one is described as a 36-point star about 48 meters across.",
+                    "sources": [
+                        "la-nacion-cachi-2021"
+                    ]
+                },
+                {
+                    "grade": "D",
+                    "kind": "protagonist account",
+                    "text": "Jaisli said he received a telepathic message after seeing two luminous objects on November 24, 2008.",
+                    "sources": [
+                        "la-nacion-cachi-2021"
+                    ]
+                },
+                {
+                    "grade": "A",
+                    "kind": "documented fact",
+                    "text": "The provincial legislative debate places the site on Catastro 319 and describes the area as state-owned land.",
+                    "sources": [
+                        "salta-legislature-cachi"
+                    ]
+                },
+                {
+                    "grade": "C",
+                    "kind": "documented fact",
+                    "text": "Jaisli left Cachi in December 2013, was located again in July 2019 and later returned to Switzerland.",
+                    "sources": [
+                        "la-nacion-cachi-2021"
+                    ]
+                },
+                {
+                    "grade": "C",
+                    "kind": "documented fact",
+                    "text": "Werner Jaisli died in Switzerland in December 2021.",
+                    "sources": [
+                        "el-tribuno-jaisli-death"
+                    ]
+                },
+                {
+                    "grade": "F",
+                    "kind": "unconfirmed",
+                    "text": "The work's final inclusion in the provincial heritage protection system was not confirmed in this research.",
+                    "sources": [
+                        "salta-legislature-cachi"
+                    ]
+                }
+            ],
+            "chronology": [
+                {
+                    "date": "2008-11-24",
+                    "event": "Experience reported by Jaisli. Date Jaisli gave for the sighting and the telepathic message that supposedly inspired the work.",
+                    "kind": "protagonist account",
+                    "grade": "D"
+                },
+                {
+                    "date": "2008",
+                    "event": "Construction begins. Reported start of laying out the stones and forming the stars.",
+                    "kind": "documented fact",
+                    "grade": "C"
+                },
+                {
+                    "date": "2012",
+                    "event": "Approximate end of the main phase. Construction reportedly went on for about four years.",
+                    "kind": "documented fact",
+                    "grade": "C"
+                },
+                {
+                    "date": "2013-12",
+                    "event": "Departure from Cachi. Jaisli left the area; his later absence was described in the press as a disappearance.",
+                    "kind": "documented fact",
+                    "grade": "C"
+                },
+                {
+                    "date": "2019-07",
+                    "event": "Jaisli is located again. The report records his return to the area in July 2019.",
+                    "kind": "documented fact",
+                    "grade": "C"
+                },
+                {
+                    "date": "2020",
+                    "event": "Protection debated in the legislature. The legislative record documents a declaration of interest and a request to add the site to the protection system, without proving the heritage listing was completed.",
+                    "kind": "documented fact",
+                    "grade": "A"
+                },
+                {
+                    "date": "2021-12",
+                    "event": "Death of Werner Jaisli. The regional press reports his death in Switzerland.",
+                    "kind": "documented fact",
+                    "grade": "C"
+                }
+            ],
+            "sources": [
+                "visit-salta-cachi",
+                "la-nacion-cachi-2021",
+                "salta-legislature-cachi",
+                "el-tribuno-jaisli-death",
+                "radio-nacional-cachi",
+                "commons-cachi-category"
+            ],
+            "openQuestions": [
+                "Obtain the original video of David Zuleta's interview with Werner Jaisli.",
+                "Confirm the surname and role of each collaborator: David/Antonio Zuleta, Jorge/Luis Reyes and José Miguel.",
+                "Locate cadastral plan 319 and its current ownership status.",
+                "Confirm whether the 2020 protection bill resulted in a law, a decree or only a declaration of interest.",
+                "Obtain the exact date and place of Werner's death in Switzerland from a civil record or primary obituary.",
+                "Build a historical series of aerial images from 2008–2026 with proper rights.",
+                "Confirm current management/maintenance without relying on the 2021 report."
+            ]
+        },
+        {
+            "slug": "emilcin",
+            "number": 10,
+            "name": "Emilcin UFO Memorial",
+            "country": "Poland",
+            "image": {
+                "file": "atlas-emilcin",
+                "source": "image10.jpg",
+                "caption": "The Emilcin monument, installed in 2005 to commemorate the 1978 account.",
+                "author": "Lukke at Polish Wikipedia",
+                "date": "28 July 2006 (original upload date)",
+                "license": "CC BY-SA 2.5"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "monument associated with an alleged encounter/abduction."
+                },
+                {
+                    "label": "Chronology",
+                    "value": "claim dated May 10, 1978; monument erected in 2005 at the initiative of the Nautilus Foundation; unveiled in October according to the regional press."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "not confirmed by a municipal source in this round."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "the monument and its tourist use."
+                },
+                {
+                    "label": "Claim",
+                    "value": "Jan Wolski's encounter with and examination by non-human beings."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "opole-municipal-emilcin, lubelskie-tourism-emilcin."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "A/B for the monument; D/E for the encounter."
+                }
+            ],
+            "confidence": "A/B for the monument; D/E for the encounter",
+            "seal": "A/B",
+            "coordinates": null,
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "opole-municipal-emilcin",
+                "lubelskie-tourism-emilcin"
+            ],
+            "openQuestions": [
+                "Obtain the minutes/permit for installing the monument and who designed it.",
+                "Confirm official coordinates.",
+                "Locate contemporary 1978 press coverage and tell apart journalistic, UFO and official investigation."
+            ]
+        },
+        {
+            "slug": "carbondale",
+            "number": 11,
+            "name": "Carbondale UFO Incident",
+            "country": "United States",
+            "image": {
+                "file": "atlas-carbondale",
+                "source": "image11.jpg",
+                "caption": "Location of Carbondale in Lackawanna County. The exact spot of the former silt pond is still being researched.",
+                "author": "DemocraticLuntz",
+                "date": "",
+                "license": "CC BY-SA 4.0"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "incident site reinterpreted as a tourism heritage site, with a plaque and a festival."
+                },
+                {
+                    "label": "Chronology",
+                    "value": "episode of November 9–11, 1974; plaque in place by 2019 at the latest; 50th-anniversary festival in 2024; mural in 2025."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "not confirmed in this round for the exact spot of the former silt pond."
+                },
+                {
+                    "label": "Documented fact",
+                    "value": "accounts from teenagers, a public response and the recovery of a railroad lantern."
+                },
+                {
+                    "label": "Interpretive question",
+                    "value": "witnesses disputed the hoax conclusion; there is no proof of an extraterrestrial craft."
+                },
+                {
+                    "label": "Key sources",
+                    "value": "visitnepa-carbondale, pbs-wvia-carbondale, carbondale-news-1974."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "B/C for the event and recovery; D/E for extraterrestrial interpretations."
+                }
+            ],
+            "confidence": "B/C for the event and recovery; D/E for extraterrestrial interpretations",
+            "seal": "B/C",
+            "coordinates": null,
+            "claims": [],
+            "chronology": [],
+            "sources": [
+                "visitnepa-carbondale",
+                "pbs-wvia-carbondale",
+                "carbondale-news-1974"
+            ],
+            "openQuestions": [
+                "Determine when and by whom the plaque in McCawley Park was installed.",
+                "Locate the original November 1974 issues of the Scranton Times, Scranton Tribune and Carbondale News.",
+                "Confirm the exact location of the former silt pond and later changes to the landscape.",
+                "Document the formal start of the Carbondalien Festival and who painted the 2025 mural."
+            ]
+        },
+        {
+            "slug": "lages",
+            "number": 12,
+            "name": "OVNIPORTO Lages",
+            "country": "Brazil",
+            "image": {
+                "file": "atlas-lages",
+                "source": "image12.jpg",
+                "caption": "Location of the Lages region in Santa Catarina. No image of a structure called OVNIPORTO Lages was found.",
+                "author": "Marcos Elias de Oliveira Júnior",
+                "date": "2011-07-01",
+                "license": "CC BY 2.5"
+            },
+            "facts": [
+                {
+                    "label": "Provisional category",
+                    "value": "contemporary project not yet publicly documented."
+                },
+                {
+                    "label": "Chronology",
+                    "value": "“2026 onward” appears only in the briefing provided."
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "not found."
+                },
+                {
+                    "label": "Authorship, proponent, ownership, stage, renderings and official acts",
+                    "value": "not found."
+                },
+                {
+                    "label": "Editorial rule",
+                    "value": "do not present it as built, approved, funded or sited until verifiable documents are received."
+                },
+                {
+                    "label": "Confidence",
+                    "value": "F."
+                }
+            ],
+            "confidence": "F",
+            "seal": "F",
+            "coordinates": null,
+            "claims": [],
+            "chronology": [],
+            "sources": [],
+            "openQuestions": [
+                "Who is the project's legal and editorial proponent?",
+                "What is the location and the land-tenure status?",
+                "Are there a project description, renders, plans, a budget, a schedule or permits?",
+                "Is the project public, private, artistic, tourism-oriented or a hybrid?",
+                "What documents support the stated connection with Cachi?",
+                "Which images are original and can be published?"
+            ]
+        }
+    ],
+    "comparativeTimeline": [
+        {
+            "date": "1967-06-03",
+            "place": "St. Paul",
+            "event": "public landing pad opens"
+        },
+        {
+            "date": "1972-09",
+            "place": "Ängelholm",
+            "event": "monument erected"
+        },
+        {
+            "date": "1976-08-15",
+            "place": "Arès",
+            "event": "area reserved/opened"
+        },
+        {
+            "date": "late 1980s",
+            "place": "Wycliffe Well",
+            "event": "private UFO attraction takes shape"
+        },
+        {
+            "date": "1994-07-05",
+            "place": "Green River",
+            "event": "Resolution R94-23"
+        },
+        {
+            "date": "1995-09-05",
+            "place": "Barra do Garças",
+            "event": "Law No. 1,840"
+        },
+        {
+            "date": "1997",
+            "place": "Barra do Garças",
+            "event": "first physical elements"
+        },
+        {
+            "date": "2003",
+            "place": "Houten (candidate)",
+            "event": "public work completed"
+        },
+        {
+            "date": "2005",
+            "place": "Lajas",
+            "event": "route proclaimed and ovnipuerto proposed"
+        },
+        {
+            "date": "2005",
+            "place": "Emilcin",
+            "event": "monument erected"
+        },
+        {
+            "date": "2008",
+            "place": "Cachi",
+            "event": "land work begins"
+        },
+        {
+            "date": "date not found",
+            "place": "San Clemente",
+            "event": "Ruta Ufológica created"
+        },
+        {
+            "date": "2026 onward",
+            "place": "Lages",
+            "event": "OVNIPORTO conceived, supporters gathered and project started"
+        }
+    ],
+    "timelineNote": "The table brings together the available documented milestones. It does not reduce each case to a single year: where needed, it tells apart account, decision, construction, opening, renovation and abandonment.",
+    "crossQuestions": [
+        "Which original municipal documents record Arès's 1976 decision? Locate the minutes and resolution, not just the later inscription.",
+        "Which cases should count in the chronology by the date of the idea, the decision, the construction or the opening? The model should store every date without forcing a single “year.”",
+        "Which sites still physically exist, and in what condition, as verified by a recent source or a site visit?",
+        "Which coordinates can be published precisely without relying solely on crowdsourced databases?",
+        "Which institutional photographs have explicit permission for reuse?"
+    ],
+    "candidatesNote": "Three cases came up during the research but remain outside the main selection. Including them depends on further documentation and a curatorial decision.",
+    "candidates": [
+        {
+            "name": "Elmwood UFO Landing Pad — unbuilt project",
+            "facts": [
+                {
+                    "label": "Country",
+                    "value": "United States"
+                },
+                {
+                    "label": "Locality",
+                    "value": "Elmwood, Wisconsin"
+                },
+                {
+                    "label": "Town coordinates",
+                    "value": "44.77889, -92.14917; not a construction site"
+                },
+                {
+                    "label": "Approximate date",
+                    "value": "proposed after reports in 1975–1976; local festival since 1978 according to a secondary source"
+                },
+                {
+                    "label": "Type",
+                    "value": "proposed, unbuilt project"
+                },
+                {
+                    "label": "Status",
+                    "value": "never carried out"
+                }
+            ],
+            "description": "A recent source says residents formed a committee and proposed a landing pad with a tower, lights and a reception center, estimated at US$50 million, but it never got off the drawing board.",
+            "sources": [
+                "elmwood-proposal — recent secondary source; confidence F until confirmed."
+            ],
+            "reason": "If confirmed, it offers a useful parallel with Lajas: an ovnipuerto project that never materialized but contributed to local identity/a festival.",
+            "reliability": "Low. No minutes, contemporary news item or committee document was found in this round.",
+            "decision": "Do not include without confirmation from a local newspaper, municipal archive or festival documentation.",
+            "status": "unbuilt",
+            "pending": [
+                "The landing pad was never built: it exists only as a proposal.",
+                "Minutes or a document from the residents' committee that made the proposal.",
+                "A contemporary news item in a local newspaper.",
+                "A record in the municipal archive or in the festival documentation."
+            ]
+        },
+        {
+            "name": "Landingsbaan voor buitenaardse culturen — Houten",
+            "facts": [
+                {
+                    "label": "Country",
+                    "value": "Netherlands"
+                },
+                {
+                    "label": "Locality",
+                    "value": "Houten, Utrecht, A27/De Staart access road"
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "52.0252129, 5.1328605"
+                },
+                {
+                    "label": "Approximate date",
+                    "value": "design/completion in 2003"
+                },
+                {
+                    "label": "Type",
+                    "value": "public art and road infrastructure reinterpreted as an extraterrestrial landing strip"
+                },
+                {
+                    "label": "Status",
+                    "value": "built; current condition needs a site visit"
+                }
+            ],
+            "description": "A work by Martin and Inge Riebeek made up of two traffic circles and the roughly 500 m road between them. One traffic circle holds a pad marked with a “U”; the other, a control tower. Side lighting suggests a runway. The municipal inventory says the work was commissioned in 2003.",
+            "sources": [
+                "houten-municipal-art — municipal collection inventory, confidence A/B.",
+                "houten-public-art — local public art catalog, confidence B."
+            ],
+            "reason": "It is a strong case of contemporary public art that turns everyday infrastructure into a “landing strip for extraterrestrial cultures.” It broadens the typology beyond standalone monuments and UFO attractions.",
+            "reliability": "High for authorship, date, components and municipal ties. Still to confirm: exact opening, budget, maintenance and later changes.",
+            "decision": "Not automatically included in the Atlas. Strongly recommended as a priority for the next curation round.",
+            "status": "inspection",
+            "pending": [
+                "A site visit to check the current condition of the two traffic circles, the pad and the tower.",
+                "Exact opening date.",
+                "Budget and who is responsible for maintenance.",
+                "Changes made after 2003."
+            ]
+        },
+        {
+            "name": "UFO Landing Port — Poland/Eaton, Wisconsin",
+            "facts": [
+                {
+                    "label": "Country",
+                    "value": "United States"
+                },
+                {
+                    "label": "Locality",
+                    "value": "community of Poland, Town of Eaton, Brown County, Wisconsin"
+                },
+                {
+                    "label": "Published address",
+                    "value": "4885 State Road 29, Poland, WI"
+                },
+                {
+                    "label": "Coordinates",
+                    "value": "44.44438, -87.83738 (OpenStreetMap/Mapcarta)"
+                },
+                {
+                    "label": "Approximate date",
+                    "value": "1990s; exact year not confirmed"
+                },
+                {
+                    "label": "Type",
+                    "value": "private landing pad/roadside attraction"
+                },
+                {
+                    "label": "Status",
+                    "value": "current existence needs independent verification"
+                }
+            ],
+            "description": "A private structure attributed to welder Bob Tohak: an upright tank of roughly 42 feet with a platform and a “U.F.O. Landing Port” sign.",
+            "sources": [
+                "poland-wi-roadside — roadside attraction write-up with interview; confidence C/D.",
+                "poland-wi-map — coordinates derived from OpenStreetMap; confidence C."
+            ],
+            "reason": "It is comparable to Wycliffe Well as a private initiative, but with a distinct architectural form on a small industrial/vernacular scale.",
+            "reliability": "Medium-low. The structure and its maker appear in secondary sources, but a primary document, a confirmed date, ownership status and recent confirmation are missing.",
+            "decision": "Not automatically included. Requires local press, a property record and licensed photo documentation.",
+            "status": "verification",
+            "pending": [
+                "Recent, independent confirmation that the structure still exists.",
+                "A primary document and the exact year of construction.",
+                "Land ownership status.",
+                "A local press report.",
+                "An openly licensed photograph."
+            ]
+        }
+    ],
+    "sources": [
+        {
+            "id": "stpaul-town-landing-pad",
+            "title": "The Landing Pad",
+            "author": null,
+            "publisher": "Town of St. Paul",
+            "date": null,
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "official_municipal_webpage",
+            "language": "en",
+            "places": [
+                "st-paul"
+            ],
+            "linkStatus": "active",
+            "note": "Confirms the proposal, construction and opening on June 3, 1967; mentions a visitor center in the 1990s.",
+            "url": "https://www.stpaul.ca/visitors/ufo-landing-pad"
+        },
+        {
+            "id": "stpaul-museum-centennial",
+            "title": "Centennial Projects",
+            "author": null,
+            "publisher": "St. Paul Museum",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "museum_webpage",
+            "language": "en",
+            "places": [
+                "st-paul"
+            ],
+            "linkStatus": "active",
+            "note": "Places the landing pad among the town's centennial projects.",
+            "url": "https://stpaulmuseum.ca/centennial-projects/"
+        },
+        {
+            "id": "trent-canada-ufo-history",
+            "title": "A History of Canada's UFO Investigation, 1950–1995",
+            "author": null,
+            "publisher": "Trent University Digital Collections",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "academic_thesis",
+            "language": "en",
+            "places": [
+                "st-paul"
+            ],
+            "linkStatus": "active",
+            "note": "Quotes Paul Hellyer's June 3, 1967 speech and gives its archival reference.",
+            "url": "https://digitalcollections.trentu.ca/_flysystem/fedora/2022-04/A_History_of_Canada_s_UFO_Investigation_1950_1995.pdf"
+        },
+        {
+            "id": "ufo-sverige-gosta",
+            "title": "Gösta Carlsson",
+            "author": "Clas Svahn",
+            "publisher": "UFO-Sverige",
+            "date": null,
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "specialist_investigation",
+            "language": "sv",
+            "places": [
+                "angelholm"
+            ],
+            "linkStatus": "active",
+            "note": "A UFO source, but a critical one; describes the monument, inconsistencies in the account and Carlsson's death.",
+            "url": "https://www.ufo.se/index.php/fakta/arti/verkligheten-bakom-ufopodden-i-p3/1759-gostacarlsson"
+        },
+        {
+            "id": "sr-angelholm-repair",
+            "title": "Sponsrar lagning av ufo-monument",
+            "author": null,
+            "publisher": "Sveriges Radio",
+            "date": "2008-10-13",
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "public_radio_news",
+            "language": "sv",
+            "places": [
+                "angelholm"
+            ],
+            "linkStatus": "active",
+            "note": "Documents the 2008 vandalism and repair of the monument.",
+            "url": "https://www.sverigesradio.se/artikel/2373639"
+        },
+        {
+            "id": "angelholm-municipality-gosta",
+            "title": "Tre kända Ängelholmare förevigas på Storgatan",
+            "author": "Ängelholms kommun",
+            "publisher": "Ängelholms kommun",
+            "date": "2022",
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "municipal_press_release",
+            "language": "sv",
+            "places": [
+                "angelholm"
+            ],
+            "linkStatus": "active",
+            "note": "Confirms basic biographical details of Gösta Carlsson and the story's central place locally.",
+            "url": "https://www.mynewsdesk.com/se/engelholm/pressreleases/tre-kaenda-aengelholmare-foerevigades-paa-storgatan-3196483"
+        },
+        {
+            "id": "ares-tourism-ovniport",
+            "title": "L'OVNIport et la soucoupe",
+            "author": "Office de Tourisme d'Arès",
+            "publisher": "Office de Tourisme d'Arès",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "official_tourism_listing",
+            "language": "fr",
+            "places": [
+                "ares"
+            ],
+            "linkStatus": "active",
+            "note": "Local tourism data hosted on Cirkwi; gives coordinates and the 1976/2006/2010/2016 chronology.",
+            "url": "https://www.cirkwi.com/fr/point-interet/3730310-l-ovniport-et-la-soucoupe"
+        },
+        {
+            "id": "siba-ares-2011",
+            "title": "Dossier de presse tourisme 2011",
+            "author": null,
+            "publisher": "SIBA Bassin d'Arcachon",
+            "date": "2011",
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "institutional_press_kit",
+            "language": "fr",
+            "places": [
+                "ares"
+            ],
+            "linkStatus": "active",
+            "note": "Reproduces the inscription and confirms the opening on August 15, 1976.",
+            "url": "https://www.siba-bassin-arcachon.fr/sites/siba/files/dossier_de_presse_tourisme_2011.pdf"
+        },
+        {
+            "id": "telescope-ares-history",
+            "title": "À Arès, un ovniport attend son premier ovni depuis 1976",
+            "author": null,
+            "publisher": "Telescope Magazine",
+            "date": "2024-01-31",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "journalism",
+            "language": "fr",
+            "places": [
+                "ares"
+            ],
+            "linkStatus": "active",
+            "note": "Interviews a former member of the local government and cites Sud Ouest coverage from August 17, 1976.",
+            "url": "https://telescopemag.fr/a-ares-un-ovniport-attend-son-premier-ovni-depuis-1976/"
+        },
+        {
+            "id": "nt-tourism-wycliffe",
+            "title": "Wycliffe Well",
+            "author": null,
+            "publisher": "Tourism Northern Territory",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "official_tourism_webpage",
+            "language": "en",
+            "places": [
+                "wycliffe-well"
+            ],
+            "linkStatus": "active",
+            "note": "Explains the settlement's origin as a vegetable farm supplying the military.",
+            "url": "https://preview.northernterritory.com/tennant-creek-and-barkly-region/destinations/wycliffe-well"
+        },
+        {
+            "id": "abc-wycliffe-2024",
+            "title": "How a tiny outback NT roadhouse went from Australia's UFO capital to abandoned motel",
+            "author": "Myles Houlbrook-Walk",
+            "publisher": "ABC News Australia",
+            "date": "2024-07-22",
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "public_broadcaster_news",
+            "language": "en",
+            "places": [
+                "wycliffe-well"
+            ],
+            "linkStatus": "active",
+            "note": "Main source for recent history, the 2022 flood and the abandonment.",
+            "url": "https://www.abc.net.au/news/2024-07-22/wycliffe-well-alien-roadhouse-stuart-highway-ufo-capital/104102510"
+        },
+        {
+            "id": "ausgeo-wycliffe-2025",
+            "title": "Wycliffe Well: Australia's outback UFO hotspot",
+            "author": "Tim the Yowie Man",
+            "publisher": "Australian Geographic",
+            "date": "2025-06-19",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "specialist_press",
+            "language": "en",
+            "places": [
+                "wycliffe-well"
+            ],
+            "linkStatus": "active",
+            "note": "States that Farkas installed a landing pad; exact date not given.",
+            "url": "https://www.australiangeographic.com.au/blogs/tim-the-yowie-man/2025/06/wycliffe-well-australias-outback-ufo-hotspot/"
+        },
+        {
+            "id": "vice-wycliffe-2017",
+            "title": "The Strange Story of Australia's Outback UFO Capital",
+            "author": "Sami Emory",
+            "publisher": "VICE",
+            "date": "2017-09-21",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "journalism_interview",
+            "language": "en",
+            "places": [
+                "wycliffe-well"
+            ],
+            "linkStatus": "active",
+            "note": "First-hand interview with Lew Farkas; useful for telling the protagonist's memory apart from outside facts.",
+            "url": "https://www.vice.com/en/article/the-strange-story-of-australias-outback-ufo-capital/"
+        },
+        {
+            "id": "green-river-master-plan",
+            "title": "Greater Green River Intergalactic Spaceport Master Plan",
+            "author": null,
+            "publisher": "City of Green River, Wyoming",
+            "date": null,
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "municipal_master_plan",
+            "language": "en",
+            "places": [
+                "green-river"
+            ],
+            "linkStatus": "active_reader_issue",
+            "note": "The appendix contains resolutions R94-23 and R13-02; R94-23 was signed on July 5, 1994.",
+            "url": "https://www.grwyo.org/DocumentCenter/View/2559"
+        },
+        {
+            "id": "faa-48u-record",
+            "title": "Airport Master Record — 48U",
+            "author": "Federal Aviation Administration",
+            "publisher": "FAA (reproduced by GCR)",
+            "date": "2026-05-20",
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "aviation_record",
+            "language": "en",
+            "places": [
+                "green-river"
+            ],
+            "linkStatus": "active",
+            "note": "Confirms the aviation name, municipal ownership, coordinates, runway and public use.",
+            "url": "https://www.gcr1.com/5010ReportRouter/48U.pdf"
+        },
+        {
+            "id": "barra-law-1840",
+            "title": "Lei nº 1.840 de 05 de setembro de 1995",
+            "author": "Município de Barra do Garças",
+            "publisher": "Câmara Municipal de Barra do Garças",
+            "date": "1995-09-05",
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "municipal_law",
+            "language": "pt-BR",
+            "places": [
+                "barra-do-garcas"
+            ],
+            "linkStatus": "active",
+            "note": "Reserves an area for a UFO landing airfield; the original PDF is attached to the page.",
+            "url": "https://www.barradogarcas.mt.leg.br/leis/leis-ordinarias/leis-ordinarias-1995/lei-1-840.pdf/view"
+        },
+        {
+            "id": "barra-prefeitura-2021",
+            "title": "Dia 11 de Julho é o dia do ET em Barra do Garças, e a revitalização do Discoporto é anunciada",
+            "author": null,
+            "publisher": "Prefeitura Municipal de Barra do Garças",
+            "date": "2021-07-12",
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "municipal_news",
+            "language": "pt-BR",
+            "places": [
+                "barra-do-garcas"
+            ],
+            "linkStatus": "active",
+            "note": "Describes the origin, approximate area, materials, local makers and revitalization plan.",
+            "url": "https://www.barradogarcas.mt.gov.br/Imprensa/Turismo-Agenda/Dia-11-de-julho-e-o-dia-do-et-em-barra-do-garcas-e-a-revitalizacao-do-discoporto-e-anunciada-6/"
+        },
+        {
+            "id": "barra-prefeitura-2022",
+            "title": "Após reforma, Barra do Garças reinaugura o primeiro discoporto do mundo em setembro",
+            "author": null,
+            "publisher": "Prefeitura Municipal de Barra do Garças",
+            "date": "2022",
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "municipal_news",
+            "language": "pt-BR",
+            "places": [
+                "barra-do-garcas"
+            ],
+            "linkStatus": "active",
+            "note": "Separates the 1995 law, the 1997 installation of panels/representation and the 2022 renovation.",
+            "url": "https://www.barradogarcas.mt.gov.br/Imprensa/Noticias/Apos-reforma-barra-do-garcas-reinaugura-o-primeiro-discoporto-do-mundo-em-setembro-3464"
+        },
+        {
+            "id": "cbs-ap-lajas-2005",
+            "title": "If He Builds It, Will They Come?",
+            "author": "Associated Press",
+            "publisher": "CBS News",
+            "date": "2005-09-29",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "contemporary_news_wire",
+            "language": "en",
+            "places": [
+                "lajas"
+            ],
+            "linkStatus": "active",
+            "note": "Source contemporary with the proposal to build a UFO airport in Lajas.",
+            "url": "https://www.cbsnews.com/news/if-he-builds-it-will-they-come/"
+        },
+        {
+            "id": "primera-hora-lajas-2010",
+            "title": "Ovnipuerto es sólo un rotulito con una nave",
+            "author": null,
+            "publisher": "Primera Hora",
+            "date": "2010-12-07",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "journalism",
+            "language": "es",
+            "places": [
+                "lajas"
+            ],
+            "linkStatus": "active",
+            "note": "Documents that the ovnipuerto never materialized as a prepared site; there was a sign on PR-303.",
+            "url": "https://www.primerahora.com/noticias/puerto-rico/notas/ovnipuerto-es-solo-un-rotulito-con-una-nave/"
+        },
+        {
+            "id": "san-clemente-ruta-ufologica",
+            "title": "Ruta Ufológica",
+            "author": "Departamento de Turismo",
+            "publisher": "Ilustre Municipalidad de San Clemente",
+            "date": null,
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "official_municipal_tourism",
+            "language": "es",
+            "places": [
+                "el-enladrillado"
+            ],
+            "linkStatus": "active",
+            "note": "Confirms the municipality's promotion of Chile's first Ruta Ufológica, leading to El Enladrillado.",
+            "url": "https://www.sanclemente.cl/turismo/rutas/"
+        },
+        {
+            "id": "visit-salta-cachi",
+            "title": "Cachi",
+            "author": null,
+            "publisher": "Visit Salta — Ministerio de Turismo y Deportes",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "official_provincial_tourism",
+            "language": "es",
+            "places": [
+                "cachi"
+            ],
+            "linkStatus": "active",
+            "note": "Classifies the Estrella de la Esperanza as a large-scale art installation and tourist attraction.",
+            "url": "https://visitsalta.ar/valles-calchaquies/cachi/"
+        },
+        {
+            "id": "la-nacion-cachi-2021",
+            "title": "Cachi. El misterio del suizo que construyó un ovnipuerto y desapareció",
+            "author": "María José Lucesole",
+            "publisher": "La Nación — Revista Lugares",
+            "date": "2021-06-10",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "journalism_interviews",
+            "language": "es",
+            "places": [
+                "cachi"
+            ],
+            "linkStatus": "active",
+            "note": "Detailed source for dimensions, chronology, collaborators, accounts and the 2019 reappearance; tell testimony apart from independent facts.",
+            "url": "https://www.lanacion.com.ar/revista-lugares/cachi-el-misterio-del-suizo-que-construyo-un-ovnipuerto-y-desaparecio-nid09062021/"
+        },
+        {
+            "id": "salta-legislature-cachi",
+            "title": "Diario de Sesiones — debate sobre el Ovnipuerto de Cachi",
+            "author": "Cámara de Diputados de la Provincia de Salta",
+            "publisher": "Cámara de Diputados de Salta",
+            "date": "2020",
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "legislative_record",
+            "language": "es",
+            "places": [
+                "cachi"
+            ],
+            "linkStatus": "active",
+            "note": "Records Catastro 319, state-owned land and the request to add the site to the provincial protection system; does not on its own prove the heritage listing was completed.",
+            "url": "https://leg.diputadosalta.gob.ar/documentos_legislativos/1544/download_file"
+        },
+        {
+            "id": "el-tribuno-jaisli-death",
+            "title": "Falleció el suizo Terry Jaisli, creador del ovnipuerto de Cachi",
+            "author": null,
+            "publisher": "El Tribuno",
+            "date": "2021-12-27",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "regional_news",
+            "language": "es",
+            "places": [
+                "cachi"
+            ],
+            "linkStatus": "active",
+            "note": "Reports Jaisli's death in Switzerland, at age 72, just before Christmas 2021.",
+            "url": "https://www.eltribuno.com/nota/2021-12-27-9-36-0-fallecio-el-suizo-terry-jaisli-creador-el-ovnipuerto-de-cachi-un-hombre-que-dejo-su-huella-en-salta"
+        },
+        {
+            "id": "radio-nacional-cachi",
+            "title": "La misteriosa historia del suizo que creó el primer ovnipuerto en Cachi",
+            "author": null,
+            "publisher": "Radio Nacional Argentina",
+            "date": "2023",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "public_radio_interview",
+            "language": "es",
+            "places": [
+                "cachi"
+            ],
+            "linkStatus": "active",
+            "note": "Interviews photojournalist Javier Corbalán and records construction from 2008 to 2012.",
+            "url": "https://cdn02.radionacional.com.ar/la-misteriosa-historia-del-suizo-que-creo-el-primer-ovnipuerto-en-cachi/"
+        },
+        {
+            "id": "opole-municipal-emilcin",
+            "title": "Tourist brochure — Emilcin, przystanek szósty",
+            "author": null,
+            "publisher": "Urząd Miejski w Opolu Lubelskim",
+            "date": null,
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "municipal_tourism_brochure",
+            "language": "pl",
+            "places": [
+                "emilcin"
+            ],
+            "linkStatus": "active",
+            "note": "Confirms the 2005 monument erected at the initiative of the Nautilus Foundation and reproduces its inscription.",
+            "url": "https://opolelubelskie.pl/sites/default/files/folder_do_dotkniecia.pdf"
+        },
+        {
+            "id": "lubelskie-tourism-emilcin",
+            "title": "Lubelskie — tajemnicze miejsca",
+            "author": null,
+            "publisher": "Lubelskie Travel",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "official_regional_tourism",
+            "language": "pl",
+            "places": [
+                "emilcin"
+            ],
+            "linkStatus": "active",
+            "note": "Institutional source for tourist use; its presentation of the encounter is promotional and must be labeled as narrative.",
+            "url": "https://lubelskie.travel/en/regiony/lubelskie/lubelskie-co-robic/lubelskie-tajemnicze-miejsca"
+        },
+        {
+            "id": "visitnepa-carbondale",
+            "title": "Roadside Attractions & Unique Things to Do — UFO Legends & Alien Art in Carbondale",
+            "author": null,
+            "publisher": "Lackawanna County Visitors Bureau",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "official_regional_tourism",
+            "language": "en",
+            "places": [
+                "carbondale"
+            ],
+            "linkStatus": "active",
+            "note": "Documents the modern plaque and the 2025 mural as tourism takes on the episode.",
+            "url": "https://www.visitnepa.org/things-to-do/unique-activities/"
+        },
+        {
+            "id": "pbs-wvia-carbondale",
+            "title": "The Day Carbondale Stood Still",
+            "author": "WVIA",
+            "publisher": "PBS / WVIA",
+            "date": "2025",
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "public_television_documentary",
+            "language": "en",
+            "places": [
+                "carbondale"
+            ],
+            "linkStatus": "active",
+            "note": "Video with testimony and context; suitable for embedding if the terms allow.",
+            "url": "https://www.pbs.org/video/the-day-carbondale-stood-still-pzrrpk/"
+        },
+        {
+            "id": "carbondale-news-1974",
+            "title": "UFO witnesses stick to their original stories",
+            "author": "Tom Moylan",
+            "publisher": "Carbondale News (transcript on RR0)",
+            "date": "1974-11-14",
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "contemporary_newspaper_transcription",
+            "language": "en",
+            "places": [
+                "carbondale"
+            ],
+            "linkStatus": "active",
+            "note": "A useful transcript, but the original issue must be located before it is cited definitively.",
+            "url": "https://rr0.org/time/1/9/7/4/11/14/UfoWitnessesStickToTheirOriginalStories_Moylan/index.html"
+        },
+        {
+            "id": "commons-stpaul-image",
+            "title": "UFO Landing Pad St. Paul.jpg",
+            "author": "Line Fault",
+            "publisher": "Wikimedia Commons",
+            "date": "2015-07-11",
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "licensed_photograph",
+            "language": "en",
+            "places": [
+                "st-paul"
+            ],
+            "linkStatus": "active",
+            "note": "CC BY-SA 4.0 license; current panoramic photograph.",
+            "url": "https://commons.wikimedia.org/wiki/File:UFO_Landing_Pad_St._Paul.jpg"
+        },
+        {
+            "id": "commons-angelholm-category",
+            "title": "Category: Ängelholm UFO Monument",
+            "author": "Multiple",
+            "publisher": "Wikimedia Commons",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "licensed_media_collection",
+            "language": "mul",
+            "places": [
+                "angelholm"
+            ],
+            "linkStatus": "active",
+            "note": "A set of 12 files; check the license and attribution of each item before use.",
+            "url": "https://commons.wikimedia.org/wiki/Category:%C3%84ngelholm_UFO_Monument"
+        },
+        {
+            "id": "commons-cachi-category",
+            "title": "Category: Ovnipuerto de Cachi",
+            "author": "Multiple",
+            "publisher": "Wikimedia Commons",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "licensed_media_collection",
+            "language": "mul",
+            "places": [
+                "cachi"
+            ],
+            "linkStatus": "active",
+            "note": "Three photographs, including an aerial view; check file by file.",
+            "url": "https://commons.wikimedia.org/wiki/Category:Ovnipuerto_de_Cachi"
+        },
+        {
+            "id": "houten-municipal-art",
+            "title": "Kerncollectie gemeente Houten",
+            "author": "Gemeente Houten",
+            "publisher": "Gemeente Houten",
+            "date": null,
+            "grade": "A",
+            "accessed": "2026-10-04",
+            "type": "municipal_collection_catalog",
+            "language": "nl",
+            "places": [
+                "candidate-houten"
+            ],
+            "linkStatus": "active",
+            "note": "Confirms the commission, the artists, the 2003 date and the work's components.",
+            "url": "https://houten.bestuurlijkeinformatie.nl/Document/View/d62438d5-53c9-4acf-85f2-24964f5a0ebd"
+        },
+        {
+            "id": "houten-public-art",
+            "title": "UFO landingsplaats",
+            "author": "Kunst om de Hoek",
+            "publisher": "Kunst om de Hoek",
+            "date": null,
+            "grade": "B",
+            "accessed": "2026-10-04",
+            "type": "public_art_catalog",
+            "language": "nl",
+            "places": [
+                "candidate-houten"
+            ],
+            "linkStatus": "active",
+            "note": "Official title, materials, location and symbolic function.",
+            "url": "https://www.kodh.nl/openbare-kunstwerken/ufo-landingsplaats/"
+        },
+        {
+            "id": "poland-wi-roadside",
+            "title": "UFO Landing Port, Poland, Wisconsin",
+            "author": null,
+            "publisher": "Roadside America",
+            "date": null,
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "roadside_attraction_report",
+            "language": "en",
+            "places": [
+                "candidate-poland-wisconsin"
+            ],
+            "linkStatus": "active",
+            "note": "Describes the structure, signage, owner and address; needs local confirmation.",
+            "url": "https://www.roadsideamerica.com/story/12256"
+        },
+        {
+            "id": "poland-wi-map",
+            "title": "UFO Landing Port Map",
+            "author": "OpenStreetMap contributors",
+            "publisher": "Mapcarta / OpenStreetMap",
+            "date": null,
+            "grade": "C",
+            "accessed": "2026-10-04",
+            "type": "collaborative_map",
+            "language": "en",
+            "places": [
+                "candidate-poland-wisconsin"
+            ],
+            "linkStatus": "active",
+            "note": "Gives coordinates and OSM node 4661421736; confirm against a land-registry source.",
+            "url": "https://mapcarta.com/N4661421736"
+        },
+        {
+            "id": "elmwood-proposal",
+            "title": "Elmwood and the Landing Pad That Was Never Built",
+            "author": null,
+            "publisher": "Urban Legends",
+            "date": "2026-09-01",
+            "grade": "F",
+            "accessed": "2026-10-04",
+            "type": "secondary_web_article",
+            "language": "en",
+            "places": [
+                "candidate-elmwood-wisconsin"
+            ],
+            "linkStatus": "active",
+            "note": "A discovery lead only; the never-built proposal needs contemporary confirmation.",
+            "url": "https://urblegends.com/en/legends/elmwood-wisconsin"
+        }
+    ],
+    "credits": [
+        {
+            "case": "st-paul",
+            "file": "UFO Landing Pad St. Paul.jpg",
+            "author": "Line Fault",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:UFO_Landing_Pad_St._Paul.jpg"
+        },
+        {
+            "case": "angelholm",
+            "file": "UFO memorial.jpg",
+            "author": "ShwSie (talk)",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:UFO_memorial.jpg"
+        },
+        {
+            "case": "ares",
+            "file": "Arès 33 Ovniport1.jpg",
+            "author": "Henry SALOMÉ",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ar%C3%A8s_33_Ovniport1.jpg"
+        },
+        {
+            "case": "wycliffe-well",
+            "file": "Wycliffe well abandoned restaurant.jpg",
+            "author": "Wycliffewellvisitor",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wycliffe_well_abandoned_restaurant.jpg"
+        },
+        {
+            "case": "green-river",
+            "file": "Sweetwater County Wyoming Incorporated and Unincorporated areas Green River Highlighted 5633740.svg",
+            "author": "DemocraticLuntz",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweetwater_County_Wyoming_Incorporated_and_Unincorporated_areas_Green_River_Highlighted_5633740.svg"
+        },
+        {
+            "case": "barra-do-garcas",
+            "file": "Discoportobarragarcas.jpg",
+            "author": "Adelano Lázaro",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Discoportobarragarcas.jpg"
+        },
+        {
+            "case": "lajas",
+            "file": "Ruta Extraterrestre de Puerto Rico (2025)-1.jpg",
+            "author": "Ligocsicnarf89",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruta_Extraterrestre_de_Puerto_Rico_(2025)-1.jpg"
+        },
+        {
+            "case": "el-enladrillado",
+            "file": "Enladrillado Reserva Nacional Altos de Lircay 10.jpg",
+            "author": "Natalia Reyes Escobar",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enladrillado_Reserva_Nacional_Altos_de_Lircay_10.jpg"
+        },
+        {
+            "case": "cachi",
+            "file": "Ovnipuerto de Cachi desde el aire.jpg",
+            "author": "nraliessi",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ovnipuerto_de_Cachi_desde_el_aire.jpg"
+        },
+        {
+            "case": "emilcin",
+            "file": "Emilcin-pomnik.jpg",
+            "author": "Lukke at Polish Wikipedia",
+            "license": "CC BY-SA 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emilcin-pomnik.jpg"
+        },
+        {
+            "case": "carbondale",
+            "file": "Lackawanna County Pennsylvania Incorporated and Unincorporated areas Carbondale Highlighted.svg",
+            "author": "DemocraticLuntz",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lackawanna_County_Pennsylvania_Incorporated_and_Unincorporated_areas_Carbondale_Highlighted.svg"
+        },
+        {
+            "case": "lages",
+            "file": "SantaCatarina RM Lages.svg",
+            "author": "Marcos Elias de Oliveira Júnior",
+            "license": "CC BY 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SantaCatarina_RM_Lages.svg"
+        }
+    ],
+    "limitations": [
+        "No formal requests were made to public archives in this round.",
+        "Paid newspaper databases were not purchased.",
+        "Archived URLs have not yet been checked item by item on the Internet Archive.",
+        "Some coordinates rely on crowdsourced databases and remain marked as provisional.",
+        "The Green River, Carbondale and Lages images are location maps, not photographs of the site researched.",
+        "As of this revision, no specific public source has confirmed a built structure called OVNIPORTO Lages."
+    ]
+}

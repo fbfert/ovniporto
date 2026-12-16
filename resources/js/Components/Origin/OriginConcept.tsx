@@ -2,7 +2,7 @@ import { ConceptImage } from '@/Components/Ui/ConceptImage';
 import { hasConcept } from '@/Components/Ui/Picture';
 import { NightSkyArt } from '@/Components/Ui/Polaroid';
 import { Badge } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 /** Illustrated scenes of /origem (prompts in docs/ovniporto-ilustracoes-origem.md); some may still be pending. */
 export const ORIGIN_CONCEPTS = [

@@ -1,7 +1,7 @@
 import type { Page } from '@playwright/test';
 import { expect } from './expect';
 import { resolve } from 'node:path';
-import { longDate, t } from '../../resources/js/i18n/pt-BR';
+import { longDate, t } from '../../resources/js/i18n';
 
 /** A real JPEG with EXIF (Make, DateTimeOriginal 2026-09-30 21:14, GPS in Lages), XMP and IPTC; built by tests/Support/JpegWithExif.php. */
 export const PHOTO_WITH_EXIF = resolve('e2e/fixtures/ceu-com-exif.jpg');

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Button } from '@/Components/Ui/Button';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 /** "Carregar mais": asks for the next page; disappears when there is nothing left. */
 export function LoadMore({

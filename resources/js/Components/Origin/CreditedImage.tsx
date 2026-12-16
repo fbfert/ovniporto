@@ -1,10 +1,10 @@
 import manifest from '@/data/origin-images.json';
 import { ManifestPicture, type ManifestEntry } from '@/Components/Ui/Picture';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import type { ImageCredit } from '@/types/origin';
 
 const entries: Record<string, ManifestEntry | undefined> = manifest;
-const copy = t.origin.credit;
+const copy = lazySection(() => t.origin.credit);
 
 /**
  * A third-party image of the origin pages. The credit (author, licence with its link, source page)

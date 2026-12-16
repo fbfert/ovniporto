@@ -2,10 +2,12 @@
 
 namespace App\Infrastructure\Persistence\Eloquent;
 
+use App\Domain\Localization\TranslatableSubject;
 use App\Domain\Region\Contracts\RegionPartnerRepository;
 use App\Domain\Region\Data\PartnerCard;
 use App\Domain\Region\PartnerPublication;
 use App\Domain\Region\PartnerType;
+use App\Infrastructure\Localization\TranslationOverlay;
 use App\Models\RegionPartner;
 use DateTimeInterface;
 use Illuminate\Database\Eloquent\Builder;
@@ -13,6 +15,8 @@ use Illuminate\Support\Facades\Storage;
 
 final class EloquentRegionPartnerRepository implements RegionPartnerRepository
 {
+    public function __construct(private readonly TranslationOverlay $overlay) {}
+
     public function featuredPublished(int $limit): array
     {
         return $this->publishedQuery()
@@ -47,6 +51,7 @@ final class EloquentRegionPartnerRepository implements RegionPartnerRepository
         }
 
         return $query->get()
+            ->pipe(fn ($models) => $this->overlay->collection(TranslatableSubject::RegionPartner, $models))
             ->filter(fn (RegionPartner $p) => $this->isPublic($p))
             ->map(fn (RegionPartner $p) => $this->listing($p))
             ->values()
@@ -60,7 +65,7 @@ final class EloquentRegionPartnerRepository implements RegionPartnerRepository
 
     public function findPublished(string $slug): ?array
     {
-        $partner = $this->publishedQuery()->where('slug', $slug)->first();
+        $partner = $this->overlay->one(TranslatableSubject::RegionPartner, $this->publishedQuery()->where('slug', $slug)->first());
         if ($partner === null || ! $this->isPublic($partner)) {
             return null;
         }

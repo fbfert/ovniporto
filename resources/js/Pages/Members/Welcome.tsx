@@ -7,11 +7,11 @@ import { TextField } from '@/Components/Ui/Fields';
 import { NightSkyArt, Polaroid } from '@/Components/Ui/Polaroid';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import { track } from '@/lib/analytics';
 
-const copy = t.members;
+const copy = lazySection(() => t.members);
 
 type Availability = { state: 'idle' | 'checking' } | { state: 'free' } | { state: 'taken'; message: string };
 

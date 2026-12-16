@@ -12,7 +12,7 @@ import { SouvenirsSection } from '@/Components/Home/SouvenirsSection';
 import { WelcomeSection } from '@/Components/Home/WelcomeSection';
 import { SeoHead } from '@/Components/Layout/SeoHead';
 import { Marquee } from '@/Components/Ui/Marquee';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { HomeProps, SharedProps } from '@/types';
 

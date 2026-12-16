@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { SaucerShape } from '@/Components/Scene/Art';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import type { CachiVideo } from '@/types/origin';
 
-const copy = t.origin.video;
+const copy = lazySection(() => t.origin.video);
 
 /**
  * A video of the dossier. YouTube videos show a local poster and load the no-cookie player only

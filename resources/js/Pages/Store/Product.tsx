@@ -9,12 +9,14 @@ import { ChipGroup } from '@/Components/Ui/Fields';
 import { Section } from '@/Components/Ui/Section';
 import { TicketCard } from '@/Components/Ui/TicketCard';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { lazySection, money, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { ProductCard, SharedProps } from '@/types';
 import { track } from '@/lib/analytics';
+import { localizePath } from '@/i18n/paths';
+import { BrazilOnlyNote } from '@/Components/Store/BrazilOnlyNote';
 
-const copy = t.storePage;
+const copy = lazySection(() => t.storePage);
 
 interface Variant {
     id: number;
@@ -68,7 +70,7 @@ export default function ProductPage({ product, related }: Props) {
             <SeoHead />
             <Section tone="dark" pattern="stars" innerClassName="pt-32! sm:pt-36!">
                 <Link
-                    href="/loja"
+                    href={localizePath('/loja')}
                     className="min-h-11 text-sm font-semibold text-moonlight/75 underline underline-offset-4"
                 >
                     ← {copy.back}
@@ -148,6 +150,7 @@ export default function ProductPage({ product, related }: Props) {
                         )}
 
                         <div className="mt-10">
+                            <BrazilOnlyNote className="mb-4" />
                             {variant && <ShippingQuote request={requestQuote(variant.id, quantity)} />}
                         </div>
 
@@ -183,7 +186,7 @@ export default function ProductPage({ product, related }: Props) {
                         {related.map((item) => (
                             <li key={item.id}>
                                 <TicketCard
-                                    href={`/loja/${item.slug}`}
+                                    href={localizePath(`/loja/${item.slug}`)}
                                     label={item.label}
                                     title={item.name}
                                     price={money(item.priceCents)}

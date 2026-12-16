@@ -1,8 +1,9 @@
 import { Link } from '@inertiajs/react';
 import { SealArt } from '@/Components/Brand/Seal';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.members;
+const copy = lazySection(() => t.members);
 
 /** Google's mark in its own colors: the one place a third-party brand appears, on the button that goes to it. */
 function GoogleMark() {
@@ -45,11 +46,11 @@ export function LoginPanel() {
             </a>
             <p className="mt-6 font-script text-xl text-beam-glow">{copy.loginFootnote}</p>
             <p className="mt-3 text-sm opacity-70">
-                <Link href="/termos" className="underline underline-offset-4">
+                <Link href={localizePath('/termos')} className="underline underline-offset-4">
                     {copy.terms}
                 </Link>
                 {' · '}
-                <Link href="/privacidade" className="underline underline-offset-4">
+                <Link href={localizePath('/privacidade')} className="underline underline-offset-4">
                     {copy.privacy}
                 </Link>
             </p>

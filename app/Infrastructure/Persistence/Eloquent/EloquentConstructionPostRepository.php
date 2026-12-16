@@ -2,18 +2,23 @@
 
 namespace App\Infrastructure\Persistence\Eloquent;
 
+use App\Domain\Localization\TranslatableSubject;
 use App\Domain\Place\Contracts\ConstructionPostRepository;
+use App\Infrastructure\Localization\TranslationOverlay;
 use App\Models\ConstructionPost;
 use Illuminate\Support\Facades\Storage;
 
 final class EloquentConstructionPostRepository implements ConstructionPostRepository
 {
+    public function __construct(private readonly TranslationOverlay $overlay) {}
+
     public function published(): array
     {
         return ConstructionPost::query()
             ->published()
             ->latest('published_at')
             ->get()
+            ->pipe(fn ($models) => $this->overlay->collection(TranslatableSubject::ConstructionPost, $models))
             ->map(fn (ConstructionPost $post) => $this->card($post))
             ->values()
             ->all();
@@ -21,7 +26,7 @@ final class EloquentConstructionPostRepository implements ConstructionPostReposi
 
     public function findPublished(string $slug): ?array
     {
-        $post = ConstructionPost::query()->published()->where('slug', $slug)->first();
+        $post = $this->overlay->one(TranslatableSubject::ConstructionPost, ConstructionPost::query()->published()->where('slug', $slug)->first());
         if ($post === null) {
             return null;
         }

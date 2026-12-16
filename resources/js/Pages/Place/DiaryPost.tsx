@@ -6,11 +6,12 @@ import { Button } from '@/Components/Ui/Button';
 import { ContentImage } from '@/Components/Ui/Picture';
 import { Section } from '@/Components/Ui/Section';
 import { Badge } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import { postDate, type DiaryPostCard } from './Diary';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.diaryPage;
+const copy = lazySection(() => t.diaryPage);
 
 interface Post extends DiaryPostCard {
     bodyHtml: string;
@@ -65,7 +66,7 @@ export default function DiaryPost({ post }: { post: Post }) {
                         </section>
                     )}
                     <div className="mt-14">
-                        <Button href="/obra" variant="secondary">
+                        <Button href={localizePath('/obra')} variant="secondary">
                             {copy.back}
                         </Button>
                     </div>

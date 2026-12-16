@@ -1,5 +1,5 @@
 import { RevealItem } from '@/Components/Ui/Reveal';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 /** Grid columns a single stub covers, so free slots read as one "coming soon" space, not repeated boxes. */
 const SPAN: Record<number, string> = {

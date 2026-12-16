@@ -3,9 +3,9 @@ import { useState, type FormEvent } from 'react';
 import { Button } from '@/Components/Ui/Button';
 import { CheckboxField, ChipGroup, TextareaField, TextField } from '@/Components/Ui/Fields';
 import { Modal } from '@/Components/Ui/Modal';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 
-const copy = t.collaborator;
+const copy = lazySection(() => t.collaborator);
 
 /** Errors of "areas.0" etc. are shown under the chips together with "areas". */
 const areasError = (errors: Record<string, string | undefined>) =>

@@ -2,6 +2,7 @@
 
 namespace App\Mail;
 
+use App\Mail\Support\LocalizedMailView;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Mail\Mailable;
@@ -16,11 +17,11 @@ class SightingApprovedMail extends Mailable implements ShouldQueue
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'Aprovado pela torre: seu relato está no Livro');
+        return new Envelope(subject: __('Aprovado pela torre: seu relato está no Livro'));
     }
 
     public function content(): Content
     {
-        return new Content(view: 'mail.sighting-approved');
+        return new Content(view: LocalizedMailView::for('mail.sighting-approved'));
     }
 }

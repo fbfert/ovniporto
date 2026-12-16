@@ -23,18 +23,19 @@ import { Starfield } from '@/Components/Scene/Starfield';
 import { Button } from '@/Components/Ui/Button';
 import { useDraft } from '@/hooks/useDraft';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { ease } from '@/lib/motion';
 import { track } from '@/lib/analytics';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.report;
+const copy = lazySection(() => t.report);
 const DRAFT_KEY = 'ovniporto:relato';
-const TITLES: Record<Step, string> = {
+const titles = (): Record<Step, string> => ({
     1: copy.what.title,
     2: copy.photos.title,
     3: copy.when.title,
     4: copy.review.title,
-};
+});
 
 /** Server field → the step that owns it, so an error sends the person back to the right screen. */
 const FIELD_STEP: Record<string, Step> = {
@@ -187,12 +188,12 @@ export default function Report({ nickname, today, lages, limits, editing }: Prop
 
             <header className="sticky top-0 z-20 bg-night/90 px-5 pt-4 pb-3 backdrop-blur-[10px]">
                 <div className="mx-auto flex max-w-2xl items-center justify-between gap-4">
-                    <Link href="/" aria-label={t.nav.home}>
+                    <Link href={localizePath('/')} aria-label={t.nav.home}>
                         <Seal size="sm" />
                     </Link>
                     <p className="text-sm font-semibold text-moonlight/70">{copy.progress(draft.step)}</p>
                     <Link
-                        href="/"
+                        href={localizePath('/')}
                         aria-label={t.form.close}
                         className="inline-flex size-11 press items-center justify-center rounded-full ring-1 ring-moonlight/20"
                     >
@@ -251,7 +252,7 @@ export default function Report({ nickname, today, lages, limits, editing }: Prop
                             tabIndex={-1}
                             className="font-display text-[clamp(1.6rem,1.1rem+2.4vw,2.4rem)] leading-tight font-extrabold tracking-[0.03em] uppercase outline-none"
                         >
-                            {TITLES[draft.step]}
+                            {titles()[draft.step]}
                             {draft.step === 2 && (
                                 <span className="ml-3 align-middle font-script text-2xl font-normal tracking-normal text-beam-glow normal-case">
                                     {copy.photos.optional}

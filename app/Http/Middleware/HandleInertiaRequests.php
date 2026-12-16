@@ -5,6 +5,7 @@ namespace App\Http\Middleware;
 use App\Application\Content\UseCases\GetCommunityLinks;
 use App\Application\Manual\UseCases\FindManualSection;
 use App\Application\Orders\UseCases\ManageCart;
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Manual\InvalidManualData;
 use App\Domain\Panel\PanelArea;
 use App\Http\Seo\Seo;
@@ -28,6 +29,8 @@ class HandleInertiaRequests extends Middleware
         return [
             ...parent::share($request),
             'appUrl' => rtrim((string) config('app.url'), '/'),
+            // The page's language ("pt-BR", "es", "en"), set by App\Http\Middleware\SetLocale.
+            'locale' => SiteLocale::current()->value,
             'currentUrl' => $request->url(),
             // Default sharing metadata by route name; content pages pass their own 'seo' prop.
             'seo' => fn () => Seo::forRoute($request->route()?->getName())->toArray(),

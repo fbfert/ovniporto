@@ -69,7 +69,7 @@ final readonly class ContentSeo
         }
 
         $sighting = $page['sighting'];
-        $date = Carbon::parse($sighting['observedDate'])->locale('pt_BR')->translatedFormat('j \d\e F \d\e Y');
+        $date = Carbon::parse($sighting['observedDate'])->locale(app()->getLocale())->isoFormat('LL');
 
         return new Seo(
             title: Seo::text("sighting_types.{$sighting['type']}").' · '.$date,

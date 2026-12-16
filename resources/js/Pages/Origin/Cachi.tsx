@@ -14,11 +14,12 @@ import { Reveal } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
 import manifest from '@/data/origin-images.json';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { CachiChapter, CachiDossier, CachiSummary, ImageCredits } from '@/types/origin';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.origin.cachiPage;
+const copy = lazySection(() => t.origin.cachiPage);
 const entries: Record<string, ManifestEntry | undefined> = manifest;
 
 const isConcept = (slug: string | undefined): slug is OriginConceptSlug =>
@@ -383,9 +384,9 @@ export default function Cachi({ dossier, images }: { dossier: CachiDossier; imag
                     <p className="font-display text-xl font-extrabold tracking-[0.04em] uppercase">{copy.nextTitle}</p>
                     <p className="max-w-[52ch] leading-relaxed text-moonlight/75">{copy.nextBody}</p>
                     <div className="flex flex-wrap justify-center gap-3">
-                        <Button href="/origem/atlas">{copy.nextCta}</Button>
+                        <Button href={localizePath('/origem/atlas')}>{copy.nextCta}</Button>
                         <Link
-                            href="/origem"
+                            href={localizePath('/origem')}
                             className="inline-flex min-h-11 items-center px-3 font-semibold text-moonlight/80 underline underline-offset-4 hover:text-beam-glow"
                         >
                             {t.origin.backToOrigin}

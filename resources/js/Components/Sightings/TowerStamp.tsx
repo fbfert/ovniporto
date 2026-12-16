@@ -1,5 +1,5 @@
 import { useId } from 'react';
-import { shortDate, t } from '@/i18n/pt-BR';
+import { shortDate, t } from '@/i18n';
 
 /** Rubber stamp in beam green, slightly crooked: "APROVADO PELA TORRE" with the publication date. */
 export function TowerStamp({ date, className = '' }: { date: string; className?: string }) {

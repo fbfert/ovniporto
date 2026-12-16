@@ -4,7 +4,7 @@ import { createPortal } from 'react-dom';
 import { CloseIcon } from '@/Components/Icons';
 import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { ease } from '@/lib/motion';
 
 const noopSubscribe = () => () => {};

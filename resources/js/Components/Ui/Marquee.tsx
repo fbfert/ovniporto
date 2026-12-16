@@ -1,5 +1,5 @@
 import { useId, useState } from 'react';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 const FLAG_COLORS = ['var(--color-car)', 'var(--color-beam)', 'var(--color-moonlight)', 'var(--color-beam-glow)'];
 

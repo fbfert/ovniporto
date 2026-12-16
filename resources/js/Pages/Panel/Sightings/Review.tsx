@@ -7,7 +7,7 @@ import { Button } from '@/Components/Ui/Button';
 import { CheckboxField } from '@/Components/Ui/Fields';
 import { Badge, Display } from '@/Components/Ui/Typography';
 import { useShortcuts } from '@/hooks/useShortcuts';
-import { longDate, t } from '@/i18n/pt-BR';
+import { longDate, t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 import type { SharedProps } from '@/types';
 

@@ -1,4 +1,4 @@
-import { shortDate, t } from '@/i18n/pt-BR';
+import { shortDate, t } from '@/i18n';
 
 const copy = t.panel.home;
 

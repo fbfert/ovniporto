@@ -26,6 +26,8 @@ export interface GradeMeaning {
 export interface LabelledValue {
     label: string;
     value: string;
+    /** Atlas facts: the Portuguese label, the same in every language. */
+    key?: string;
 }
 
 export interface CachiCase {

@@ -6,8 +6,9 @@ import { NightSkyArt } from '@/Components/Ui/Polaroid';
 import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import type { PartnerCard } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
 /** Section 08. Partners who agreed to be listed; until then, an invitation instead of a hole. */
 export function RegionSection({ partners, contactEmail }: { partners: PartnerCard[]; contactEmail: string }) {
@@ -22,7 +23,7 @@ export function RegionSection({ partners, contactEmail }: { partners: PartnerCar
                         {t.region.title}
                     </Display>
                 </div>
-                <Button href="/regiao" variant="secondary">
+                <Button href={localizePath('/regiao')} variant="secondary">
                     {t.region.all}
                 </Button>
             </div>
@@ -32,7 +33,7 @@ export function RegionSection({ partners, contactEmail }: { partners: PartnerCar
                     {partners.map((partner) => (
                         <RevealItem as="li" key={partner.slug}>
                             <Link
-                                href={`/regiao#${partner.slug}`}
+                                href={localizePath(`/regiao#${partner.slug}`)}
                                 className="group flex items-center gap-4 rounded-[22px] bg-moonlight p-3 ring-1 ring-night/10 transition-shadow duration-300 ease-snap hover:shadow-lift"
                             >
                                 <div className="relative size-24 shrink-0 overflow-hidden rounded-2xl bg-night-blue">

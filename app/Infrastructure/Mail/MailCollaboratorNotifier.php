@@ -2,6 +2,7 @@
 
 namespace App\Infrastructure\Mail;
 
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Members\MemberRole;
 use App\Domain\Origin\Contracts\CollaboratorNotifier;
 use App\Domain\Privacy\MailingList;
@@ -15,7 +16,8 @@ final class MailCollaboratorNotifier implements CollaboratorNotifier
 {
     public function applied(int $collaboratorId, string $name, string $email): void
     {
-        Mail::to($email)->queue(new CollaboratorThanksMail($name, UnsubscribeLinks::to(MailingList::Collaboration, $collaboratorId)));
+        $locale = SiteLocale::current();
+        Mail::to($email)->locale($locale->laravel())->queue(new CollaboratorThanksMail($name, UnsubscribeLinks::to(MailingList::Collaboration, $collaboratorId, $locale)));
 
         Member::query()
             ->where('role', MemberRole::Admin->value)

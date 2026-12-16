@@ -2,6 +2,9 @@
 
 namespace App\Http\Seo;
 
+use App\Domain\Localization\SiteLocale;
+use App\Http\Localization\LocalizedPaths;
+use App\Http\Localization\LocalizedRoutes;
 use Illuminate\Contracts\Support\Arrayable;
 
 /**
@@ -24,10 +27,12 @@ final readonly class Seo implements Arrayable
         public array $jsonLd = [],
     ) {}
 
-    /** A page described in lang/pt_BR/seo.php; unknown pages are titled by the site and kept out of the index. */
+    /** A page described in lang/{locale}/seo.php; unknown pages are titled by the site and kept out of the index. */
     public static function forRoute(?string $routeName): self
     {
-        // Route names contain dots, so they index the array instead of the translation key.
+        // Route names contain dots, so they index the array instead of the translation key;
+        // "es.origin" is described under "origin".
+        $routeName = LocalizedRoutes::baseName($routeName);
         /** @var array<string, array{title?: ?string, description?: string, image?: string, index?: bool}> $pages */
         $pages = self::text('pages');
         $page = $routeName === null ? null : ($pages[$routeName] ?? null);
@@ -51,7 +56,7 @@ final readonly class Seo implements Arrayable
         return new self($this->title, $this->description, $this->image, $this->type, false, $this->jsonLd);
     }
 
-    /** @return array{title: ?string, fullTitle: string, description: string, canonical: string, image: string, type: string, robots: string, jsonLd: list<array<string, mixed>>} */
+    /** @return array{title: ?string, fullTitle: string, description: string, canonical: string, image: string, type: string, robots: string, jsonLd: list<array<string, mixed>>, locale: string, ogLocale: string, alternates: list<array{locale: string, href: string}>} */
     public function toArray(): array
     {
         $siteName = (string) self::text('site_name');
@@ -65,7 +70,31 @@ final readonly class Seo implements Arrayable
             'type' => $this->type,
             'robots' => $this->indexable ? 'index, follow' : 'noindex, nofollow',
             'jsonLd' => $this->jsonLd,
+            'locale' => SiteLocale::current()->value,
+            'ogLocale' => SiteLocale::current()->openGraph(),
+            'alternates' => self::alternates(),
         ];
+    }
+
+    /**
+     * The same page in every language (hreflang), with Portuguese as x-default; none on pages that
+     * exist only in Portuguese.
+     *
+     * @return list<array{locale: string, href: string}>
+     */
+    public static function alternates(): array
+    {
+        $path = '/'.trim(request()->path(), '/');
+        $alternates = [];
+        foreach (SiteLocale::cases() as $locale) {
+            $href = LocalizedPaths::switch($path, $locale);
+            if ($href === null) {
+                return [];
+            }
+            $alternates[] = ['locale' => $locale->value, 'href' => self::appUrl().($href === '/' ? '' : $href)];
+        }
+
+        return $alternates;
     }
 
     /** Built on APP_URL (not on the request), so it stays https behind the proxy and drops the query string. */
@@ -84,6 +113,6 @@ final readonly class Seo implements Arrayable
     /** @param array<string, string> $replace */
     public static function text(string $key, array $replace = []): mixed
     {
-        return trans("seo.{$key}", $replace, 'pt_BR');
+        return trans("seo.{$key}", $replace);
     }
 }

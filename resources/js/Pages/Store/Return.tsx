@@ -6,10 +6,11 @@ import { Button } from '@/Components/Ui/Button';
 import { SelectField, TextareaField, TextField } from '@/Components/Ui/Fields';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.returnRequest;
+const copy = lazySection(() => t.returnRequest);
 
 interface Props {
     /** Filled when the link came from the order page (?pedido=OVP-...). */
@@ -206,7 +207,7 @@ function Stub({ protocol }: { protocol: string | null }) {
                     {protocol ? copy.sentLead : copy.sentNoProtocol}
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
-                    <Button href="/loja" tone="dark">
+                    <Button href={localizePath('/loja')} tone="dark">
                         {copy.backToStore}
                     </Button>
                     <Button

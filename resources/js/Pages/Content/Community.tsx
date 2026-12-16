@@ -7,10 +7,10 @@ import { Button } from '@/Components/Ui/Button';
 import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 
-const copy = t.communityPage;
+const copy = lazySection(() => t.communityPage);
 
 interface Rule {
     title: string;

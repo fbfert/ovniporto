@@ -5,10 +5,11 @@ import { Starfield } from '@/Components/Scene/Starfield';
 import { Button } from '@/Components/Ui/Button';
 import { Display } from '@/Components/Ui/Typography';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { ease } from '@/lib/motion';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.report.sent;
+const copy = lazySection(() => t.report.sent);
 
 /** The saucer takes the report up: one slow rise, then it hovers. */
 export default function Submitted() {
@@ -40,8 +41,8 @@ export default function Submitted() {
                 <p className="mt-5 text-lg leading-relaxed text-moonlight/85">{copy.lead}</p>
                 <p className="mt-2 text-moonlight/70">{copy.email}</p>
                 <div className="mt-10 flex flex-wrap justify-center gap-3">
-                    <Button href="/conta?aba=relatos">{copy.mine}</Button>
-                    <Button href="/" variant="secondary" tone="dark">
+                    <Button href={localizePath('/conta?aba=relatos')}>{copy.mine}</Button>
+                    <Button href={localizePath('/')} variant="secondary" tone="dark">
                         {copy.home}
                     </Button>
                 </div>

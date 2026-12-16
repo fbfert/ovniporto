@@ -1,5 +1,5 @@
 import { MinusIcon, PlusIcon } from '@/Components/Icons';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 /** − 3 + with 44px targets; the number itself is announced as the field's value. */
 export function QuantityStepper({

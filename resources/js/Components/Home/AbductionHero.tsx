@@ -6,7 +6,7 @@ import { Badge } from '@/Components/Ui/Typography';
 import { ARAUCARIAS, AraucariaShape, SaucerShape, SERRA, YellowCarShape } from '@/Components/Scene/Art';
 import { Starfield } from '@/Components/Scene/Starfield';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { easeFn } from '@/lib/motion';
 
 const CAR = { x: 800, y: 873 };

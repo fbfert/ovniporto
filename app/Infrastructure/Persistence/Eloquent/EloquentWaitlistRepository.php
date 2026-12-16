@@ -3,6 +3,7 @@
 namespace App\Infrastructure\Persistence\Eloquent;
 
 use App\Domain\Campaign\Contracts\WaitlistRepository;
+use App\Domain\Localization\SiteLocale;
 use App\Models\NewsletterSubscriber;
 
 final class EloquentWaitlistRepository implements WaitlistRepository
@@ -11,7 +12,7 @@ final class EloquentWaitlistRepository implements WaitlistRepository
     {
         $subscriber = NewsletterSubscriber::query()->firstOrCreate(
             ['email' => $email],
-            ['source' => $source, 'consent_text' => $consentText, 'consented_at' => now()],
+            ['source' => $source, 'consent_text' => $consentText, 'consented_at' => now(), 'locale' => SiteLocale::current()->value],
         );
 
         return $subscriber->wasRecentlyCreated ? $subscriber->id : null;

@@ -4,9 +4,9 @@ import { Reveal } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
 import { GAME_URL } from '@/Components/Layout/nav';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 
-const copy = t.gameSection;
+const copy = lazySection(() => t.gameSection);
 const BEACON_COUNT = 16;
 
 /** The sixteen runway beacons Bento lights in the game's story, switching on one after another. */

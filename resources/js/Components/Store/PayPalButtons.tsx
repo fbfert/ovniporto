@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 
-const copy = t.pay;
+const copy = lazySection(() => t.pay);
 
 /** The slice of the PayPal JS SDK we use. */
 interface PayPalNamespace {

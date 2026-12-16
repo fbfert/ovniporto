@@ -1,11 +1,11 @@
 import { BeamIcon, StarIcon, UfoIcon } from '@/Components/Icons';
 import { ChipGroup, TextareaField } from '@/Components/Ui/Fields';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import type { DraftUpdate, ReportDraft } from './draft';
 
-const copy = t.report.what;
+const copy = lazySection(() => t.report.what);
 
-const TYPES = [
+const types = () => [
     { value: 'light', label: copy.types.light!, icon: <StarIcon size="1.05rem" /> },
     { value: 'object', label: copy.types.object!, icon: <UfoIcon size="1.05rem" /> },
     { value: 'trail', label: copy.types.trail!, icon: <BeamIcon size="1.05rem" /> },
@@ -28,7 +28,7 @@ export function StepWhat({
             <ChipGroup
                 tone="dark"
                 label={copy.typeLabel}
-                options={TYPES}
+                options={types()}
                 value={draft.type}
                 onChange={(type) => update({ type })}
                 error={errors.type}

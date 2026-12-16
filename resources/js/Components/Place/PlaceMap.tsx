@@ -1,5 +1,5 @@
 import { LazyMap, ovniportoMarker } from '@/Components/Map/LazyMap';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 export { OVNIPORTO_COORDS } from '@/Components/Map/LazyMap';
 

@@ -1,6 +1,6 @@
 import { Link } from '@inertiajs/react';
 import type { ReactNode } from 'react';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import type { NavItem } from './nav';
 
 /** A menu entry: an Inertia link inside the site, a new tab (with a spoken hint) for sites outside it. */

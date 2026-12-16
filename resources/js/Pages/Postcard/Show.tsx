@@ -4,10 +4,10 @@ import { SeoHead } from '@/Components/Layout/SeoHead';
 import { FlipPostcard } from '@/Components/Postcard/FlipPostcard';
 import { PostcardShare } from '@/Components/Postcard/PostcardShare';
 import { Section } from '@/Components/Ui/Section';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 
-const copy = t.postcardPage;
+const copy = lazySection(() => t.postcardPage);
 
 export default function PostcardPage({ shareUrl, imageUrl }: { shareUrl: string; imageUrl: string }) {
     return (

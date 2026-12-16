@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { CollaboratorForm } from './CollaboratorForm';
 
 vi.mock('@inertiajs/react', () => ({

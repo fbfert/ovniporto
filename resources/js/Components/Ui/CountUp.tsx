@@ -1,6 +1,7 @@
 import { animate, useInView } from 'motion/react';
 import { useEffect, useRef } from 'react';
 import { ease } from '@/lib/motion';
+import { intlLocale } from '@/i18n';
 
 /**
  * Counts from 0 to `value` the first time it scrolls into view. The server
@@ -29,7 +30,7 @@ export function CountUp({ value, className = '' }: { value: number; className?: 
             duration: Math.min(1.6, 0.6 + value / 60),
             ease: ease.snap,
             onUpdate: (v) => {
-                el.textContent = Math.round(v).toLocaleString('pt-BR');
+                el.textContent = Math.round(v).toLocaleString(intlLocale());
             },
         });
         return () => controls.stop();
@@ -37,7 +38,7 @@ export function CountUp({ value, className = '' }: { value: number; className?: 
 
     return (
         <span ref={ref} className={`tabular-nums ${className}`}>
-            {value.toLocaleString('pt-BR')}
+            {value.toLocaleString(intlLocale())}
         </span>
     );
 }

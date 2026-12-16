@@ -11,11 +11,11 @@ import { Picture } from '@/Components/Ui/Picture';
 import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { PlaceSpace } from '@/types';
 
-const copy = t.placePage;
+const copy = lazySection(() => t.placePage);
 const PHASES = [1, 2, 3, 4] as const;
 const SKY_ICONS = [<BeamIcon key="light" />, <CompassIcon key="paths" />, <StampIcon key="qr" />];
 const GOOGLE_MAPS = `https://www.google.com/maps/search/?api=1&query=${OVNIPORTO_COORDS.join(',')}`;

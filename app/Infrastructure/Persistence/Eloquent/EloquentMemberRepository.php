@@ -110,6 +110,11 @@ final class EloquentMemberRepository implements MemberRepository
         Member::query()->whereKey($memberId)->update(['last_seen_at' => $at, 'inactivity_notice_sent_at' => null, 'inactivity_alerted_at' => null]);
     }
 
+    public function setLocale(int $memberId, string $locale): void
+    {
+        Member::query()->whereKey($memberId)->update(['locale' => $locale]);
+    }
+
     public function dueForInactivityNotice(DateTimeInterface $lastSeenBefore, int $limit): array
     {
         return $this->inactiveSince($lastSeenBefore)

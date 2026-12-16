@@ -2,7 +2,7 @@ import { useForm } from '@inertiajs/react';
 import type { FormEvent } from 'react';
 import { Button } from '@/Components/Ui/Button';
 import { CheckboxField, TextField } from '@/Components/Ui/Fields';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { track } from '@/lib/analytics';
 
 /** "Avise-me da campanha": e-mail + explicit consent, double opt-in on the server. */

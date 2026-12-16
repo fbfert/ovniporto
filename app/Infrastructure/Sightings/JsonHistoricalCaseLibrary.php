@@ -2,13 +2,15 @@
 
 namespace App\Infrastructure\Sightings;
 
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Sightings\Contracts\HistoricalCaseLibrary;
 use App\Infrastructure\Cache\FragmentCache;
 use InvalidArgumentException;
 use JsonException;
 
 /**
- * Reads resources/content/sightings/historical-cases.json, checked once for the shape the pages rely
+ * Reads resources/content/sightings/historical-cases.json (or its translation, historical-cases.es.json /
+ * historical-cases.en.json, on Spanish and English pages), checked once for the shape the pages rely
  * on and cached under its modification time, so an edited file is picked up at once.
  */
 final class JsonHistoricalCaseLibrary implements HistoricalCaseLibrary
@@ -17,23 +19,24 @@ final class JsonHistoricalCaseLibrary implements HistoricalCaseLibrary
 
     private const CASE_KEYS = ['slug', 'region', 'title', 'date', 'place', 'summary', 'documentation', 'sources', 'image', 'coordinates'];
 
-    /** @var array<string, mixed>|null */
-    private ?array $loaded = null;
+    /** @var array<string, array<string, mixed>> by file */
+    private array $loaded = [];
 
     public function __construct(private readonly string $path) {}
 
     public function collection(): array
     {
-        if ($this->loaded !== null) {
-            return $this->loaded;
+        $path = $this->localizedPath();
+        if (isset($this->loaded[$path])) {
+            return $this->loaded[$path];
         }
-        if (! is_file($this->path)) {
-            throw new InvalidArgumentException("Arquivo de casos históricos ausente: {$this->path}");
+        if (! is_file($path)) {
+            throw new InvalidArgumentException("Arquivo de casos históricos ausente: {$path}");
         }
 
-        return $this->loaded = FragmentCache::remember('historical-cases', (string) filemtime($this->path), self::TTL, function (): array {
+        return $this->loaded[$path] = FragmentCache::remember('historical-cases', basename($path).':'.filemtime($path), self::TTL, function () use ($path): array {
             try {
-                $data = json_decode((string) file_get_contents($this->path), true, flags: JSON_THROW_ON_ERROR);
+                $data = json_decode((string) file_get_contents($path), true, flags: JSON_THROW_ON_ERROR);
             } catch (JsonException $e) {
                 throw new InvalidArgumentException("historical-cases.json não é um JSON válido: {$e->getMessage()}", previous: $e);
             }
@@ -41,6 +44,17 @@ final class JsonHistoricalCaseLibrary implements HistoricalCaseLibrary
 
             return $data;
         });
+    }
+
+    private function localizedPath(): string
+    {
+        $locale = SiteLocale::current();
+        if ($locale->isDefault()) {
+            return $this->path;
+        }
+        $translated = preg_replace('/\.json$/', ".{$locale->value}.json", $this->path);
+
+        return is_string($translated) && is_file($translated) ? $translated : $this->path;
     }
 
     public function slugs(): array

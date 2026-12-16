@@ -134,6 +134,8 @@ final class EloquentSightingReadRepository implements SightingReadRepository
             'id' => $sighting->id,
             'type' => $sighting->type->value,
             'description' => $sighting->description,
+            // The language it was written in: the page labels it when it differs from its own.
+            'locale' => $sighting->locale ?? 'pt-BR',
             'observedDate' => $sighting->observed_date->toDateString(),
             'timeRange' => $sighting->observed_time_range,
             'exactTime' => $sighting->observed_time_kind === 'exact' ? substr((string) $sighting->observed_time, 0, 5) : null,

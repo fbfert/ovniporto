@@ -3,12 +3,12 @@ import { PinIcon } from '@/Components/Icons';
 import { Button } from '@/Components/Ui/Button';
 import { ChipGroup, TextField } from '@/Components/Ui/Fields';
 import { Badge } from '@/Components/Ui/Typography';
-import { longDate, t } from '@/i18n/pt-BR';
+import { lazySection, longDate, t } from '@/i18n';
 import { Compass } from './Compass';
 import { GAZE, type DraftUpdate, type LatLng, type ReportDraft } from './draft';
 import { PointPicker } from './PointPicker';
 
-const copy = t.report.when;
+const copy = lazySection(() => t.report.when);
 const GAZE_OPTIONS = GAZE.map((value) => ({ value, label: value }));
 
 /** An offer coming from the photo's EXIF: applied only when the person taps "Usar". */

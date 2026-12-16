@@ -105,6 +105,11 @@ final class InMemoryMembers implements MemberRepository
         $this->rows[$memberId]['alertedAt'] = null;
     }
 
+    public function setLocale(int $memberId, string $locale): void
+    {
+        $this->rows[$memberId]['locale'] = $locale;
+    }
+
     public function dueForInactivityNotice(DateTimeInterface $lastSeenBefore, int $limit): array
     {
         $due = array_filter(

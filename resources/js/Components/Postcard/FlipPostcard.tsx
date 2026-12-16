@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { PostcardBack } from '@/Components/Postcard/PostcardBack';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 
-const copy = t.postcardPage;
+const copy = lazySection(() => t.postcardPage);
 
 /** Same file people download, served as WebP where the browser takes it (widths from `brand:postal`). */
 function PostcardFront({ imageUrl }: { imageUrl: string }) {

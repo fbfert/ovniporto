@@ -7,11 +7,11 @@ import { SeoHead } from '@/Components/Layout/SeoHead';
 import { Accordion } from '@/Components/Ui/Accordion';
 import { Button } from '@/Components/Ui/Button';
 import { Section } from '@/Components/Ui/Section';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { SharedProps } from '@/types';
 
-const copy = t.faqPage;
+const copy = lazySection(() => t.faqPage);
 
 interface FaqItem {
     question: string;

@@ -3,7 +3,8 @@ import { PinIcon } from '@/Components/Icons';
 import { ContentImage } from '@/Components/Ui/Picture';
 import { NightSkyArt } from '@/Components/Ui/Polaroid';
 import { Badge } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
+import { localizePath } from '@/i18n/paths';
 
 export interface PartnerListing {
     name: string;
@@ -21,7 +22,7 @@ export interface PartnerListing {
 /** Square photo, then name, type, city and the straight-line distance (labelled "aprox."). */
 export function PartnerTile({ partner }: { partner: PartnerListing }) {
     return (
-        <Link href={`/regiao/${partner.slug}`} className="group block">
+        <Link href={localizePath(`/regiao/${partner.slug}`)} className="group block">
             <div className="relative aspect-square overflow-hidden rounded-[22px] bg-night">
                 {partner.cover ? (
                     <ContentImage

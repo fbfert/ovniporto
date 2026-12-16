@@ -1,7 +1,7 @@
 import type { LayerGroup, Map as LeafletMap } from 'leaflet';
 import { useEffect, useRef, useState } from 'react';
 import { PinIcon } from '@/Components/Icons';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 
 export const OVNIPORTO_COORDS: [number, number] = [-27.85495, -50.21841];
 
@@ -16,7 +16,7 @@ export interface MapMarker {
     highlight?: boolean;
 }
 
-const copy = t.placePage;
+const copy = lazySection(() => t.placePage);
 
 /** The OVNIPORTO marker: a small saucer with its green beam, in the brand colors. */
 const SAUCER_MARKER = `

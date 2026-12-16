@@ -2,7 +2,7 @@ import { Link, usePage } from '@inertiajs/react';
 import { useEffect, useRef, type ReactNode } from 'react';
 import { Seal } from '@/Components/Brand/Seal';
 import { FlashToasts, ToastProvider } from '@/Components/Ui/Toast';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import type { SharedProps } from '@/types';
 
 const copy = t.panel;

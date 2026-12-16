@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { Button, type ButtonProps } from '@/Components/Ui/Button';
 import { Modal } from '@/Components/Ui/Modal';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 /** A destructive action that asks once, in our own dialog (never the browser's). */
 export function ConfirmButton({

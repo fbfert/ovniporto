@@ -5,14 +5,15 @@ import { BagIcon, CloseIcon } from '@/Components/Icons';
 import { Button } from '@/Components/Ui/Button';
 import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
-import { money, t } from '@/i18n/pt-BR';
+import { lazySection, money, t } from '@/i18n';
 import { ease } from '@/lib/motion';
 import type { CartItem, SharedProps } from '@/types';
 import { useCartDrawer } from './CartContext';
 import { ProductArt } from './ProductArt';
 import { QuantityStepper } from './QuantityStepper';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.cart;
+const copy = lazySection(() => t.cart);
 
 /** Every change goes to the server; the cart prop that comes back is the only truth on screen. */
 const keep = { preserveScroll: true, preserveState: true } as const;
@@ -21,7 +22,7 @@ function Line({ item }: { item: CartItem }) {
     return (
         <li className="grid grid-cols-[4.5rem_minmax(0,1fr)] gap-4 py-4">
             <Link
-                href={`/loja/${item.productSlug}`}
+                href={localizePath(`/loja/${item.productSlug}`)}
                 className="block aspect-square overflow-hidden rounded-xl bg-night-blue"
                 tabIndex={-1}
                 aria-hidden
@@ -31,7 +32,10 @@ function Line({ item }: { item: CartItem }) {
             <div className="min-w-0">
                 <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
-                        <Link href={`/loja/${item.productSlug}`} className="font-semibold hover:underline">
+                        <Link
+                            href={localizePath(`/loja/${item.productSlug}`)}
+                            className="font-semibold hover:underline"
+                        >
                             {item.productName}
                         </Link>
                         <p className="text-sm text-moonlight/65">
@@ -137,7 +141,12 @@ export function CartDrawer() {
                         {cart.items.length === 0 ? (
                             <div className="flex flex-1 flex-col items-center justify-center gap-5 p-8 text-center">
                                 <p className="font-script text-2xl text-beam-glow">{copy.empty}</p>
-                                <Button href="/loja" variant="secondary" tone="dark" onClick={() => setOpen(false)}>
+                                <Button
+                                    href={localizePath('/loja')}
+                                    variant="secondary"
+                                    tone="dark"
+                                    onClick={() => setOpen(false)}
+                                >
                                     {copy.toStore}
                                 </Button>
                             </div>

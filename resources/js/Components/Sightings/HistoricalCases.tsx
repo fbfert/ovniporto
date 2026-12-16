@@ -4,10 +4,11 @@ import { hasConcept } from '@/Components/Ui/Picture';
 import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import type { HistoricalCaseCard, HistoricalSection } from '@/types/historical';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.historical;
+const copy = lazySection(() => t.historical);
 
 /** The case's AI reconstruction, always with the "ilustração" badge; nothing while it is missing. */
 export function HistoricalCaseArt({
@@ -39,7 +40,7 @@ export function HistoricalCaseArt({
 function CaseCard({ item }: { item: HistoricalCaseCard }) {
     return (
         <Link
-            href={`/mapa/casos/${item.slug}`}
+            href={localizePath(`/mapa/casos/${item.slug}`)}
             className="group/case flex h-full flex-col overflow-hidden rounded-[22px] bg-moonlight ring-1 ring-night/12 transition-shadow duration-200 hover:ring-2 hover:ring-horizon"
         >
             <HistoricalCaseArt image={item.image} sizes="(min-width: 1024px) 24rem, (min-width: 640px) 45vw, 92vw" />

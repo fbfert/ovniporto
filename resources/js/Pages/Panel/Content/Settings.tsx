@@ -6,7 +6,7 @@ import { MoveButtons, PanelSection } from '@/Components/Panel/PanelSection';
 import { Button } from '@/Components/Ui/Button';
 import { CheckboxField, TextField } from '@/Components/Ui/Fields';
 import { Display } from '@/Components/Ui/Typography';
-import { longDate, t } from '@/i18n/pt-BR';
+import { longDate, t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.settings;

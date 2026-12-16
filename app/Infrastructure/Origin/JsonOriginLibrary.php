@@ -2,6 +2,7 @@
 
 namespace App\Infrastructure\Origin;
 
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Origin\ConfidenceGrade;
 use App\Domain\Origin\Contracts\OriginLibrary;
 use App\Domain\Origin\InvalidOriginData;
@@ -9,7 +10,8 @@ use App\Infrastructure\Cache\FragmentCache;
 use JsonException;
 
 /**
- * Reads resources/content/origin/{cachi,atlas,images}.json. Each file is checked once for the shape
+ * Reads resources/content/origin/{cachi,atlas,images}.json, or their translation
+ * ({name}.es.json, {name}.en.json) when the page is in Spanish or English. Each file is checked once for the shape
  * the pages rely on and cached under its modification time, so an edited file is picked up at once
  * (arrays only: the cache store never unserializes objects).
  */
@@ -41,7 +43,32 @@ final class JsonOriginLibrary implements OriginLibrary
 
     public function atlas(): array
     {
-        return $this->load('atlas', function (array $data): void {
+        return $this->withFactKeys($this->load('atlas', $this->validateAtlas(...)), $this->load('atlas', $this->validateAtlas(...), SiteLocale::default()));
+    }
+
+    /**
+     * Each fact gets the Portuguese label as its key ("Categoria provisória"), so code can find a
+     * fact whatever the language of its label.
+     *
+     * @param  array<mixed>  $atlas
+     * @param  array<mixed>  $source
+     * @return array<mixed>
+     */
+    private function withFactKeys(array $atlas, array $source): array
+    {
+        foreach ($atlas['cases'] as $i => $case) {
+            foreach ($case['facts'] as $j => $fact) {
+                $atlas['cases'][$i]['facts'][$j]['key'] = $source['cases'][$i]['facts'][$j]['label'] ?? $fact['label'];
+            }
+        }
+
+        return $atlas;
+    }
+
+    /** @param array<mixed> $data */
+    private function validateAtlas(array $data): void
+    {
+        (function (array $data): void {
             $this->requireKeys($data, ['title', 'grades', 'cases', 'sources', 'comparativeTimeline', 'candidates'], 'atlas');
             foreach ($data['cases'] as $i => $case) {
                 $this->requireKeys($case, ['slug', 'number', 'name', 'country', 'seal', 'facts', 'sources', 'openQuestions'], "atlas.cases[{$i}]");
@@ -53,7 +80,7 @@ final class JsonOriginLibrary implements OriginLibrary
                     throw new InvalidOriginData("atlas.candidates[{$i}].status inválido: {$candidate['status']}");
                 }
             }
-        });
+        })($data);
     }
 
     public function credits(): array
@@ -76,19 +103,21 @@ final class JsonOriginLibrary implements OriginLibrary
      * @param  callable(array<mixed>): void  $validate
      * @return array<mixed>
      */
-    private function load(string $name, callable $validate): array
+    private function load(string $name, callable $validate, ?SiteLocale $locale = null): array
     {
-        if (isset($this->loaded[$name])) {
-            return $this->loaded[$name];
+        $locale ??= SiteLocale::current();
+        $file = $this->fileFor($name, $locale);
+        if (isset($this->loaded[$file])) {
+            return $this->loaded[$file];
         }
-        $path = "{$this->directory}/{$name}.json";
+        $path = "{$this->directory}/{$file}";
         if (! is_file($path)) {
-            throw new InvalidOriginData("Arquivo de origem ausente: {$name}.json");
+            throw new InvalidOriginData("Arquivo de origem ausente: {$file}");
         }
 
-        return $this->loaded[$name] = FragmentCache::remember(
+        return $this->loaded[$file] = FragmentCache::remember(
             'origin',
-            $name.':'.filemtime($path),
+            $file.':'.filemtime($path),
             self::TTL,
             function () use ($path, $name, $validate): array {
                 try {
@@ -104,6 +133,16 @@ final class JsonOriginLibrary implements OriginLibrary
                 return $data;
             },
         );
+    }
+
+    /** "atlas.es.json" when it exists, else the Portuguese "atlas.json". */
+    private function fileFor(string $name, SiteLocale $locale): string
+    {
+        if (! $locale->isDefault() && is_file("{$this->directory}/{$name}.{$locale->value}.json")) {
+            return "{$name}.{$locale->value}.json";
+        }
+
+        return "{$name}.json";
     }
 
     /**

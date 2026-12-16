@@ -2,6 +2,7 @@
 
 namespace App\Mail;
 
+use App\Mail\Support\LocalizedMailView;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Mail\Mailable;
@@ -16,11 +17,11 @@ class SightingRejectedMail extends Mailable implements ShouldQueue
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'Seu relato não entrou no Livro');
+        return new Envelope(subject: __('Seu relato não entrou no Livro'));
     }
 
     public function content(): Content
     {
-        return new Content(view: 'mail.sighting-rejected');
+        return new Content(view: LocalizedMailView::for('mail.sighting-rejected'));
     }
 }

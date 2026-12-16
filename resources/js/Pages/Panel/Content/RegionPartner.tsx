@@ -6,7 +6,8 @@ import { PointPicker } from '@/Components/Report/PointPicker';
 import { Button } from '@/Components/Ui/Button';
 import { CheckboxField, SelectField, TextField } from '@/Components/Ui/Fields';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
+import { ptBR } from '@/i18n/pt-BR';
 import { postJson } from '@/lib/http';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
@@ -35,7 +36,8 @@ interface Partner {
     publishedAt: string | null;
 }
 
-const TYPE_OPTIONS = Object.entries(t.region.types).map(([value, label]) => ({ value, label }));
+// The panel stays in Portuguese, so its option lists read the source dictionary.
+const TYPE_OPTIONS = Object.entries(ptBR.region.types).map(([value, label]) => ({ value, label }));
 
 interface FormData {
     name: string;

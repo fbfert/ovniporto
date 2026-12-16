@@ -3,10 +3,12 @@ import { Seal } from '@/Components/Brand/Seal';
 import { SaucerShape } from '@/Components/Scene/Art';
 import { Section } from '@/Components/Ui/Section';
 import { Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { useCommunityChannels } from './community';
+import { LanguageRow } from './LanguageSwitcher';
 import { allLinks } from './nav';
 import { NavLink } from './NavLink';
+import { localizePath } from '@/i18n/paths';
 
 const MAP_URL = 'https://www.openstreetmap.org/?mlat=-27.85495&mlon=-50.21841#map=14/-27.85495/-50.21841';
 
@@ -91,11 +93,12 @@ export function Footer() {
                             {t.footer.map}
                         </a>
                     </p>
+                    <LanguageRow className="-ml-3" />
                     <p className="flex flex-wrap gap-x-5 gap-y-2">
-                        <Link href="/privacidade" className="hover:text-beam-glow">
+                        <Link href={localizePath('/privacidade')} className="hover:text-beam-glow">
                             {t.footer.privacy}
                         </Link>
-                        <Link href="/termos" className="hover:text-beam-glow">
+                        <Link href={localizePath('/termos')} className="hover:text-beam-glow">
                             {t.footer.terms}
                         </Link>
                         <Link href="/devolucao" className="hover:text-beam-glow">

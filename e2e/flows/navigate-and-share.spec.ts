@@ -1,6 +1,6 @@
 import { test } from '@playwright/test';
 import { expect, FLOW_TIMEOUT } from '../support/expect';
-import { t } from '../../resources/js/i18n/pt-BR';
+import { t } from '../../resources/js/i18n';
 
 const copy = t.sightingPage;
 

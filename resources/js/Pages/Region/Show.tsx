@@ -8,10 +8,11 @@ import { ContentImage } from '@/Components/Ui/Picture';
 import { NightSkyArt } from '@/Components/Ui/Polaroid';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.regionPage;
+const copy = lazySection(() => t.regionPage);
 
 interface Partner extends PartnerListing {
     address: string | null;
@@ -169,7 +170,7 @@ export default function RegionShow({ partner, origin }: { partner: Partner; orig
                             <Button href={directionsUrl(partner, origin)} external>
                                 {copy.directions}
                             </Button>
-                            <Button href="/regiao" variant="secondary">
+                            <Button href={localizePath('/regiao')} variant="secondary">
                                 {copy.back}
                             </Button>
                         </div>

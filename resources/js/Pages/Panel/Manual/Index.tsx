@@ -3,7 +3,7 @@ import { useMemo, type ReactNode } from 'react';
 import { Seal } from '@/Components/Brand/Seal';
 import { MindMap, type MapNode } from '@/Components/Panel/MindMap';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 import { reviewedOn } from '@/Components/Panel/reviewedOn';
 

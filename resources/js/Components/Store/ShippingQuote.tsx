@@ -1,10 +1,10 @@
 import { useState, type FormEvent } from 'react';
 import { Button } from '@/Components/Ui/Button';
 import { TextField } from '@/Components/Ui/Fields';
-import { money, t } from '@/i18n/pt-BR';
+import { lazySection, money, t } from '@/i18n';
 import { xsrfToken } from '@/lib/http';
 
-const copy = t.storePage;
+const copy = lazySection(() => t.storePage);
 
 interface Option {
     id: string;

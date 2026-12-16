@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { MindMap, MindMapLegend, type MapNode } from '@/Components/Panel/MindMap';
 import { reviewedOn } from '@/Components/Panel/reviewedOn';
 import { Display } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.manual;

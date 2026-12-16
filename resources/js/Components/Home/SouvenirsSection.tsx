@@ -6,9 +6,10 @@ import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { TicketCard } from '@/Components/Ui/TicketCard';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { money, t } from '@/i18n';
 import { ProductStub } from '@/Components/Store/ProductStub';
 import type { ProductCard } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
 const SLOTS = 3;
 
@@ -40,7 +41,7 @@ export function SouvenirsSection({ lead, products }: { lead: string; products: P
                     </Display>
                     <p className="mt-5 font-script text-[1.9rem] leading-none text-car">{lead}</p>
                 </div>
-                <Button href="/loja" variant="car" size="lg">
+                <Button href={localizePath('/loja')} variant="car" size="lg">
                     {t.store.cta}
                 </Button>
             </div>
@@ -49,7 +50,7 @@ export function SouvenirsSection({ lead, products }: { lead: string; products: P
                 {products.map((product) => (
                     <RevealItem as="li" key={product.id}>
                         <TicketCard
-                            href={`/loja/${product.slug}`}
+                            href={localizePath(`/loja/${product.slug}`)}
                             label={product.label}
                             title={product.name}
                             price={money(product.priceCents)}

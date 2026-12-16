@@ -1,7 +1,7 @@
 import { useId } from 'react';
 import { SealArt } from '@/Components/Brand/Seal';
 import { SaucerShape } from '@/Components/Scene/Art';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 function Postmark() {
     const id = `postmark-${useId().replace(/:/g, '')}`;

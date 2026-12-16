@@ -2,6 +2,7 @@
 
 namespace App\Application\Members\UseCases;
 
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Members\Contracts\MemberContentEraser;
 use App\Domain\Members\Contracts\MemberRepository;
 use App\Domain\Members\Nickname;
@@ -46,7 +47,8 @@ final readonly class DeleteAccount
             $eraser->eraseFor($memberId, $profile['email']);
         }
         $this->members->delete($memberId);
-        Mail::to($profile['email'])->queue(new AccountDeletedMail($profile['nickname'] ?? $profile['name'] ?? ''));
+        // Sent from the deletion request itself, so it goes out in the language of that page.
+        Mail::to($profile['email'])->locale(SiteLocale::current()->laravel())->queue(new AccountDeletedMail($profile['nickname'] ?? $profile['name'] ?? ''));
 
         return true;
     }

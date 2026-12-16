@@ -8,14 +8,16 @@ import { Timeline } from '@/Components/Origin/Timeline';
 import { Button } from '@/Components/Ui/Button';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { AtlasCaseDetail, AtlasNeighbour, ImageCredit } from '@/types/origin';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.origin.casePage;
+const copy = lazySection(() => t.origin.casePage);
 const LAGES = 'lages';
 
 /** Rows the page already shows better: the sources are listed with titles, the grade is on the seal. */
+/** Matched on the Portuguese key, so the rule holds in every language. */
 const SHOWN_ELSEWHERE = ['Fonte-chave', 'Fontes-chave', 'Confiança'];
 
 interface Props {
@@ -44,7 +46,7 @@ function LagesNote() {
             </div>
             <p className="mt-3 max-w-[56ch] leading-relaxed text-night/80">{copy.lagesBody}</p>
             <div className="mt-5">
-                <Button href="/o-lugar" variant="ghost">
+                <Button href={localizePath('/o-lugar')} variant="ghost">
                     {copy.lagesCta}
                 </Button>
             </div>
@@ -58,7 +60,10 @@ export default function AtlasCase({ case: item, image, previous, next, total }: 
             <SeoHead />
             <Section tone="light" innerClassName="pt-32! sm:pt-36!">
                 <nav aria-label={copy.atlas} className="text-[0.9rem]">
-                    <Link href="/origem/atlas" className="font-semibold text-horizon underline underline-offset-4">
+                    <Link
+                        href={localizePath('/origem/atlas')}
+                        className="font-semibold text-horizon underline underline-offset-4"
+                    >
                         {copy.atlas}
                     </Link>
                     <span aria-hidden className="mx-2 text-night/40">
@@ -95,7 +100,7 @@ export default function AtlasCase({ case: item, image, previous, next, total }: 
                         )}
                         {item.slug === 'cachi' && (
                             <div className="mt-8">
-                                <Button href="/origem/cachi">{copy.readCachi}</Button>
+                                <Button href={localizePath('/origem/cachi')}>{copy.readCachi}</Button>
                             </div>
                         )}
                     </div>
@@ -123,10 +128,10 @@ export default function AtlasCase({ case: item, image, previous, next, total }: 
                         <SubTitle id="dados">{copy.factsTitle}</SubTitle>
                         <dl className="mt-6 divide-y divide-night/10 border-y border-night/10">
                             {item.facts
-                                .filter((fact) => !SHOWN_ELSEWHERE.includes(fact.label))
+                                .filter((fact) => !SHOWN_ELSEWHERE.includes(fact.key ?? fact.label))
                                 .map((fact) => (
                                     <div
-                                        key={fact.label}
+                                        key={fact.key ?? fact.label}
                                         className="grid gap-1 py-4 sm:grid-cols-[12rem_minmax(0,1fr)] sm:gap-6"
                                     >
                                         <dt className="text-[0.9rem] font-semibold text-night/65">{fact.label}</dt>
@@ -226,7 +231,10 @@ export default function AtlasCase({ case: item, image, previous, next, total }: 
                 <nav aria-label={copy.atlas} className="grid gap-4 sm:grid-cols-3 sm:items-center">
                     <div>
                         {previous && (
-                            <Link href={`/origem/atlas/${previous.slug}`} className="group flex min-h-11 flex-col">
+                            <Link
+                                href={localizePath(`/origem/atlas/${previous.slug}`)}
+                                className="group flex min-h-11 flex-col"
+                            >
                                 <span className="font-script text-xl text-horizon">← {copy.previous}</span>
                                 <span className="font-display text-[0.95rem] font-bold tracking-[0.03em] uppercase group-hover:underline">
                                     {previous.name}
@@ -236,7 +244,7 @@ export default function AtlasCase({ case: item, image, previous, next, total }: 
                     </div>
                     <div className="sm:text-center">
                         <Link
-                            href="/origem/atlas"
+                            href={localizePath('/origem/atlas')}
                             className="inline-flex min-h-11 items-center font-semibold text-night/75 underline underline-offset-4 hover:text-horizon"
                         >
                             {copy.backToAtlas}
@@ -245,7 +253,7 @@ export default function AtlasCase({ case: item, image, previous, next, total }: 
                     <div className="sm:text-right">
                         {next && (
                             <Link
-                                href={`/origem/atlas/${next.slug}`}
+                                href={localizePath(`/origem/atlas/${next.slug}`)}
                                 className="group flex min-h-11 flex-col sm:items-end"
                             >
                                 <span className="font-script text-xl text-horizon">{copy.next} →</span>

@@ -2,6 +2,7 @@
 
 namespace App\Http\Requests;
 
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Members\Nickname;
 use App\Domain\Sightings\Data\SightingSubmission;
 use App\Domain\Sightings\GazeDirection;
@@ -63,6 +64,7 @@ class SubmitSightingRequest extends FormRequest
             gaze: GazeDirection::tryFrom((string) $this->input('gaze')),
             nickname: Nickname::normalize($this->string('nickname')->toString()),
             consent: $this->boolean('consent'),
+            locale: SiteLocale::current()->value,
             uploadIds: array_values(array_map('strval', (array) $this->input('photos', []))),
             keptPhotoIds: array_values(array_map('intval', (array) $this->input('keptPhotos', []))),
         );

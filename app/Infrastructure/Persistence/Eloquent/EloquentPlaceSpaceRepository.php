@@ -2,19 +2,24 @@
 
 namespace App\Infrastructure\Persistence\Eloquent;
 
+use App\Domain\Localization\TranslatableSubject;
 use App\Domain\Place\Contracts\PlaceSpaceRepository;
 use App\Domain\Place\Data\PlaceSpaceCard;
+use App\Infrastructure\Localization\TranslationOverlay;
 use App\Models\PlaceSpace;
 use Illuminate\Support\Facades\Storage;
 
 final class EloquentPlaceSpaceRepository implements PlaceSpaceRepository
 {
+    public function __construct(private readonly TranslationOverlay $overlay) {}
+
     public function all(): array
     {
         return PlaceSpace::query()
             ->orderBy('phase')
             ->orderBy('sort_order')
             ->get()
+            ->pipe(fn ($models) => $this->overlay->collection(TranslatableSubject::PlaceSpace, $models))
             ->map(fn (PlaceSpace $space) => new PlaceSpaceCard(
                 slug: $space->slug,
                 name: $space->name,

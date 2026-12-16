@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import type { ReactNode } from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { AgreementChecks } from './AgreementChecks';
 
 vi.mock('@inertiajs/react', () => ({

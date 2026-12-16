@@ -2,8 +2,9 @@ import { usePage } from '@inertiajs/react';
 import { PostcardBack } from '@/Components/Postcard/PostcardBack';
 import { Button } from '@/Components/Ui/Button';
 import { useToast } from '@/Components/Ui/Toast';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import type { SharedProps } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
 /** "Mande um postal": a postcard from the serra, shareable on WhatsApp or by link. */
 export function Postcard() {
@@ -32,7 +33,7 @@ export function Postcard() {
                 <Button variant="secondary" tone="dark" onClick={copy}>
                     {t.community.copy}
                 </Button>
-                <Button variant="ghost" tone="dark" href="/postal">
+                <Button variant="ghost" tone="dark" href={localizePath('/postal')}>
                     {t.community.openPostcard}
                 </Button>
             </div>

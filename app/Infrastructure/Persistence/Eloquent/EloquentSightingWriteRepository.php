@@ -127,6 +127,7 @@ final class EloquentSightingWriteRepository implements SightingWriteRepository
             'lng' => $submission->lng,
             'gaze_direction' => $submission->gaze?->value,
             'public_nickname' => $submission->nickname,
+            'locale' => $submission->locale,
         ];
     }
 

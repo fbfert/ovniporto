@@ -1,8 +1,8 @@
 import { CheckboxField, TextField } from '@/Components/Ui/Fields';
-import { longDate, t } from '@/i18n/pt-BR';
+import { lazySection, longDate, t } from '@/i18n';
 import type { ReportDraft, Step } from './draft';
 
-const copy = t.report.review;
+const copy = lazySection(() => t.report.review);
 
 function Row({ label, children, onEdit }: { label: string; children: React.ReactNode; onEdit: () => void }) {
     return (

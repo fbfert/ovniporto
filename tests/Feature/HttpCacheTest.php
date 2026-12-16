@@ -58,7 +58,7 @@ it('serves the cached home from the database store, as in production', function 
     $this->seed(ProductSeeder::class);
 
     $this->get('/')->assertOk();
-    expect(DB::table('cache')->where('key', 'like', '%fragment:home:%:data')->exists())->toBeTrue();
+    expect(DB::table('cache')->where('key', 'like', '%fragment:home:%:data:pt-BR')->exists())->toBeTrue();
 
     $this->get('/')->assertOk()->assertInertia(fn (Assert $page) => $page->has('products')->has('counters'));
 });

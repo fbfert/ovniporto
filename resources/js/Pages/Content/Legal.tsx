@@ -4,10 +4,13 @@ import { Prose } from '@/Components/Content/Prose';
 import { BeamIcon, StampIcon } from '@/Components/Icons';
 import { SeoHead } from '@/Components/Layout/SeoHead';
 import { Section } from '@/Components/Ui/Section';
-import { longDate, t } from '@/i18n/pt-BR';
+import { usePage } from '@inertiajs/react';
+import { activeLocale, lazySection, longDate, t } from '@/i18n';
+import { DEFAULT_LOCALE } from '@/i18n/locales';
+import { switchLocale } from '@/i18n/paths';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 
-const copy = t.legalPage;
+const copy = lazySection(() => t.legalPage);
 
 interface Props {
     kind: 'privacy' | 'terms';
@@ -54,6 +57,7 @@ export default function Legal({ kind, html, toc, updatedAt, draft, practices }: 
             <SeoHead />
             <PageCover eyebrow={page.eyebrow} title={page.title}>
                 {updatedAt && <p className="mt-6 text-sm text-moonlight/70">{copy.updated(longDate(updatedAt))}</p>}
+                <TranslationNote />
             </PageCover>
 
             <Section tone="light">
@@ -99,6 +103,24 @@ export default function Legal({ kind, html, toc, updatedAt, draft, practices }: 
                 </div>
             </Section>
         </>
+    );
+}
+
+/** Spanish and English versions are courtesy translations: the Portuguese text is the one that counts. */
+function TranslationNote() {
+    const { url } = usePage();
+    if (activeLocale() === DEFAULT_LOCALE) return null;
+    return (
+        <p className="mt-4 max-w-[46ch] text-sm text-moonlight/75">
+            {copy.translationNote}{' '}
+            <a
+                href={switchLocale(url, DEFAULT_LOCALE)}
+                hrefLang="pt-BR"
+                className="font-semibold underline underline-offset-4 hover:text-beam-glow"
+            >
+                {copy.translationLink}
+            </a>
+        </p>
     );
 }
 

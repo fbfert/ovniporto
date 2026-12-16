@@ -1,13 +1,13 @@
 import { Head, Link } from '@inertiajs/react';
 import type { ReactNode } from 'react';
-import { Display } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { Badge, Display } from '@/Components/Ui/Typography';
+import { t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.content;
 
-/** The six content screens as numbered stops, the same 01/02/03 the public site uses. */
-export default function Hub() {
+/** The content screens as numbered stops, the same 01/02/03 the public site uses. */
+export default function Hub({ pendingTranslations = 0 }: { pendingTranslations?: number }) {
     return (
         <>
             <Head title={`${copy.title} · ${t.panel.title}`} />
@@ -30,6 +30,11 @@ export default function Hub() {
                                     {section.title}
                                 </span>
                                 <span className="mt-1 block text-night/70">{section.body}</span>
+                                {section.href === '/painel/traducoes' && pendingTranslations > 0 && (
+                                    <Badge tone="car" className="mt-2">
+                                        {copy.pendingTranslations(pendingTranslations)}
+                                    </Badge>
+                                )}
                             </span>
                         </Link>
                     </li>

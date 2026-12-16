@@ -36,6 +36,9 @@ interface MemberRepository
     /** Last access; also restarts the inactivity cycle (notice and staff alert cleared). */
     public function touchLastSeen(int $memberId, DateTimeInterface $at): void;
 
+    /** The site language the member reads in ("pt-BR", "es", "en"): their account e-mails follow it. */
+    public function setLocale(int $memberId, string $locale): void;
+
     /**
      * Members of any role, not anonymized, last seen at or before $lastSeenBefore and not yet noticed.
      *

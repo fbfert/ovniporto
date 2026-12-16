@@ -12,16 +12,20 @@ import { ContentImage, type PhotoSources } from '@/Components/Ui/Picture';
 import { NightSkyArt } from '@/Components/Ui/Polaroid';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { longDate, t } from '@/i18n/pt-BR';
+import { activeLocale, lazySection, longDate, t } from '@/i18n';
+import { INTL_LOCALE, type Locale } from '@/i18n/locales';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { SharedProps, SightingCard } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.sightingPage;
+const copy = lazySection(() => t.sightingPage);
 
 interface Sighting {
     id: number;
     type: 'light' | 'object' | 'trail' | 'other';
     description: string;
+    /** The language the report was written in. */
+    locale: Locale;
     observedDate: string;
     timeRange: string | null;
     exactTime: string | null;
@@ -159,7 +163,14 @@ export default function Show({
                                 </Fact>
                             )}
                         </dl>
-                        <p className="prose-ovni mt-6 text-moonlight/90">{sighting.description}</p>
+                        {sighting.locale !== activeLocale() && (
+                            <p className="mt-6 text-sm text-moonlight/60">
+                                {t.language.writtenIn(t.language.names[sighting.locale])}
+                            </p>
+                        )}
+                        <p lang={INTL_LOCALE[sighting.locale]} className="prose-ovni mt-6 text-moonlight/90">
+                            {sighting.description}
+                        </p>
                         <LazyMap
                             markers={[{ id: String(sighting.id), lat: sighting.lat, lng: sighting.lng, label: type }]}
                             label={copy.mapLabel}
@@ -189,7 +200,7 @@ export default function Show({
                                 </ul>
                             )}
                             <div className="mt-10">
-                                <Button href="/mapa" variant="secondary" tone="dark">
+                                <Button href={localizePath('/mapa')} variant="secondary" tone="dark">
                                     {copy.backToMap}
                                 </Button>
                             </div>

@@ -1,6 +1,6 @@
 import { test, type APIRequestContext } from '@playwright/test';
 import { expect, FLOW_TIMEOUT } from '../support/expect';
-import { t } from '../../resources/js/i18n/pt-BR';
+import { t } from '../../resources/js/i18n';
 import { MEMBERS, signInAs } from '../support/members';
 import { approvePendingReportOf, signOut, submitReport } from '../support/reports';
 

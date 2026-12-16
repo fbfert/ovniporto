@@ -12,11 +12,12 @@ import { Accordion } from '@/Components/Ui/Accordion';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
 import { Reveal } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { AtlasCandidate, AtlasCaseSummary, AtlasSource, GradeMeaning, ImageCredits } from '@/types/origin';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.origin.atlasPage;
+const copy = lazySection(() => t.origin.atlasPage);
 const LAGES = 'lages';
 
 interface Props {
@@ -41,7 +42,7 @@ interface Props {
 /** Every case with a coordinate becomes a dot; Lages, still a project, is our own saucer on the map. */
 function markers(cases: AtlasCaseSummary[]): MapMarker[] {
     return cases.flatMap((c): MapMarker[] => {
-        const href = `/origem/atlas/${c.slug}`;
+        const href = localizePath(`/origem/atlas/${c.slug}`);
         if (c.slug === LAGES) {
             return [
                 {
@@ -64,7 +65,7 @@ function markers(cases: AtlasCaseSummary[]): MapMarker[] {
 function Stamp({ item }: { item: AtlasCaseSummary }) {
     return (
         <Link
-            href={`/origem/atlas/${item.slug}`}
+            href={localizePath(`/origem/atlas/${item.slug}`)}
             className="group/stamp flex h-full flex-col rounded-[22px] border-2 border-dashed border-night/20 bg-moonlight p-5 transition-colors duration-200 hover:border-horizon"
         >
             <AtlasPostcard

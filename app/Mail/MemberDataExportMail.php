@@ -2,6 +2,7 @@
 
 namespace App\Mail;
 
+use App\Mail\Support\LocalizedMailView;
 use Illuminate\Mail\Attachment;
 use Illuminate\Mail\Mailable;
 use Illuminate\Mail\Mailables\Content;
@@ -14,12 +15,12 @@ class MemberDataExportMail extends Mailable
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'Seus dados no OVNIPORTO');
+        return new Envelope(subject: __('Seus dados no OVNIPORTO'));
     }
 
     public function content(): Content
     {
-        return new Content(view: 'mail.member-data-export');
+        return new Content(view: LocalizedMailView::for('mail.member-data-export'));
     }
 
     /** @return list<Attachment> */

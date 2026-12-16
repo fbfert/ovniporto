@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { PanelSection } from '@/Components/Panel/PanelSection';
 import { WeeklyChart, type Week } from '@/Components/Panel/WeeklyChart';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { longDate, money, t } from '@/i18n/pt-BR';
+import { longDate, money, t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.home;

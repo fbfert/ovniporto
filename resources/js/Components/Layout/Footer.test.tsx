@@ -1,7 +1,7 @@
 import { cleanup, render, screen } from '@testing-library/react';
 import type { ReactNode } from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { Footer } from './Footer';
 
 vi.mock('@inertiajs/react', () => ({
@@ -11,7 +11,11 @@ vi.mock('@inertiajs/react', () => ({
         </a>
     ),
     usePage: () => ({
-        props: { community: { whatsapp: null, instagram: null, email: 'contato@ovniporto.tars.art.br' } },
+        url: '/origem',
+        props: {
+            locale: 'pt-BR',
+            community: { whatsapp: null, instagram: null, email: 'contato@ovniporto.tars.art.br' },
+        },
     }),
 }));
 

@@ -5,7 +5,7 @@ import { PanelSection } from '@/Components/Panel/PanelSection';
 import { Button } from '@/Components/Ui/Button';
 import { CheckboxField, SelectField, TextField } from '@/Components/Ui/Fields';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { money, shortDate, t } from '@/i18n/pt-BR';
+import { money, shortDate, t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.campaign;

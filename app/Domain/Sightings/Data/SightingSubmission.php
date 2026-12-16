@@ -27,6 +27,8 @@ final readonly class SightingSubmission
         public bool $consent,
         public array $uploadIds,
         public array $keptPhotoIds = [],
+        /** The site language the report was written in ("pt-BR", "es", "en"). */
+        public string $locale = 'pt-BR',
     ) {}
 
     public function photoCount(): int

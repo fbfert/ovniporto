@@ -3,7 +3,9 @@
 namespace App\Jobs;
 
 use App\Application\Members\UseCases\BuildMemberExport;
+use App\Domain\Localization\SiteLocale;
 use App\Mail\MemberDataExportMail;
+use App\Models\Member;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Queue\Queueable;
 use Illuminate\Support\Facades\Mail;
@@ -23,6 +25,7 @@ class ExportMemberData implements ShouldQueue
         }
 
         $json = (string) json_encode($export, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-        Mail::to($export['perfil']['email'])->send(new MemberDataExportMail($json));
+        $locale = SiteLocale::tryFrom((string) Member::query()->whereKey($this->memberId)->value('locale')) ?? SiteLocale::default();
+        Mail::to($export['perfil']['email'])->locale($locale->laravel())->send(new MemberDataExportMail($json));
     }
 }

@@ -4,7 +4,7 @@ import { Button } from '@/Components/Ui/Button';
 import { SelectField, TextareaField } from '@/Components/Ui/Fields';
 import { Modal } from '@/Components/Ui/Modal';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { longDate, shortDate, t } from '@/i18n/pt-BR';
+import { longDate, shortDate, t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.members;

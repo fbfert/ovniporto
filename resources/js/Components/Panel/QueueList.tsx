@@ -1,7 +1,7 @@
 import { Link } from '@inertiajs/react';
 import { useRef } from 'react';
 import { useShortcuts } from '@/hooks/useShortcuts';
-import { shortDate, t } from '@/i18n/pt-BR';
+import { shortDate, t } from '@/i18n';
 
 const copy = t.panel.queue;
 

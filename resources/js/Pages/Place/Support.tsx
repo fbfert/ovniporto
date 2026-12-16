@@ -8,10 +8,11 @@ import { ContentImage } from '@/Components/Ui/Picture';
 import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { intlLocale, lazySection, money, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.supportPage;
+const copy = lazySection(() => t.supportPage);
 
 interface Sponsor {
     name: string;
@@ -215,7 +216,7 @@ export default function Support({ campaign }: { campaign: Campaign }) {
                 )}
                 {share !== null && (
                     <p className="mb-14 inline-flex rounded-full bg-car px-5 py-2 font-semibold text-night">
-                        {copy.storeShare(share.toLocaleString('pt-BR'))}
+                        {copy.storeShare(share.toLocaleString(intlLocale()))}
                     </p>
                 )}
                 <HowItWorks />
@@ -240,7 +241,7 @@ export default function Support({ campaign }: { campaign: Campaign }) {
                         <WaitlistForm source="apoie" />
                     </div>
                     <div className="mt-8">
-                        <Button href="/loja" variant="secondary">
+                        <Button href={localizePath('/loja')} variant="secondary">
                             {copy.sticker}
                         </Button>
                     </div>

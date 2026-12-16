@@ -2,6 +2,7 @@
 
 namespace App\Infrastructure\Persistence\Eloquent;
 
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Origin\CollaborationArea;
 use App\Domain\Origin\Contracts\CollaboratorRepository;
 use App\Models\ResearchCollaborator;
@@ -18,6 +19,7 @@ final class EloquentCollaboratorRepository implements CollaboratorRepository
             'message' => $message,
             'consent_text' => $consentText,
             'consented_at' => now(),
+            'locale' => SiteLocale::current()->value,
         ])->id;
     }
 

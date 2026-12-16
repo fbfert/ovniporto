@@ -5,12 +5,12 @@ import { PayPalButtons } from '@/Components/Store/PayPalButtons';
 import { Button } from '@/Components/Ui/Button';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { lazySection, money, t } from '@/i18n';
 import { postJson } from '@/lib/http';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import { track } from '@/lib/analytics';
 
-const copy = t.pay;
+const copy = lazySection(() => t.pay);
 
 interface Order {
     number: string;

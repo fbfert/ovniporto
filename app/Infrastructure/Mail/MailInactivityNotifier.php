@@ -2,8 +2,10 @@
 
 namespace App\Infrastructure\Mail;
 
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Members\Contracts\InactivityNotifier;
 use App\Domain\Members\MemberRole;
+use App\Http\Localization\LocalizedRoutes;
 use App\Mail\InactiveStaffAlertMail;
 use App\Mail\InactivityNoticeMail;
 use App\Models\Member;
@@ -21,10 +23,11 @@ final class MailInactivityNotifier implements InactivityNotifier
 
     public function noticeAnonymization(string $email, ?string $nickname, DateTimeInterface $anonymizeOn): void
     {
-        Mail::to($email)->queue(new InactivityNoticeMail(
-            $nickname ?? 'Oi',
-            Carbon::instance($anonymizeOn)->locale('pt_BR')->translatedFormat('j \d\e F \d\e Y'),
-            route('login'),
+        $locale = SiteLocale::tryFrom((string) Member::query()->where('email', $email)->value('locale')) ?? SiteLocale::default();
+        Mail::to($email)->locale($locale->laravel())->queue(new InactivityNoticeMail(
+            $nickname ?? (string) __('Oi', locale: $locale->laravel()),
+            Carbon::instance($anonymizeOn)->locale($locale->laravel())->isoFormat('LL'),
+            route(LocalizedRoutes::name('login', $locale)),
         ));
     }
 

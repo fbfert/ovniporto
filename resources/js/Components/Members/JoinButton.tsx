@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Button, type ButtonProps } from '@/Components/Ui/Button';
 import { Modal } from '@/Components/Ui/Modal';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { LoginPanel } from './LoginPanel';
 
 type Size = NonNullable<ButtonProps['size']>;

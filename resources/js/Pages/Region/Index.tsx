@@ -12,17 +12,18 @@ import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
 import { useListRequest } from '@/hooks/useListRequest';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { SharedProps } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.regionPage;
+const copy = lazySection(() => t.regionPage);
 const ALL = 'all';
-const TYPE_OPTIONS = [
+const typeOptions = () => [
     { value: ALL, label: copy.all },
     ...Object.entries(copy.filters).map(([value, label]) => ({ value, label })),
 ];
-const VIEW_OPTIONS = [
+const viewOptions = () => [
     { value: 'list', label: copy.list },
     { value: 'map', label: copy.map },
 ];
@@ -66,7 +67,7 @@ export default function RegionIndex({ partners, total, filters }: Props) {
         if (tipo) query.tipo = tipo;
         if (q.trim()) query.q = q.trim();
         list.run((callbacks) =>
-            router.get('/regiao', query, {
+            router.get(localizePath('/regiao'), query, {
                 only: ['partners', 'filters'],
                 preserveState: true,
                 preserveScroll: true,
@@ -93,7 +94,13 @@ export default function RegionIndex({ partners, total, filters }: Props) {
             ovniportoMarker(),
             ...partners
                 .filter((p) => p.lat !== null && p.lng !== null)
-                .map((p) => ({ id: p.slug, lat: p.lat!, lng: p.lng!, label: p.name, href: `/regiao/${p.slug}` })),
+                .map((p) => ({
+                    id: p.slug,
+                    lat: p.lat!,
+                    lng: p.lng!,
+                    label: p.name,
+                    href: localizePath(`/regiao/${p.slug}`),
+                })),
         ],
         [partners],
     );
@@ -119,7 +126,7 @@ export default function RegionIndex({ partners, total, filters }: Props) {
                             <ChipGroup
                                 label={copy.filterLabel}
                                 hideLabel
-                                options={TYPE_OPTIONS}
+                                options={typeOptions()}
                                 value={filters.tipo ?? ALL}
                                 onChange={(value) => applyFilters(value === ALL ? null : value, search)}
                             />
@@ -136,7 +143,7 @@ export default function RegionIndex({ partners, total, filters }: Props) {
                                 <ChipGroup
                                     label={copy.viewLabel}
                                     hideLabel
-                                    options={VIEW_OPTIONS}
+                                    options={viewOptions()}
                                     value={view}
                                     onChange={setView}
                                 />

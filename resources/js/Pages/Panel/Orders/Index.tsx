@@ -3,7 +3,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { PanelSection } from '@/Components/Panel/PanelSection';
 import { TextField } from '@/Components/Ui/Fields';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { money, t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.orders;

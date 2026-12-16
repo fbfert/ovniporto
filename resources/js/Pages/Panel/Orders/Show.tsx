@@ -5,7 +5,7 @@ import { Button } from '@/Components/Ui/Button';
 import { CheckboxField, TextField } from '@/Components/Ui/Fields';
 import { Modal } from '@/Components/Ui/Modal';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { money, t } from '@/i18n';
 import { postJson } from '@/lib/http';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 import type { SharedProps } from '@/types';

@@ -4,9 +4,10 @@ import { Polaroid } from '@/Components/Ui/Polaroid';
 import { Reveal } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.relatoSection;
+const copy = lazySection(() => t.relatoSection);
 
 /**
  * Section 08. The yellow car's relato opens on the home at night: its first paragraphs, the last one
@@ -37,7 +38,7 @@ export function RelatoSection({ opening }: { opening: string[] | null }) {
                                 </p>
                             )}
                             <div className="mt-10">
-                                <Button href="/origem/relato" iconRight={<span aria-hidden>→</span>}>
+                                <Button href={localizePath('/origem/relato')} iconRight={<span aria-hidden>→</span>}>
                                     {copy.cta}
                                 </Button>
                             </div>
@@ -48,7 +49,7 @@ export function RelatoSection({ opening }: { opening: string[] | null }) {
                                 {copy.pending}
                             </p>
                             <div className="mt-8">
-                                <Button href="/origem" variant="ghost" tone="dark">
+                                <Button href={localizePath('/origem')} variant="ghost" tone="dark">
                                     {copy.pendingCta}
                                 </Button>
                             </div>
@@ -75,7 +76,7 @@ export function RelatoSection({ opening }: { opening: string[] | null }) {
                         }
                         imageClassName="aspect-[4/3]"
                         caption={copy.polaroid}
-                        href={opening ? '/origem/relato' : undefined}
+                        href={opening ? localizePath('/origem/relato') : undefined}
                     />
                 </Reveal>
             </div>

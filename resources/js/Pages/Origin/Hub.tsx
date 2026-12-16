@@ -11,11 +11,12 @@ import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
 import { Picture } from '@/Components/Ui/Picture';
 import { WaitlistForm } from '@/Components/Home/WaitlistForm';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { ImageCredit } from '@/types/origin';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.origin.hub;
+const copy = lazySection(() => t.origin.hub);
 
 interface Props {
     relatoOpening: string[] | null;
@@ -79,7 +80,7 @@ function Relato({ opening }: { opening: string[] | null }) {
                             </div>
                         }
                         caption={t.origin.relatoPage.polaroid}
-                        href={opening ? '/origem/relato' : undefined}
+                        href={opening ? localizePath('/origem/relato') : undefined}
                     />
                 </Reveal>
                 <Reveal>
@@ -95,7 +96,7 @@ function Relato({ opening }: { opening: string[] | null }) {
                                 ))}
                             </div>
                             <div className="mt-10">
-                                <Button href="/origem/relato" iconRight={<span aria-hidden>→</span>}>
+                                <Button href={localizePath('/origem/relato')} iconRight={<span aria-hidden>→</span>}>
                                     {copy.relatoCta}
                                 </Button>
                             </div>
@@ -172,7 +173,7 @@ function Doors({ cachi, atlas }: Pick<Props, 'cachi' | 'atlas'>) {
             </Display>
             <div className="mt-12 grid gap-8 md:grid-cols-2">
                 <Door
-                    href="/origem/cachi"
+                    href={localizePath('/origem/cachi')}
                     eyebrow={copy.cachiEyebrow}
                     title={copy.cachiTitle}
                     body={copy.cachiBody(cachi.chapters)}
@@ -180,7 +181,7 @@ function Doors({ cachi, atlas }: Pick<Props, 'cachi' | 'atlas'>) {
                     art={art('stone-star-night')}
                 />
                 <Door
-                    href="/origem/atlas"
+                    href={localizePath('/origem/atlas')}
                     eyebrow={copy.atlasEyebrow}
                     title={copy.atlasTitle}
                     body={copy.atlasBody(atlas.cases, atlas.countries, atlas.sources)}
@@ -208,7 +209,7 @@ export default function Hub({ relatoOpening, cachi, atlas }: Props) {
                     >
                         {copy.closing}
                     </p>
-                    <Button href="/relatar" size="lg">
+                    <Button href={localizePath('/relatar')} size="lg">
                         {copy.report}
                     </Button>
                 </div>

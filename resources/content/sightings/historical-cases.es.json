@@ -1,0 +1,183 @@
+{
+    "title": "Casos históricos",
+    "eyebrow": "Antes del Libro",
+    "intro": "Doce casos de Santa Catarina, de Brasil y del mundo, investigados por el equipo el 5 de octubre de 2026. Cada uno muestra lo que dice la documentación y lo que no dice: un relato o un documento oficial no prueba un origen extraterrestre.",
+    "note": "Los casos clasificados como D por el GEIPAN aparecen tal como el organismo los registra; esa clasificación no prueba un origen extraterrestre. Barra da Tijuca figura como episodio histórico descrito como fraude por el Arquivo Nacional. GoFast incluye el análisis de 2025 de la AARO, que no identificó el objeto de forma definitiva, pero concluyó que no se demostró un desempeño anómalo.",
+    "regions": {
+        "sc": "Santa Catarina",
+        "brasil": "Brasil, otros estados",
+        "mundo": "Mundo"
+    },
+    "cases": [
+        {
+            "slug": "florianopolis-1981",
+            "region": "sc",
+            "title": "La torre de control de Florianópolis",
+            "date": "16/12/1981",
+            "dateNote": "fecha registrada en el expediente",
+            "place": "Florianópolis, Santa Catarina, Brasil",
+            "summary": "Los operadores de la torre de control relataron una luz intensa, amarillo plateada, con desplazamiento lento y sin ruido perceptible. El hecho se remitió a la Fuerza Aérea.",
+            "documentation": "Un documento oficial registra el relato; no determina la naturaleza del objeto.",
+            "sources": [
+                { "label": "Arquivo Nacional", "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0215/BR_DFANBSB_ARX_0_0_0215_d0001de0001.pdf" }
+            ],
+            "image": "caso-florianopolis-1981",
+            "coordinates": { "lat": -27.5954, "lng": -48.548 }
+        },
+        {
+            "slug": "picarras-2017",
+            "region": "sc",
+            "title": "Una luz sobre el mar de Piçarras",
+            "date": "20/10/2017",
+            "place": "Balneário Piçarras, Santa Catarina, Brasil",
+            "summary": "Según el GPUSC, dos testigos relataron una esfera roja sobre el mar y, después, un objeto triangular. El grupo informa que recibió una fotografía de la esfera.",
+            "documentation": "Relato de una entidad ufológica; sin confirmación independiente en las fuentes consultadas.",
+            "sources": [
+                { "label": "GPUSC", "url": "https://gpusc.com/2019/03/12/triangulos-voadores/" }
+            ],
+            "image": "caso-picarras-2017",
+            "coordinates": { "lat": -26.764, "lng": -48.6717 }
+        },
+        {
+            "slug": "itapoa-2018",
+            "region": "sc",
+            "title": "Tres luces sobre la Babitonga",
+            "date": "08/11/2018",
+            "place": "Itapoá y bahía de Babitonga, Santa Catarina, Brasil",
+            "summary": "Unos pescadores habrían observado, hacia las 2 de la madrugada, un objeto triangular silencioso, con una luz en cada punta, que avanzaba en dirección a Joinville.",
+            "documentation": "Relato testimonial difundido por el GPUSC.",
+            "sources": [
+                { "label": "GPUSC", "url": "https://gpusc.com/2019/03/12/triangulos-voadores/" }
+            ],
+            "image": "caso-itapoa-2018",
+            "coordinates": { "lat": -26.117, "lng": -48.616 }
+        },
+        {
+            "slug": "voo-santa-catarina-2022",
+            "region": "sc",
+            "title": "La luz que vieron los pilotos",
+            "date": "22/10/2022",
+            "place": "Espacio aéreo sobre Santa Catarina, Brasil",
+            "summary": "Los pilotos de un vuelo comercial entre São Paulo y Porto Alegre comunicaron una luz extraña al control de tránsito aéreo.",
+            "documentation": "Hay cobertura periodística y fragmentos de la comunicación; las fuentes consultadas no establecen la identificación de la luz.",
+            "sources": [
+                { "label": "UOL", "url": "https://www.uol.com.br/tilt/noticias/redacao/2022/10/24/ovni-em-santa-catarina-pilotos-da-azul-relatam-luz-estranha-durante-voo.amp.htm" },
+                { "label": "Metrópoles (video)", "url": "https://www.youtube.com/watch?v=Wr0WL4Spou0" }
+            ],
+            "image": "caso-voo-santa-catarina-2022",
+            "coordinates": { "lat": -27.25, "lng": -50.35, "region": true }
+        },
+        {
+            "slug": "barra-da-tijuca-1952",
+            "region": "brasil",
+            "title": "Las fotografías de Barra da Tijuca",
+            "date": "07/05/1952",
+            "place": "Barra da Tijuca, Río de Janeiro, Brasil",
+            "summary": "Periodistas de la revista O Cruzeiro presentaron cinco fotografías de un supuesto plato volador. El episodio tuvo gran repercusión.",
+            "documentation": "El Arquivo Nacional describe el caso como un fraude, con base en análisis posteriores y testimonios.",
+            "sources": [
+                { "label": "Arquivo Nacional", "url": "https://querepublicaeessa.an.gov.br/index.php/que-republica-e-essa/assuntos/temas/302-os-ovnis-no-arquivo-nacional" }
+            ],
+            "image": "caso-barra-da-tijuca-1952",
+            "coordinates": { "lat": -23.0004, "lng": -43.3659 }
+        },
+        {
+            "slug": "gravatai-1954",
+            "region": "brasil",
+            "title": "Objetos sobre la Base Aérea de Porto Alegre",
+            "date": "24/10/1954",
+            "place": "Gravataí, Rio Grande do Sul, Brasil",
+            "summary": "Unos oficiales relataron objetos circulares, de aspecto plateado, que sobrevolaban la base.",
+            "documentation": "El pronunciamiento militar de la época reconoció datos insuficientes para una conclusión segura. Según el Arquivo Nacional, los informes mencionados no están disponibles en su acervo.",
+            "sources": [
+                { "label": "Arquivo Nacional", "url": "https://querepublicaeessa.an.gov.br/index.php/que-republica-e-essa/assuntos/temas/302-os-ovnis-no-arquivo-nacional" }
+            ],
+            "image": "caso-gravatai-1954",
+            "coordinates": { "lat": -29.9441, "lng": -50.9919 }
+        },
+        {
+            "slug": "colares-1977",
+            "region": "brasil",
+            "title": "Colares y la Operação Prato",
+            "date": "1977–1978",
+            "place": "Colares y alrededores, Pará, Brasil",
+            "summary": "Los vecinos relataron luces misteriosas, lo que llevó a una investigación militar. El acervo incluye relatos, registros de observación y fotografías.",
+            "documentation": "La operación está documentada; eso no prueba la existencia de visitantes extraterrestres.",
+            "sources": [
+                { "label": "Arquivo Nacional", "url": "https://querepublicaeessa.an.gov.br/index.php/que-republica-e-essa/assuntos/temas/302-os-ovnis-no-arquivo-nacional" }
+            ],
+            "image": "caso-colares-1977",
+            "coordinates": { "lat": -0.9367, "lng": -48.2803 }
+        },
+        {
+            "slug": "noite-oficial-1986",
+            "region": "brasil",
+            "title": "La Noche Oficial de los OVNIs",
+            "date": "19 y 20/05/1986",
+            "place": "São Paulo y otras regiones de Brasil",
+            "summary": "Luces y contactos de radar motivaron el despegue de cazas de la Fuerza Aérea Brasileña.",
+            "documentation": "Existen informes y grabaciones de las comunicaciones entre pilotos y controladores. La existencia de los registros no determina un origen extraterrestre.",
+            "sources": [
+                { "label": "Arquivo Nacional", "url": "https://www.gov.br/arquivonacional/pt-br/canais_atendimento/imprensa/noticias/serie-relatos-extraterrestres/" }
+            ],
+            "image": "caso-noite-oficial-1986",
+            "coordinates": { "lat": -23.5505, "lng": -46.6333, "region": true }
+        },
+        {
+            "slug": "valensole-1965",
+            "region": "mundo",
+            "title": "Valensole: un relato en una plantación",
+            "date": "01/07/1965",
+            "place": "Valensole, Francia",
+            "summary": "Un agricultor relató un aparato posado en su plantación, dos figuras cercanas y marcas en el terreno.",
+            "documentation": "El GEIPAN mantiene el caso en la categoría D, de fenómeno no identificado. Registra un único testigo y la ausencia de una investigación posterior en profundidad por parte del organismo.",
+            "sources": [
+                { "label": "GEIPAN / CNES", "url": "https://geipan.fr/fr/node/46692" }
+            ],
+            "image": "caso-valensole-1965",
+            "coordinates": { "lat": 43.8379, "lng": 5.9837 }
+        },
+        {
+            "slug": "rendlesham-1980",
+            "region": "mundo",
+            "title": "Luces en el bosque de Rendlesham",
+            "date": "Diciembre de 1980",
+            "place": "Suffolk, Reino Unido",
+            "summary": "Militares estadounidenses relataron luces cerca de la base RAF Woodbridge y en el bosque.",
+            "documentation": "Hay un memorando y correspondencia oficial. El Ministerio de Defensa británico declaró que el episodio no tenía interés para la defensa ni representaba una amenaza para la seguridad nacional.",
+            "sources": [
+                { "label": "The National Archives", "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/postwar/ufo-reports/" }
+            ],
+            "image": "caso-rendlesham-1980",
+            "coordinates": { "lat": 52.087, "lng": 1.434 }
+        },
+        {
+            "slug": "trans-en-provence-1981",
+            "region": "mundo",
+            "title": "Trans-en-Provence: marcas en el suelo",
+            "date": "08/01/1981",
+            "place": "Trans-en-Provence, Francia",
+            "summary": "Un testigo relató el breve aterrizaje de un objeto, seguido del hallazgo de marcas en el suelo. Se recolectaron y analizaron muestras de suelo y vegetación.",
+            "documentation": "El GEIPAN clasifica el caso como D. Los análisis no prueban por completo la narración del único testigo.",
+            "sources": [
+                { "label": "GEIPAN / CNES", "url": "https://www.geipan.fr/fr/node/48918" }
+            ],
+            "image": "caso-trans-en-provence-1981",
+            "coordinates": { "lat": 43.505, "lng": 6.4847 }
+        },
+        {
+            "slug": "gofast-2015",
+            "region": "mundo",
+            "title": "GoFast: un objeto en el sensor",
+            "date": "Enero de 2015",
+            "place": "Costa de Florida, Estados Unidos",
+            "summary": "Un sensor de un avión de la Marina de los Estados Unidos registró un objeto que parecía moverse a gran velocidad sobre el mar.",
+            "documentation": "En 2025, la AARO concluyó que no se demostró un desempeño anómalo, aunque no identificó el objeto de forma definitiva.",
+            "sources": [
+                { "label": "AARO", "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf" }
+            ],
+            "image": "caso-gofast-2015",
+            "coordinates": { "lat": 30.3, "lng": -80.6, "region": true }
+        }
+    ]
+}

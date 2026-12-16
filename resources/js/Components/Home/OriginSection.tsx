@@ -5,10 +5,11 @@ import { Reveal } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
 import manifest from '@/data/origin-images.json';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import type { ImageCredit } from '@/types/origin';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.originSection;
+const copy = lazySection(() => t.originSection);
 const entries: Record<string, ManifestEntry | undefined> = manifest;
 
 /** Section 07. Asymmetric: the stone star of Cachi on a big polaroid (credited), the origin beside it. */
@@ -35,7 +36,7 @@ export function OriginSection({ teaser, cover }: { teaser: string; cover: ImageC
                             }
                             imageClassName="aspect-[4/5]"
                             caption={copy.polaroid}
-                            href="/origem/cachi"
+                            href={localizePath('/origem/cachi')}
                         />
                         <p className="mt-6 text-[0.75rem] text-night/60">
                             {copy.photoCredit}: {cover.author}, {cover.license} ·{' '}
@@ -57,7 +58,7 @@ export function OriginSection({ teaser, cover }: { teaser: string; cover: ImageC
                     </Display>
                     <p className="mt-6 max-w-[48ch] text-lg leading-relaxed text-night/80">{teaser}</p>
                     <div className="mt-8">
-                        <Button href="/origem" variant="ghost" iconRight={<span aria-hidden>→</span>}>
+                        <Button href={localizePath('/origem')} variant="ghost" iconRight={<span aria-hidden>→</span>}>
                             {copy.cta}
                         </Button>
                     </div>

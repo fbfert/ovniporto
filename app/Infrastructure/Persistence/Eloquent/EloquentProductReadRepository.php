@@ -7,6 +7,8 @@ use App\Domain\Catalog\Data\ProductCard;
 use App\Domain\Catalog\Data\PurchasableVariant;
 use App\Domain\Catalog\Money;
 use App\Domain\Catalog\PurchaseLimit;
+use App\Domain\Localization\TranslatableSubject;
+use App\Infrastructure\Localization\TranslationOverlay;
 use App\Models\Product;
 use App\Models\ProductImage;
 use App\Models\ProductVariant;
@@ -15,6 +17,8 @@ use Illuminate\Support\Facades\Storage;
 
 final class EloquentProductReadRepository implements ProductReadRepository
 {
+    public function __construct(private readonly TranslationOverlay $overlay) {}
+
     public function featured(int $limit): array
     {
         return $this->cards($this->activeQuery()->where('is_featured', true)->limit($limit));
@@ -31,6 +35,7 @@ final class EloquentProductReadRepository implements ProductReadRepository
         if ($product === null) {
             return null;
         }
+        $this->translate($product);
 
         return [
             ...$this->card($product)->toArray(),
@@ -112,7 +117,24 @@ final class EloquentProductReadRepository implements ProductReadRepository
      */
     private function cards(Builder $query): array
     {
-        return $query->get()->map(fn (Product $product) => $this->card($product))->values()->all();
+        return $query->get()
+            ->each(fn (Product $product) => $this->translate($product))
+            ->map(fn (Product $product) => $this->card($product))
+            ->values()
+            ->all();
+    }
+
+    /**
+     * Product pages and cards in the page's language. Cart, checkout and orders read through
+     * variants() and keep the Portuguese names (the purchase flow is in Portuguese).
+     */
+    private function translate(Product $product): void
+    {
+        $this->overlay->one(TranslatableSubject::Product, $product);
+        $this->overlay->collection(TranslatableSubject::ProductImage, $product->images);
+        if ($product->relationLoaded('variants')) {
+            $this->overlay->collection(TranslatableSubject::ProductVariant, $product->variants);
+        }
     }
 
     private function card(Product $product): ProductCard

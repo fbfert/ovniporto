@@ -1,9 +1,9 @@
 import { useState, useSyncExternalStore } from 'react';
 import { WhatsAppIcon } from '@/Components/Icons';
 import { Button } from '@/Components/Ui/Button';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 
-const copy = t.postcardPage;
+const copy = lazySection(() => t.postcardPage);
 
 export function postcardWhatsappUrl(url: string): string {
     return `https://wa.me/?text=${encodeURIComponent(copy.shareText(url))}`;

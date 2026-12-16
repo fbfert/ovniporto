@@ -3,7 +3,7 @@ import { LoginPanel } from '@/Components/Members/LoginPanel';
 import { SeoHead } from '@/Components/Layout/SeoHead';
 import { Section } from '@/Components/Ui/Section';
 import { Display } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 
 /** Full-page sign-in: where pages that need an account send guests (and the mobile menu). */

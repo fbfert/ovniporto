@@ -36,6 +36,7 @@ use App\Http\Controllers\Panel\RegionAdminController;
 use App\Http\Controllers\Panel\ReturnAdminController;
 use App\Http\Controllers\Panel\SettingsController;
 use App\Http\Controllers\Panel\SightingModerationController;
+use App\Http\Controllers\Panel\TranslationController;
 use App\Http\Controllers\Place\ConstructionDiaryController;
 use App\Http\Controllers\Place\PlaceController;
 use App\Http\Controllers\Place\SupportController;
@@ -51,44 +52,80 @@ use App\Http\Controllers\Store\PaymentController;
 use App\Http\Controllers\Store\ReturnController;
 use App\Http\Controllers\Store\StoreController;
 use App\Http\Controllers\WaitlistController;
+use App\Http\Localization\LocalizedRoutes;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', HomeController::class)->name('home');
+// Public pages, once per language: /origem, /es/origen, /en/origin (resources/js/i18n/paths.json).
+// Route names: "origin" in Portuguese, "es.origin" and "en.origin" in the other languages.
+LocalizedRoutes::group(function (Closure $path) {
+    Route::get($path('/'), HomeController::class)->name('home');
+    Route::get($path('/origem'), OriginController::class)->name('origin');
+    Route::get($path('/origem/cachi'), CachiController::class)->name('origin.cachi');
+    Route::get($path('/origem/relato'), RelatoController::class)->name('origin.relato');
+    Route::get($path('/origem/atlas'), [AtlasController::class, 'index'])->name('origin.atlas');
+    Route::get($path('/origem/atlas/{slug}'), [AtlasController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('origin.atlas.case');
+    Route::get($path('/faq'), FaqController::class)->name('faq');
+    Route::get($path('/comunidade'), CommunityController::class)->name('community');
+    Route::get($path('/postal'), PostcardController::class)->name('postcard');
+    Route::get($path('/privacidade'), LegalPageController::class)->defaults('kind', 'privacy')->name('privacy');
+    Route::get($path('/termos'), LegalPageController::class)->defaults('kind', 'terms')->name('terms');
+
+    Route::get($path('/o-lugar'), PlaceController::class)->name('place');
+    Route::get($path('/apoie'), SupportController::class)->name('support');
+    Route::get($path('/regiao'), [RegionController::class, 'index'])->name('region');
+    Route::get($path('/regiao/{slug}'), [RegionController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('region.partner');
+    Route::get($path('/obra'), [ConstructionDiaryController::class, 'index'])->name('diary');
+    Route::get($path('/obra/{slug}'), [ConstructionDiaryController::class, 'show'])
+        ->where('slug', '[a-z0-9-]+')
+        ->name('diary.post');
+
+    Route::get($path('/entrar'), [GoogleAuthController::class, 'show'])->middleware('guest')->name('login');
+    Route::middleware('auth')->group(function () use ($path) {
+        Route::get($path('/boas-vindas'), [WelcomeController::class, 'show'])->name('welcome');
+        Route::get($path('/termos/aceitar'), [TermsAcceptanceController::class, 'show'])->name('terms.accept');
+        Route::middleware('profile.complete')->group(function () use ($path) {
+            Route::get($path('/conta'), [AccountController::class, 'show'])->name('account');
+            Route::middleware('not.blocked')->group(function () use ($path) {
+                Route::get($path('/relatar'), [ReportController::class, 'create'])->name('report');
+                Route::get($path('/relatar/enviado'), [ReportController::class, 'sent'])->name('report.sent');
+                Route::get($path('/relatar/{sighting}/editar'), [ReportController::class, 'edit'])->whereNumber('sighting')->name('report.edit');
+            });
+        });
+    });
+
+    // Store: only active products are public; prices always come from the server. Cart and checkout stay in Portuguese.
+    Route::get($path('/loja'), [StoreController::class, 'index'])->name('store');
+    Route::get($path('/loja/{slug}'), [StoreController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('store.product');
+
+    // Livro de avistamentos: only approved reports are public.
+    Route::get($path('/mapa'), [LogbookController::class, 'index'])->name('logbook');
+    Route::get($path('/relatos/{sighting}'), [LogbookController::class, 'show'])->whereNumber('sighting')->name('sightings.show');
+    Route::get($path('/mapa/casos/{slug}'), HistoricalCaseController::class)->where('slug', '[a-z0-9-]+')->name('logbook.historical');
+
+    // Opened from e-mails, which go out in the recipient's language (same path in every language).
+    Route::get($path('/avise-me/confirmar/{subscriber}'), [WaitlistController::class, 'confirm'])
+        ->whereNumber('subscriber')
+        ->middleware('signed')
+        ->name('waitlist.confirm');
+    // Leaving the Avise-me or the collaboration from the e-mail: the GET shows, the POST cancels.
+    Route::middleware(['signed', 'throttle:20,1'])->prefix($path('/descadastrar').'/{list}/{id}')->whereIn('list', ['avise-me', 'colaboracao'])->whereNumber('id')->group(function () {
+        Route::get('/', [UnsubscribeController::class, 'show'])->name('unsubscribe.show');
+        Route::post('/', [UnsubscribeController::class, 'store'])->name('unsubscribe.store');
+    });
+});
 
 // The former /lenda page is now the origin; links shared before keep working.
 Route::permanentRedirect('/lenda', '/origem');
-Route::get('/origem', OriginController::class)->name('origin');
-Route::get('/origem/cachi', CachiController::class)->name('origin.cachi');
-Route::get('/origem/relato', RelatoController::class)->name('origin.relato');
-Route::get('/origem/atlas', [AtlasController::class, 'index'])->name('origin.atlas');
-Route::get('/origem/atlas/{slug}', [AtlasController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('origin.atlas.case');
-Route::get('/faq', FaqController::class)->name('faq');
-Route::get('/comunidade', CommunityController::class)->name('community');
-Route::get('/postal', PostcardController::class)->name('postcard');
-Route::get('/privacidade', LegalPageController::class)->defaults('kind', 'privacy')->name('privacy');
-Route::get('/termos', LegalPageController::class)->defaults('kind', 'terms')->name('terms');
-
-Route::get('/o-lugar', PlaceController::class)->name('place');
-Route::get('/apoie', SupportController::class)->name('support');
-Route::get('/regiao', [RegionController::class, 'index'])->name('region');
-Route::get('/regiao/{slug}', [RegionController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('region.partner');
-Route::get('/obra', [ConstructionDiaryController::class, 'index'])->name('diary');
 Route::get('/obra.rss', [ConstructionDiaryController::class, 'feed'])->name('diary.feed');
-Route::get('/obra/{slug}', [ConstructionDiaryController::class, 'show'])
-    ->where('slug', '[a-z0-9-]+')
-    ->name('diary.post');
 
 // Members: Google is the only way in.
 Route::middleware('guest')->group(function () {
-    Route::get('/entrar', [GoogleAuthController::class, 'show'])->name('login');
     Route::get('/auth/google', [GoogleAuthController::class, 'redirect'])->middleware('throttle:20,1')->name('auth.google');
     Route::get('/auth/google/callback', [GoogleAuthController::class, 'callback'])->middleware('throttle:20,1')->name('auth.google.callback');
     Route::post('/auth/google/token', [GoogleAuthController::class, 'token'])->middleware('throttle:20,1')->name('auth.google.token');
 });
 Route::middleware('auth')->group(function () {
     Route::post('/sair', [GoogleAuthController::class, 'logout'])->name('logout');
-    Route::get('/boas-vindas', [WelcomeController::class, 'show'])->name('welcome');
-    Route::get('/termos/aceitar', [TermsAcceptanceController::class, 'show'])->name('terms.accept');
     Route::post('/termos/aceitar', [TermsAcceptanceController::class, 'store'])->name('terms.accept.store');
     Route::post('/boas-vindas', [WelcomeController::class, 'store'])->name('welcome.store');
     Route::get('/apelido-disponivel', [WelcomeController::class, 'nickname'])
@@ -96,7 +133,6 @@ Route::middleware('auth')->group(function () {
         ->name('nickname.check');
 
     Route::middleware('profile.complete')->group(function () {
-        Route::get('/conta', [AccountController::class, 'show'])->name('account');
         Route::put('/conta/dados', [AccountController::class, 'update'])->name('account.update');
         Route::delete('/conta/relatos/{sighting}', [AccountController::class, 'destroySighting'])
             ->whereNumber('sighting')
@@ -107,10 +143,7 @@ Route::middleware('auth')->group(function () {
         Route::delete('/conta', [AccountController::class, 'destroy'])->name('account.destroy');
 
         Route::middleware('not.blocked')->group(function () {
-            Route::get('/relatar', [ReportController::class, 'create'])->name('report');
             Route::post('/relatar', [ReportController::class, 'store'])->middleware('throttle:5,1')->name('report.store');
-            Route::get('/relatar/enviado', [ReportController::class, 'sent'])->name('report.sent');
-            Route::get('/relatar/{sighting}/editar', [ReportController::class, 'edit'])->whereNumber('sighting')->name('report.edit');
             Route::put('/relatar/{sighting}', [ReportController::class, 'update'])
                 ->whereNumber('sighting')
                 ->middleware('throttle:5,1')
@@ -164,6 +197,9 @@ Route::middleware(['auth', 'profile.complete', 'panel:inicio'])->prefix('painel'
     // Content of the site and of the future place: admin only (PanelArea::Content).
     Route::middleware('panel:conteudo')->group(function () {
         Route::get('/conteudo', ContentHubController::class)->name('.content');
+        // Spanish and English versions of every editable text (the public site is in three languages).
+        Route::get('/traducoes', [TranslationController::class, 'index'])->name('.translations');
+        Route::put('/traducoes/{subject}/{id}', [TranslationController::class, 'update'])->where('subject', '[a-z_]+')->whereNumber('id')->name('.translations.update');
         Route::post('/previa', [SettingsController::class, 'preview'])->name('.preview');
 
         Route::prefix('configuracoes')->name('.settings')->group(function () {
@@ -267,9 +303,7 @@ Route::middleware(['auth', 'profile.complete', 'panel:inicio'])->prefix('painel'
     });
 });
 
-// Store: only active products are public; prices always come from the server.
-Route::get('/loja', [StoreController::class, 'index'])->name('store');
-Route::get('/loja/{slug}', [StoreController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('store.product');
+// Store: prices always come from the server.
 Route::post('/loja/frete', [StoreController::class, 'shipping'])->middleware('throttle:20,1')->name('store.shipping');
 Route::post('/carrinho/itens', [CartController::class, 'add'])->middleware('throttle:60,1')->name('cart.add');
 Route::patch('/carrinho/itens/{variant}', [CartController::class, 'update'])->whereNumber('variant')->middleware('throttle:60,1')->name('cart.update');
@@ -290,10 +324,7 @@ Route::post('/webhooks/paypal', [PaymentController::class, 'webhook'])->middlewa
 Route::get('/devolucao', [ReturnController::class, 'show'])->name('returns.create');
 Route::post('/devolucao', [ReturnController::class, 'store'])->middleware('throttle:5,1')->name('returns.store');
 
-// Livro de avistamentos: only approved reports are public.
-Route::get('/mapa', [LogbookController::class, 'index'])->name('logbook');
-Route::get('/relatos/{sighting}', [LogbookController::class, 'show'])->whereNumber('sighting')->name('sightings.show');
-Route::get('/mapa/casos/{slug}', HistoricalCaseController::class)->where('slug', '[a-z0-9-]+')->name('logbook.historical');
+// Livro de avistamentos: the map's data.
 Route::get('/api/sightings', SightingsApiController::class)->middleware('throttle:60,1')->name('api.sightings');
 
 // Report photos: approved ones are public; pending ones need a signed URL and the author or a moderator.
@@ -308,16 +339,6 @@ Route::post('/avise-me', [WaitlistController::class, 'store'])
 Route::post('/colaborar', [CollaboratorController::class, 'store'])
     ->middleware('throttle:5,10')
     ->name('collaborators.store');
-Route::get('/avise-me/confirmar/{subscriber}', [WaitlistController::class, 'confirm'])
-    ->whereNumber('subscriber')
-    ->middleware('signed')
-    ->name('waitlist.confirm');
-
-// Leaving the Avise-me or the collaboration from the e-mail: the GET shows, the POST cancels.
-Route::middleware(['signed', 'throttle:20,1'])->prefix('descadastrar/{list}/{id}')->whereIn('list', ['avise-me', 'colaboracao'])->whereNumber('id')->group(function () {
-    Route::get('/', [UnsubscribeController::class, 'show'])->name('unsubscribe.show');
-    Route::post('/', [UnsubscribeController::class, 'store'])->name('unsubscribe.store');
-});
 
 Route::post('/csp-report', CspReportController::class)->middleware('throttle:60,1')->name('csp.report');
 Route::get('/sitemap.xml', [CrawlerController::class, 'sitemap'])->name('sitemap');

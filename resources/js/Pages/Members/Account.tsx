@@ -7,10 +7,11 @@ import { TextField } from '@/Components/Ui/Fields';
 import { Modal } from '@/Components/Ui/Modal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { longDate, money, t } from '@/i18n/pt-BR';
+import { lazySection, longDate, money, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.members;
+const copy = lazySection(() => t.members);
 const TABS = ['relatos', 'pedidos', 'dados', 'privacidade'] as const;
 type Tab = (typeof TABS)[number];
 
@@ -43,7 +44,7 @@ function SightingsTab({ sightings }: { sightings: OwnSighting[] }) {
             <div className="rounded-[22px] border-2 border-dashed border-night/20 p-10 text-center">
                 <p className="font-script text-2xl text-horizon">{copy.noSightings}</p>
                 <div className="mt-5">
-                    <Button href="/relatar">{copy.report}</Button>
+                    <Button href={localizePath('/relatar')}>{copy.report}</Button>
                 </div>
             </div>
         );
@@ -79,7 +80,7 @@ function SightingsTab({ sightings }: { sightings: OwnSighting[] }) {
                         </div>
                         <div className="flex flex-wrap gap-2">
                             {sighting.status === 'changes_requested' && (
-                                <Button href={`/relatar/${sighting.id}/editar`} size="sm">
+                                <Button href={localizePath(`/relatar/${sighting.id}/editar`)} size="sm">
                                     {copy.editSighting}
                                 </Button>
                             )}
@@ -154,7 +155,7 @@ function OrdersTab({ orders }: { orders: OwnOrder[] }) {
         <div className="rounded-[22px] border-2 border-dashed border-night/20 p-10 text-center">
             <p className="font-script text-2xl text-horizon">{copy.noOrders}</p>
             <div className="mt-5">
-                <Button href="/loja" variant="car">
+                <Button href={localizePath('/loja')} variant="car">
                     {copy.toStore}
                 </Button>
             </div>
@@ -312,7 +313,7 @@ export default function Account({
                         {TABS.map((key) => (
                             <li key={key}>
                                 <Link
-                                    href={`/conta?aba=${key}`}
+                                    href={localizePath(`/conta?aba=${key}`)}
                                     preserveScroll
                                     aria-current={tab === key ? 'page' : undefined}
                                     className="inline-flex min-h-11 items-center rounded-full px-4 text-[0.95rem] font-semibold whitespace-nowrap text-night/70 ring-1 ring-night/15 transition-colors hover:text-night aria-[current=page]:bg-night aria-[current=page]:text-moonlight aria-[current=page]:ring-night"

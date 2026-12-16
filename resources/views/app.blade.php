@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="{{ $page['props']['locale'] ?? 'pt-BR' }}">
     <head>
         @php($seo = $page['props']['seo'] ?? null)
         <meta charset="utf-8">

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Modal } from '@/Components/Ui/Modal';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 export interface ChapterLink {
     id: string;

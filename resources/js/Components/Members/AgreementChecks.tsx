@@ -1,8 +1,9 @@
 import { Link } from '@inertiajs/react';
 import { CheckboxField } from '@/Components/Ui/Fields';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.members;
+const copy = lazySection(() => t.members);
 
 export type Agreement = 'terms' | 'age';
 
@@ -28,11 +29,11 @@ export function AgreementChecks({ ask, values, errors, onChange }: Props) {
                     label={
                         <>
                             {copy.termsLabel}{' '}
-                            <Link href="/termos" className="underline underline-offset-4">
+                            <Link href={localizePath('/termos')} className="underline underline-offset-4">
                                 {copy.terms}
                             </Link>
                             {' · '}
-                            <Link href="/privacidade" className="underline underline-offset-4">
+                            <Link href={localizePath('/privacidade')} className="underline underline-offset-4">
                                 {copy.privacy}
                             </Link>
                         </>

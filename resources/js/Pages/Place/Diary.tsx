@@ -9,10 +9,11 @@ import { NightSkyArt } from '@/Components/Ui/Polaroid';
 import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge } from '@/Components/Ui/Typography';
-import { longDate, t } from '@/i18n/pt-BR';
+import { lazySection, longDate, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.diaryPage;
+const copy = lazySection(() => t.diaryPage);
 
 export interface DiaryPostCard {
     slug: string;
@@ -56,7 +57,7 @@ export default function Diary({ posts }: { posts: DiaryPostCard[] }) {
                     <Reveal stagger as="ol" className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                         {posts.map((post) => (
                             <RevealItem as="li" key={post.slug}>
-                                <Link href={`/obra/${post.slug}`} className="group block">
+                                <Link href={localizePath(`/obra/${post.slug}`)} className="group block">
                                     <div className="relative aspect-[16/10] overflow-hidden rounded-[22px] bg-night">
                                         {post.cover ? (
                                             <ContentImage

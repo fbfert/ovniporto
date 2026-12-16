@@ -8,7 +8,7 @@ import {
     type TextareaHTMLAttributes,
 } from 'react';
 import { ChevronDownIcon } from '@/Components/Icons';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 type Tone = 'light' | 'dark';
 

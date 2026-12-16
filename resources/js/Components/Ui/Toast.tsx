@@ -1,7 +1,7 @@
 import { usePage } from '@inertiajs/react';
 import { AnimatePresence, motion } from 'motion/react';
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { duration, ease } from '@/lib/motion';
 import type { SharedProps } from '@/types';
 

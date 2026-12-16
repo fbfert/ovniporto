@@ -3,7 +3,7 @@ import type { FormEvent } from 'react';
 import { Button } from '@/Components/Ui/Button';
 import { ChipGroup, TextareaField } from '@/Components/Ui/Fields';
 import { Modal } from '@/Components/Ui/Modal';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import type { SharedProps } from '@/types';
 
 const copy = t.panel.review;

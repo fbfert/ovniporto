@@ -5,11 +5,13 @@ import { useAuthMember } from '@/Components/Members/auth';
 import { JoinButton } from '@/Components/Members/JoinButton';
 import { MemberMenu } from '@/Components/Members/MemberMenu';
 import { CartButton } from '@/Components/Store/CartDrawer';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { duration, ease } from '@/lib/motion';
+import { LanguagePill } from './LanguageSwitcher';
 import { MobileMenu } from './MobileMenu';
 import { NavLink } from './NavLink';
 import { primaryLinks } from './nav';
+import { localizePath } from '@/i18n/paths';
 
 /**
  * Floating pill. Inverts to night over dark bands (each band carries
@@ -66,7 +68,7 @@ export function Header() {
                     className={`mx-auto grid h-16 max-w-6xl grid-cols-[auto_1fr_auto] items-center gap-2 rounded-full border px-2 backdrop-blur-[12px] transition-colors duration-300 ease-snap xl:px-3 ${toneClasses}`}
                 >
                     <Link
-                        href="/"
+                        href={localizePath('/')}
                         aria-label={t.nav.home}
                         className="inline-flex h-11 items-center rounded-full px-3 font-display text-[0.95rem] font-extrabold tracking-[0.04em] uppercase"
                     >
@@ -91,7 +93,8 @@ export function Header() {
                     </ul>
                     <span className="xl:hidden" />
 
-                    <div className="flex items-center justify-end gap-2">
+                    <div className="flex items-center justify-end gap-1 sm:gap-2">
+                        <LanguagePill />
                         <CartButton />
                         {member ? (
                             <MemberMenu member={member} />

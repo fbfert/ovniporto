@@ -3,7 +3,8 @@ import { YellowCarShape } from '@/Components/Scene/Art';
 import { NightBanner } from '@/Components/Scene/NightBanner';
 import { Button } from '@/Components/Ui/Button';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
+import { localizePath } from '@/i18n/paths';
 
 /**
  * Themed error page. Rendered outside the web middleware stack (404s never reach
@@ -31,7 +32,7 @@ export default function Error({ status }: { status: number }) {
                     </Display>
                     <p className="mx-auto mt-6 max-w-[44ch] text-lg text-moonlight/80">{copy.lead}</p>
                     <div className="mt-10">
-                        <Button href="/" size="lg">
+                        <Button href={localizePath('/')} size="lg">
                             {t.errors.back}
                         </Button>
                     </div>

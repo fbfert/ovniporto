@@ -8,12 +8,14 @@ import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { TicketCard } from '@/Components/Ui/TicketCard';
 import { Display } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { intlLocale, lazySection, money, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import { ProductStub } from '@/Components/Store/ProductStub';
 import type { ProductCard } from '@/types';
+import { localizePath } from '@/i18n/paths';
+import { BrazilOnlyNote } from '@/Components/Store/BrazilOnlyNote';
 
-const copy = t.storePage;
+const copy = lazySection(() => t.storePage);
 const SLOTS = 3;
 
 /** /loja. Empty slots stay as dashed stubs: inactive products are never shown, not even as teasers. */
@@ -31,6 +33,7 @@ export default function Index({
             <SeoHead />
             <PageCover eyebrow={copy.eyebrow} title={copy.title}>
                 <p className="mx-auto mt-6 max-w-[46ch] text-lg leading-relaxed text-moonlight/85">{copy.lead}</p>
+                <BrazilOnlyNote tone="dark" className="mx-auto mt-6 max-w-[46ch]" />
             </PageCover>
 
             <Section tone="dark" pattern="stars" labelledBy="produtos">
@@ -41,7 +44,7 @@ export default function Index({
                     {products.map((product) => (
                         <RevealItem as="li" key={product.id}>
                             <TicketCard
-                                href={`/loja/${product.slug}`}
+                                href={localizePath(`/loja/${product.slug}`)}
                                 label={product.label}
                                 title={product.name}
                                 price={money(product.priceCents)}
@@ -68,17 +71,17 @@ export default function Index({
                 <Section tone="light" labelledBy="pista">
                     <div className="grid gap-6 lg:grid-cols-[auto_minmax(0,1fr)] lg:items-center lg:gap-12">
                         <p className="font-display text-[clamp(4rem,2rem+8vw,8rem)] leading-none font-extrabold text-horizon">
-                            {storeSharePercent.toLocaleString('pt-BR')}%
+                            {storeSharePercent.toLocaleString(intlLocale())}%
                         </p>
                         <div>
                             <Display as="h2" id="pista" className="text-[clamp(1.6rem,1rem+2.4vw,2.6rem)]!">
                                 {copy.runwayTitle}
                             </Display>
                             <p className="mt-4 max-w-[52ch] text-lg text-night/75">
-                                {t.supportPage.storeShare(storeSharePercent.toLocaleString('pt-BR'))}
+                                {t.supportPage.storeShare(storeSharePercent.toLocaleString(intlLocale()))}
                             </p>
                             <div className="mt-6">
-                                <Button href="/apoie" variant="secondary">
+                                <Button href={localizePath('/apoie')} variant="secondary">
                                     {copy.runwayLink}
                                 </Button>
                             </div>

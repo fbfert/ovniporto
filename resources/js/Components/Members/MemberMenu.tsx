@@ -1,11 +1,12 @@
 import { Link, router } from '@inertiajs/react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useId, useRef, useState } from 'react';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { ease } from '@/lib/motion';
 import type { AuthMember } from './auth';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.members;
+const copy = lazySection(() => t.members);
 
 function Avatar({ member }: { member: AuthMember }) {
     if (member.avatarUrl) {
@@ -51,12 +52,12 @@ export function MemberMenu({ member }: { member: AuthMember }) {
 
     const links = member.complete
         ? [
-              { href: '/conta', label: copy.account },
-              { href: '/conta?aba=relatos', label: copy.mySightings },
-              { href: '/conta?aba=pedidos', label: copy.myOrders },
+              { href: localizePath('/conta'), label: copy.account },
+              { href: localizePath('/conta?aba=relatos'), label: copy.mySightings },
+              { href: localizePath('/conta?aba=pedidos'), label: copy.myOrders },
               ...(member.canOpenPanel ? [{ href: '/painel', label: copy.panel }] : []),
           ]
-        : [{ href: '/boas-vindas', label: copy.finishProfile }];
+        : [{ href: localizePath('/boas-vindas'), label: copy.finishProfile }];
 
     return (
         <div ref={rootRef} className="relative">

@@ -5,10 +5,10 @@ import { AgreementChecks, type Agreement } from '@/Components/Members/AgreementC
 import { Button } from '@/Components/Ui/Button';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { longDate, t } from '@/i18n/pt-BR';
+import { lazySection, longDate, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 
-const copy = t.members.termsUpdate;
+const copy = lazySection(() => t.members.termsUpdate);
 
 type Props = {
     version: string;

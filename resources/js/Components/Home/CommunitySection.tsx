@@ -2,12 +2,13 @@ import { Button } from '@/Components/Ui/Button';
 import { Reveal } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { useCommunityChannels, type CommunityChannel } from '@/Components/Layout/community';
 import { useAuthMember } from '@/Components/Members/auth';
 import { JoinButton } from '@/Components/Members/JoinButton';
 import { Postcard } from './Postcard';
 import { WaitlistForm } from './WaitlistForm';
+import { localizePath } from '@/i18n/paths';
 
 function SocialButton({ channel }: { channel: CommunityChannel }) {
     if (channel.href) {
@@ -41,7 +42,7 @@ export function CommunitySection() {
                 </div>
                 <div className="flex flex-wrap gap-3">
                     {member ? (
-                        <Button href="/conta">{t.members.account}</Button>
+                        <Button href={localizePath('/conta')}>{t.members.account}</Button>
                     ) : (
                         <JoinButton label={t.community.google} />
                     )}

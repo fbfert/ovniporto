@@ -4,7 +4,8 @@ import { InfoCard } from '@/Components/Ui/InfoCard';
 import { Reveal } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
+import { localizePath } from '@/i18n/paths';
 
 /**
  * Section 02. The wordmark set at poster scale, then the facts laid out like the
@@ -37,7 +38,7 @@ export function WelcomeSection({ intro, sightingsCount }: { intro: string; sight
                         icon={<PinIcon size="0.95rem" />}
                         label={t.welcome.where}
                         value={t.welcome.whereValue}
-                        href="/o-lugar"
+                        href={localizePath('/o-lugar')}
                     />
                     <InfoCard
                         className={cell(1)}
@@ -55,7 +56,7 @@ export function WelcomeSection({ intro, sightingsCount }: { intro: string; sight
                                 {t.welcome.sightingsValue(sightingsCount)}
                             </span>
                         }
-                        href="/mapa"
+                        href={localizePath('/mapa')}
                     />
                     <InfoCard
                         className={cell(3)}

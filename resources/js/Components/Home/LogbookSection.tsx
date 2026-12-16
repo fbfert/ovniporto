@@ -5,9 +5,10 @@ import { Button } from '@/Components/Ui/Button';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { spring, STAGGER } from '@/lib/motion';
 import type { SightingCard } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
 const ROTATIONS = [-4, 3, -2, 4];
 const OFFSETS = ['lg:translate-y-0', 'lg:translate-y-14', 'lg:translate-y-4', 'lg:translate-y-20'];
@@ -34,8 +35,8 @@ export function LogbookSection({ sightings }: { sightings: SightingCard[] }) {
                     <p className="mt-5 max-w-[48ch] text-lg text-moonlight/75">{t.logbook.lead}</p>
                 </div>
                 <div className="flex flex-wrap gap-3 lg:justify-end">
-                    <Button href="/relatar">{t.logbook.report}</Button>
-                    <Button href="/mapa" variant="secondary" tone="dark">
+                    <Button href={localizePath('/relatar')}>{t.logbook.report}</Button>
+                    <Button href={localizePath('/mapa')} variant="secondary" tone="dark">
                         {t.logbook.map}
                     </Button>
                 </div>
@@ -60,7 +61,7 @@ export function LogbookSection({ sightings }: { sightings: SightingCard[] }) {
                                 />
                             ) : (
                                 <Polaroid
-                                    href="/relatar"
+                                    href={localizePath('/relatar')}
                                     rotate={rotate}
                                     tape={i % 2 === 0 ? 'top' : 'corner'}
                                     art={<NightSkyArt seed={i + 3} />}

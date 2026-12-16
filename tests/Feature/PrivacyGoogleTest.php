@@ -16,6 +16,8 @@ it('has no place to store Google tokens or any other account data', function () 
         'nickname', 'city', 'role', 'terms_accepted_at', 'blocked_at', 'blocked_reason',
         // Dates of the inactivity cycle (enforce-data-retention): nothing that came from Google.
         'last_seen_at', 'inactivity_notice_sent_at', 'inactivity_alerted_at', 'anonymized_at',
+        // The site language the member reads in, chosen on the site (account e-mails follow it).
+        'locale',
         'remember_token', 'created_at', 'updated_at',
     ]);
 });

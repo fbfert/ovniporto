@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Prose } from '@/Components/Content/Prose';
 import { TextareaField } from '@/Components/Ui/Fields';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { postJson } from '@/lib/http';
 
 const copy = t.panel.content;

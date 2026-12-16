@@ -4,6 +4,7 @@ namespace App\Application\Content\UseCases;
 
 use App\Application\Content\Data\HomeData;
 use App\Domain\Catalog\Contracts\ProductReadRepository;
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Members\Contracts\MemberRepository;
 use App\Domain\Place\Contracts\PlaceSpaceRepository;
 use App\Domain\Region\Contracts\RegionPartnerRepository;
@@ -41,7 +42,7 @@ final readonly class GetHomeData
      */
     public function execute(): array
     {
-        return FragmentCache::remember(self::FRAGMENT, 'data', self::TTL_SECONDS, fn () => $this->build()->toArray());
+        return FragmentCache::remember(self::FRAGMENT, 'data:'.SiteLocale::current()->value, self::TTL_SECONDS, fn () => $this->build()->toArray());
     }
 
     private function build(): HomeData

@@ -4,8 +4,9 @@ import { ConceptImage } from '@/Components/Ui/ConceptImage';
 import { Reveal, RevealItem } from '@/Components/Ui/Reveal';
 import { Section } from '@/Components/Ui/Section';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import type { PlaceSpace } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
 /** Section 05. The runway as it honestly is: a plan, phase by phase. */
 export function PlaceSection({ lead, spaces }: { lead: string; spaces: PlaceSpace[] }) {
@@ -108,7 +109,7 @@ export function PlaceSection({ lead, spaces }: { lead: string; spaces: PlaceSpac
             </div>
 
             <div className="mt-6">
-                <Button href="/o-lugar" variant="secondary">
+                <Button href={localizePath('/o-lugar')} variant="secondary">
                     {t.place.more}
                 </Button>
             </div>

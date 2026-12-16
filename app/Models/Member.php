@@ -18,6 +18,7 @@ use Illuminate\Support\Carbon;
  * @property string|null $name null once anonymized
  * @property string|null $email null once anonymized
  * @property string|null $avatar_url
+ * @property string $locale the language the member last read the site in ("pt-BR", "es", "en")
  * @property string|null $nickname
  * @property string|null $city
  * @property MemberRole $role

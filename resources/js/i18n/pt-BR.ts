@@ -1,11 +1,26 @@
-/** Every interface string lives here. Editable page copy comes from content_blocks instead. */
-export const t = {
+/**
+ * Source dictionary: every interface string lives here, in Brazilian Portuguese.
+ * es.ts and en.ts mirror this shape (every section but `panel`, which stays in Portuguese).
+ * Editable page copy comes from content_blocks and their translations instead.
+ */
+export const ptBR = {
     brand: {
         name: 'OVNIPORTO',
         tagline: 'A pista de pouso do planalto',
         city: 'Lages · SC',
         signoff: 'Guardei um lugar pra você.',
         location: 'Localidade Pedras Brancas · Lages, SC',
+    },
+    language: {
+        /** Label of the PT · ES · EN switcher. */
+        switcher: 'Idioma',
+        /** Each language named in the language of this dictionary. */
+        names: { 'pt-BR': 'português', es: 'espanhol', en: 'inglês' },
+        current: '(idioma atual)',
+        /** A text the team has not translated yet, shown in its Portuguese original. */
+        untranslated: 'Texto ainda sem tradução, mostrado no original em português.',
+        /** A sighting written in another language than the page. */
+        writtenIn: (language: string) => `relato em ${language}`,
     },
     nav: {
         region: 'Conheça a região',
@@ -179,6 +194,10 @@ export const t = {
         madeToOrder: (days: number) => `feito sob pedido · ${days} dias`,
         shippingIncluded: 'Frete incluso',
         empty: 'A loja está separando as primeiras lembranças.',
+        /** Shown only on the Spanish and English store pages: the store sells within Brazil only. */
+        brazilOnly: 'Entregamos só no Brasil.',
+        brazilOnlyLead:
+            'Por enquanto a loja envia só para endereços no Brasil. O carrinho e o pagamento seguem em português.',
     },
     originSection: {
         eyebrow: 'De Cachi a Lages',
@@ -414,6 +433,9 @@ export const t = {
             'A arrecadação para a pista só abre quando o orçamento estiver pronto. Deixe o e-mail e a torre avisa.',
     },
     legalPage: {
+        /** Spanish and English legal pages: the Portuguese text is the one that counts. */
+        translationNote: 'Esta é uma tradução de cortesia. Em caso de dúvida, vale a versão em português.',
+        translationLink: 'Ler em português',
         privacy: {
             eyebrow: 'Seus dados, suas regras',
             title: 'Privacidade',
@@ -1572,7 +1594,14 @@ export const t = {
                     title: 'Colaboradores',
                     body: 'Ofertas de ajuda na pesquisa da origem e exportação.',
                 },
+                {
+                    href: '/painel/traducoes',
+                    title: 'Traduções',
+                    body: 'Versões em espanhol e inglês de cada texto editável do site.',
+                },
             ],
+            /** Next to the Traduções stop on the hub. */
+            pendingTranslations: (n: number) => (n === 1 ? '1 tradução pendente' : `${n} traduções pendentes`),
             back: 'Voltar ao conteúdo',
             save: 'Salvar',
             saved: 'Salvo',
@@ -1586,6 +1615,54 @@ export const t = {
             previewEmpty: 'Nada para mostrar ainda.',
             markdownHint: 'Markdown: ## para título, **negrito**, - para listas.',
             optional: '(opcional)',
+        },
+        translations: {
+            title: 'Traduções',
+            lead: 'O site também está em espanhol e inglês. Aqui ficam as versões de cada texto que a equipe edita no painel; o resto do site já vem traduzido no código.',
+            filters: { pending: 'Pendentes', all: 'Todas' },
+            filterLabel: 'Mostrar',
+            empty: 'Nenhuma tradução pendente. O site está em dia nos três idiomas.',
+            source: 'Original em português',
+            showSource: 'Ver o original',
+            locales: { es: 'Espanhol', en: 'Inglês' },
+            status: {
+                current: 'Em dia',
+                outdated: 'Desatualizada',
+                missing: 'Sem tradução',
+            },
+            statusHelp: {
+                outdated:
+                    'O português mudou depois desta tradução. O site segue mostrando a versão antiga até você salvar.',
+                missing: 'Sem tradução, o site mostra o texto em português nesta língua.',
+            },
+            subjects: {
+                content_block: 'Textos do site',
+                faq: 'Perguntas frequentes',
+                community_rule: 'Regras da comunidade',
+                place_space: 'Espaços do lugar',
+                site_photo: 'Fotos do terreno',
+                construction_post: 'Diário da obra',
+                region_partner: 'Parceiros da região',
+                product: 'Produtos',
+                product_variant: 'Variações de produto',
+                product_image: 'Fotos de produto',
+            },
+            fields: {
+                value: 'Texto',
+                question: 'Pergunta',
+                answer: 'Resposta',
+                title: 'Título',
+                body: 'Texto',
+                name: 'Nome',
+                role: 'Função',
+                description: 'Descrição',
+                alt: 'Texto alternativo da imagem',
+                caption: 'Legenda',
+                excerpt: 'Resumo',
+                cover_alt: 'Texto alternativo da capa',
+                short_description: 'Descrição curta',
+            },
+            save: 'Salvar tradução',
         },
         settings: {
             title: 'Configurações e textos',
@@ -1821,19 +1898,3 @@ export const t = {
         },
     },
 } as const;
-
-export const money = (cents: number): string =>
-    (cents / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-
-export const shortDate = (iso: string): string => {
-    const [y, m, d] = iso.split('-').map(Number);
-    const date = new Date(Date.UTC(y ?? 1970, (m ?? 1) - 1, d ?? 1));
-    return date.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', timeZone: 'UTC' }).replace('.', '');
-};
-
-/** "2026-10-01" → "1 de outubro de 2026". */
-export const longDate = (iso: string): string => {
-    const [y, m, d] = iso.split('-').map(Number);
-    const date = new Date(Date.UTC(y ?? 1970, (m ?? 1) - 1, d ?? 1));
-    return date.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-};

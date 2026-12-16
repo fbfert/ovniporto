@@ -1,0 +1,341 @@
+{
+    "kicker": "Cachi · Salta · Argentina",
+    "title": "Cuando una leyenda gana un lugar",
+    "lead": "Del relato de Werner Jaisli a la Estrella de la Esperanza; de las piedras en Fuerte Alto al surgimiento del Barrio Ovnipuerto. Una historia de cielo, memoria, turismo y territorio.",
+    "quote": "Esto fue contado. Esto está documentado. Y te toca a ti mirar al cielo.",
+    "cover": "cachi-aereo",
+    "reference": {
+        "name": "Ovnipuerto de Cachi",
+        "headline": "Ovnipuerto de Cachi: Werner Jaisli y la Estrella de la Esperanza",
+        "publishedAt": "2026-10-04",
+        "updatedAt": "2026-10-05",
+        "keywords": ["Ovnipuerto de Cachi", "Ovnipuerto", "Ovniporto", "OVNIPORTO", "Cachi", "Salta", "Argentina", "Werner Jaisli", "Terry Jaisli", "Estrella de la Esperanza", "Fuerte Alto", "Barrio Ovnipuerto", "Valles Calchaquíes", "Antonio Zuleta", "Recta del Tin Tin"],
+        "place": {
+            "alternateNames": ["Ovnipuerto", "Ovniporto de Cachi", "OVNI Puerto de Cachi", "Estrella de la Esperanza"],
+            "description": "Figura de piedras en forma de estrella, con 36 puntas y 48 metros de diámetro, construida por Werner Jaisli a partir de 2008 en Fuerte Alto, cerca de Cachi.",
+            "locality": "Cachi",
+            "area": "Fuerte Alto",
+            "region": "Salta",
+            "country": "AR"
+        },
+        "person": {
+            "name": "Werner Jaisli",
+            "alternateNames": ["Terry Jaisli", "Werner \"Terry\" Jaisli"],
+            "nationality": "Suiza",
+            "deathYear": "2021",
+            "deathPlace": "Suiza",
+            "description": "Suizo que construyó la Estrella de la Esperanza, el Ovnipuerto de Cachi, en Salta, Argentina. Murió en Suiza en 2021, a los 72 años."
+        }
+    },
+    "summary": {
+        "eyebrow": "En pocas palabras",
+        "title": "Qué es el Ovnipuerto de Cachi",
+        "items": [
+            {
+                "question": "¿Qué es el Ovnipuerto de Cachi?",
+                "answer": "Es una gran figura de piedras en forma de estrella, llamada Estrella de la Esperanza, construida a partir de 2008 en Fuerte Alto, a unos cuatro kilómetros de Cachi, en la provincia de Salta, Argentina. Su creador, el suizo Werner Jaisli, decía que era una señal para el cielo. Hoy es una atracción turística y le dio nombre al Barrio Ovnipuerto."
+            },
+            {
+                "question": "¿Quién fue Werner Jaisli?",
+                "answer": "Werner “Terry” Jaisli fue el suizo que ideó y construyó la Estrella de la Esperanza. Según su propio relato, publicado por El Tribuno en 2011, la noche del 24 de noviembre de 2008 vio dos objetos luminosos sobre el río Calchaquí y recibió en el pensamiento la orden de construir un Ovnipuerto. Dejó Cachi en diciembre de 2013, volvió en 2019 y murió en Suiza en 2021, a los 72 años."
+            },
+            {
+                "question": "¿Qué tamaño tiene la Estrella de la Esperanza?",
+                "answer": "Según el Expediente 91-42.710/20 de la Cámara de Diputados de Salta, la estrella principal tiene 36 puntas y 48 metros de diámetro, con una estrella menor de 12 puntas en su interior. Se hizo con piedras de la zona, en tierras fiscales del Catastro n.º 3019."
+            },
+            {
+                "question": "¿El Ovnipuerto es patrimonio protegido?",
+                "answer": "Desde 2017 la obra está al cuidado de la Municipalidad de Cachi. En 2020 la Cámara de Diputados de Salta aprobó una declaración que pide su incorporación al sistema provincial de protección del patrimonio arquitectónico y urbanístico. No se localizó el acto final de declaratoria patrimonial."
+            },
+            {
+                "question": "¿Qué es el Barrio Ovnipuerto?",
+                "answer": "Es el barrio que creció alrededor de la estrella. En 2021 el Gobierno de Salta anunció la red eléctrica de un loteo en el Barrio Ovnipuerto, para 92 familias, y en 2026 Ovnipuerto aparece como localidad en las políticas habitacionales de la provincia."
+            },
+            {
+                "question": "Ovnipuerto, ovniporto y OVNIPORTO: ¿cuál es la relación?",
+                "answer": "Ovnipuerto es el nombre en español (OVNI + puerto; en portugués, porto). Ovniporto es la forma en portugués. OVNIPORTO Lages, de Santa Catarina, Brasil, es una comunidad inspirada en el Ovnipuerto de Cachi que planea una pista de aterrizaje en la Localidad de Pedras Brancas, con 2028 como meta. El lugar en Lages todavía no existe."
+            }
+        ]
+    },
+    "chapters": [
+        {
+            "id": "prologo",
+            "eyebrow": "Prólogo",
+            "title": "Antes de la estrella, ya había historias en el cielo.",
+            "body": [
+                "Mucho antes de que Werner Jaisli pusiera la primera piedra en Fuerte Alto, Cachi y los Valles Calchaquíes ya acumulaban relatos de luces, objetos y fenómenos inusuales. Policías, montañistas, vecinos e investigadores aficionados formaron un archivo oral anterior al Ovnipuerto.",
+                "Esa capa anterior es esencial: el Ovnipuerto no inventó por sí solo la fama ufológica de Cachi. Le dio una forma visible, permanente y territorial.",
+                "En Cachi, el misterio ocupa el cielo, las montañas y, en las versiones más fantásticas, incluso lo que estaría escondido debajo de ellas."
+            ],
+            "image": "cachi-paisagem"
+        },
+        {
+            "id": "a-noite",
+            "eyebrow": "24 de noviembre de 2008",
+            "title": "La noche en que Werner dijo haber recibido un mensaje",
+            "body": [
+                "En la versión publicada por El Tribuno en 2011, el propio Werner afirmó que estaba en Fuerte Alto, a medianoche, acompañado por su vecino Luis. Después de un corte de energía, dos objetos luminosos habrían aparecido sobre el río Calchaquí.",
+                "Werner contó que les pidió mentalmente a los objetos que se acercaran. Según él, se acercaron, proyectaron una luz intensa y, entonces, una orden habría surgido en su mente: construir un Ovnipuerto."
+            ],
+            "kinds": ["voice", "report"],
+            "note": "Las versiones posteriores varían en cuanto al acompañante, la distancia de los objetos y algunos detalles. La página conserva esas divergencias en lugar de borrarlas.",
+            "facts": {
+                "title": "El núcleo que se mantiene estable",
+                "items": [
+                    { "label": "Fecha", "value": "24/11/2008" },
+                    { "label": "Lugar", "value": "Fuerte Alto, Cachi" },
+                    { "label": "Relato", "value": "dos objetos luminosos" },
+                    { "label": "Contexto", "value": "corte de energía" },
+                    { "label": "Mensaje alegado", "value": "construir una señal para el cielo" },
+                    { "label": "Consecuencia", "value": "inicio de la Estrella de la Esperanza" }
+                ]
+            }
+        },
+        {
+            "id": "estrella",
+            "eyebrow": "2008–2012",
+            "title": "Estrella de la Esperanza",
+            "body": [
+                "La fuente oficial de la Cámara de Diputados de Salta describe la obra principal como una estrella de 36 puntas y 48 metros de diámetro, con otra estrella menor, de 12 puntas, en su interior. Se construyó con piedras y rocas de la zona, en tierras fiscales del Catastro n.º 3019, a unos cuatro kilómetros de Cachi.",
+                "Werner y sus colaboradores recogían piedras de la zona y usaban cuerdas tensadas sobre el terreno para definir radios, ángulos y perímetros. Luis Reyes recordó después la precisión con que Werner trazaba las figuras sin grandes equipos topográficos."
+            ],
+            "kinds": ["document"],
+            "stats": [
+                { "value": "48 m", "label": "diámetro oficial" },
+                { "value": "36", "label": "puntas" },
+                { "value": "12", "label": "puntas en la estrella interior" },
+                { "value": "2008–12", "label": "período principal de la obra" }
+            ],
+            "images": ["cachi-2009", "cachi-estrella"]
+        },
+        {
+            "id": "casa-cueva",
+            "eyebrow": "Un hombre bajo la tierra",
+            "title": "La casa-cueva",
+            "body": [
+                "Werner no solo construyó las estrellas. Durante parte de ese período, vivió en el propio terreno, en una estructura excavada en el suelo.",
+                "Reportajes posteriores describen la cavidad con unos 2,5 metros de profundidad y 3 metros de diámetro. Él decía que dormía allí para “tomar energía”. El detalle sumó otra capa a la leyenda: el hombre que dibujaba un mensaje para el cielo pasó a vivir bajo la tierra."
+            ],
+            "concept": "cachi-casa-cueva"
+        },
+        {
+            "id": "relatos",
+            "eyebrow": "Archivo de relatos",
+            "title": "126 historias bajo el mismo cielo",
+            "body": [
+                "Un relevamiento independiente vinculado a la ufología afirmó haber entrevistado a 95 personas, 76 de ellas testigos presenciales, y reunió relatos asociados a 126 episodios. Estas cifras no constituyen un relevamiento científico ni estatal; pertenecen a una investigación ufológica independiente y se presentan como tal."
+            ],
+            "cases": [
+                {
+                    "date": "1997",
+                    "title": "Marcas en el Nevado de Cachi",
+                    "summary": "Antonio Zuleta afirmó haber encontrado y fotografiado marcas inusuales durante un ascenso.",
+                    "kind": "report"
+                },
+                {
+                    "date": "09 MAY 2001",
+                    "title": "El patrullero en la Recta del Tin Tin",
+                    "summary": "Policías de Salta relataron que una intensa luminosidad los acompañó durante un traslado desde Cachi.",
+                    "kind": "report",
+                    "detail": "múltiples testigos",
+                    "image": "recta-tin-tin"
+                },
+                {
+                    "date": "23 JUN 2001",
+                    "title": "La filmación de Antonio Zuleta",
+                    "summary": "Zuleta afirmó haber grabado durante unos veinte minutos un gran objeto luminoso.",
+                    "kind": "archive",
+                    "detail": "registro por recuperar"
+                },
+                {
+                    "date": "2003",
+                    "title": "“Ovnis en Cachi”",
+                    "summary": "Hay referencia a una grabación fechada el 20 de octubre de 2003, a las 19:57, atribuida a Antonio.",
+                    "kind": "archive"
+                },
+                {
+                    "date": "2004",
+                    "title": "Cachipampa",
+                    "summary": "Tres profesionales relataron un objeto grande, luminoso y silencioso cerca del Parque Nacional Los Cardones.",
+                    "kind": "report",
+                    "detail": "relato múltiple"
+                },
+                {
+                    "date": "2011",
+                    "title": "Cuando el misterio encuentra explicación",
+                    "summary": "Una formación registrada como posible OVNI fue asociada después a una probable nube lenticular.",
+                    "kind": "ordinary"
+                }
+            ]
+        },
+        {
+            "id": "desaparecimento",
+            "eyebrow": "Diciembre de 2013",
+            "title": "La desaparición de Werner",
+            "body": [
+                "Werner dejó Cachi y, durante años, el pueblo no tuvo una explicación pública única sobre su paradero. La ausencia produjo historias de inmediato.",
+                "Una de ellas decía que los seres para los que había construido la Estrella de la Esperanza habían vuelto a buscarlo. Otras versiones hablaban de un regreso a Europa o de problemas personales. Cuando reapareció en Cachi en 2019, Werner explicó que tuvo que irse ante una situación peligrosa y que no pudo despedirse.",
+                "La verdad sería menos fantástica. Pero, cuando Werner volvió, la desaparición ya pertenecía a la leyenda."
+            ]
+        },
+        {
+            "id": "retorno",
+            "eyebrow": "2019 · regreso",
+            "title": "Llamada al Cielo",
+            "body": [
+                "Werner no volvió solo de visita. Retomó el trabajo y empezó una nueva figura, identificada después como Llamada al Cielo. Se fue de nuevo antes de terminarla."
+            ],
+            "note": "2021: Werner murió en Suiza, a los 72 años. Cachi celebró una misa en su memoria.",
+            "concept": "werner-stones"
+        },
+        {
+            "id": "lenda-vira-lugar",
+            "eyebrow": "2017–2020",
+            "title": "Cuando una leyenda gana un lugar",
+            "body": [
+                "Una historia contada desaparece cuando nadie más la repite. Algunas historias, sin embargo, dejan marcas.",
+                "Werner podría haber guardado su experiencia solo para sí. En cambio, empezó a cargar piedras. Llegaron vecinos, periodistas, curiosos, investigadores y turistas. Werner se fue. La estrella se quedó.",
+                "En 2017, la prensa registró que la obra quedaría al cuidado de la Municipalidad de Cachi, con mantenimiento y la intención de integrarla al turismo comunitario. En 2020, la Cámara de Diputados de Salta discutió formalmente su protección y aprobó una declaración que solicita su incorporación al sistema provincial de protección del patrimonio arquitectónico y urbanístico.",
+                "La formulación documental segura es: la obra construida por Werner estaba situada en tierras fiscales y, después de su partida, pasó progresivamente al cuidado de la administración municipal."
+            ],
+            "kinds": ["document"],
+            "document": {
+                "title": "Expediente 91-42.710/20",
+                "body": "Presentado el 5 de agosto de 2020 por el diputado Marcelo Rubén Oller Zamar. El texto oficial identifica el Catastro n.º 3019 y registra 36 puntas y 48 metros.",
+                "url": "https://www.diputadosalta.gob.ar/documentos_legislativos/1551/download_file",
+                "action": "Consultar documento"
+            }
+        },
+        {
+            "id": "cidade",
+            "eyebrow": "2008 → 2026",
+            "title": "El pueblo llegó hasta la estrella",
+            "body": [
+                "En el debate parlamentario de 2020, un diputado recordó que, en los primeros años, el entorno era prácticamente un descampado y que el barrio todavía no existía. Con el tiempo llegaron caminos, señalización, visitantes, loteos, postes e iluminación.",
+                "Primero Werner llevó la estrella al desierto. Después, lentamente, el pueblo fue hasta ella."
+            ],
+            "milestones": [
+                {
+                    "year": "2021",
+                    "title": "Barrio Ovnipuerto",
+                    "body": "El Gobierno de Salta anunció una obra de energía eléctrica para un nuevo loteo en el Barrio Ovnipuerto, con 407 m de red de media tensión, 2.740 m de baja tensión y alumbrado público LED, destinada a 92 familias."
+                },
+                {
+                    "year": "2026",
+                    "title": "Ovnipuerto se vuelve dirección",
+                    "body": "El Gobierno provincial realizó un sorteo de lotes con servicios en barrios de Cachi y listó con toda naturalidad a Ovnipuerto entre las localidades beneficiadas. La leyenda se había transformado en topónimo administrativo."
+                }
+            ]
+        },
+        {
+            "id": "personagens",
+            "eyebrow": "Las personas que se quedaron",
+            "title": "La leyenda sobrevive porque alguien siguió contándola",
+            "body": [],
+            "people": [
+                { "name": "Werner Jaisli", "role": "Creador de la Estrella de la Esperanza y personaje central. Murió en Suiza en 2021." },
+                { "name": "Jorge Reyes", "role": "Asociado a una de las versiones del episodio fundador y participante en la construcción. Más tarde prefirió no hablar públicamente sobre la experiencia." },
+                { "name": "Luis Reyes", "role": "Participó en la construcción y conservó recuerdos sobre el método de Werner, las piedras y el regreso de 2019." },
+                { "name": "Antonio Zuleta", "role": "Montañista, camarógrafo e investigador local. Reunió durante décadas fotografías, videos y relatos sobre fenómenos en la zona." },
+                { "name": "David Zuleta", "role": "Vinculado a la comunicación y el turismo municipal, y autor de registros fotográficos y audiovisuales de Werner." },
+                { "name": "Américo Liendro", "role": "Intendente asociado a la etapa de restauración, al mantenimiento municipal y a la infraestructura del entorno." }
+            ],
+            "note": "Werner se fue. La estrella no. Y tampoco desaparecieron quienes cargaron piedras, observaron el cielo, conservaron imágenes o cuidaron el lugar."
+        },
+        {
+            "id": "linha-do-tempo",
+            "eyebrow": "Línea de tiempo",
+            "title": "De la observación al territorio",
+            "body": [],
+            "timeline": [
+                { "year": "1997", "title": "Marcas en el Nevado", "body": "Antonio Zuleta relata y fotografía marcas inusuales durante un ascenso." },
+                { "year": "2001", "title": "Casos de la Recta del Tin Tin", "body": "Relatos policiales y registros audiovisuales pasan a integrar el archivo ufológico local." },
+                { "year": "2008", "title": "La noche del 24 de noviembre", "body": "Werner afirma haber visto dos objetos y recibido la instrucción de construir una señal." },
+                { "year": "2009", "title": "Uno de los primeros registros fotográficos", "body": "La Estrella de la Esperanza ya aparece documentada durante su etapa de construcción." },
+                { "year": "2011", "title": "El Ovnipuerto se vuelve público", "body": "Entrevista directa a Werner y 1º Encuentro de Ovnilogía de la Provincia de Salta, con más de 300 inscripciones anunciadas." },
+                { "year": "2012", "title": "Fin de la etapa principal", "body": "El conjunto consolida su forma física." },
+                { "year": "2013", "title": "La desaparición", "body": "Werner deja Cachi. La ausencia pasa a formar parte de la leyenda." },
+                { "year": "2017", "title": "La obra queda al cuidado municipal", "body": "Cachi empieza a tratar el lugar también como un activo turístico." },
+                { "year": "2019", "title": "Werner regresa", "body": "Reaparece en Cachi, lo fotografían y empieza una nueva figura." },
+                { "year": "2020", "title": "La Legislatura mira a la estrella", "body": "El Expediente 91-42.710/20 solicita integrar el área a la protección patrimonial provincial." },
+                { "year": "2021", "title": "Ovnipuerto se vuelve barrio y Werner muere", "body": "La infraestructura pública usa oficialmente la denominación Barrio Ovnipuerto. Werner fallece en Suiza." },
+                { "year": "2022", "title": "La luz llega al barrio", "body": "El Gobierno de Salta anuncia la finalización de la red eléctrica y el alumbrado público." },
+                { "year": "2026", "title": "La leyenda es dirección", "body": "Ovnipuerto aparece con normalidad en las políticas habitacionales y de tierras del Gobierno de Salta." }
+            ]
+        },
+        {
+            "id": "galeria",
+            "eyebrow": "Galería documental",
+            "title": "Paisaje, ruta y Estrella de la Esperanza",
+            "body": [
+                "Conjunto de imágenes con licencia abierta seleccionadas para acompañar la reconstrucción histórica. La autoría, la licencia y el origen se mantienen en cada pie de foto."
+            ],
+            "gallery": [
+                { "image": "cachi-aereo", "caption": "El Ovnipuerto visto desde arriba." },
+                { "image": "cachi-2009", "caption": "Registro del 11 de agosto de 2009." },
+                { "image": "cachi-estrella", "caption": "Vista del conjunto en Fuerte Alto." },
+                { "image": "recta-tin-tin", "caption": "Recta del Tin Tin, Parque Nacional Los Cardones." },
+                { "image": "nevado-de-cachi", "caption": "Nevado de Cachi." },
+                { "image": "cachi-paisagem", "caption": "Paisaje en el camino a Cachi." }
+            ]
+        },
+        {
+            "id": "videos",
+            "eyebrow": "Archivo audiovisual",
+            "title": "Voces, imágenes y cielo",
+            "body": [],
+            "videos": [
+                {
+                    "title": "Antonio Zuleta — Fenómeno OVNI en la Recta de Tin Tin",
+                    "description": "Entrevista de Cristian Soldano, 2018. Antonio relata casos locales, incluido el episodio de los policías y observaciones propias.",
+                    "platform": "youtube",
+                    "youtubeId": "tPnh8GMCoXQ",
+                    "url": "https://www.youtube.com/watch?v=tPnh8GMCoXQ"
+                },
+                {
+                    "title": "Antonio Zuleta — El fenómeno OVNI en Cachi",
+                    "description": "Entrevista registrada en 2014 y publicada después en línea.",
+                    "platform": "youtube",
+                    "youtubeId": "G3Z_cEDXsb0",
+                    "url": "https://www.youtube.com/watch?v=G3Z_cEDXsb0"
+                },
+                {
+                    "title": "Telenoche — Cachi y Antonio Zuleta",
+                    "description": "Registro televisivo con paisaje, relatos y referencias al Ovnipuerto.",
+                    "platform": "dailymotion",
+                    "url": "https://www.dailymotion.com/video/xa55vo8"
+                },
+                {
+                    "title": "Al centro de la Tierra",
+                    "description": "Tráiler de la película de Daniel Rosenfeld centrada en Antonio Zuleta y su búsqueda. Una obra híbrida entre documental y ficción.",
+                    "platform": "vimeo",
+                    "url": "https://vimeo.com/270913061"
+                }
+            ]
+        },
+        {
+            "id": "fontes",
+            "eyebrow": "Documentación y créditos",
+            "title": "Fuentes principales",
+            "body": [
+                "La narración distingue documentos públicos, testimonios directos, periodismo, registros audiovisuales y relatos ufológicos. Los enlaces de abajo sirven también como rastro de auditoría editorial."
+            ],
+            "sources": [
+                { "title": "Expte. 91-42.710/20", "publisher": "Cámara de Diputados de Salta", "date": "2020-08-05", "kind": "document", "url": "https://www.diputadosalta.gob.ar/documentos_legislativos/1551/download_file" },
+                { "title": "Entrevista con Werner: “El extraño ovnipuerto construido en Cachi”", "publisher": "El Tribuno", "date": "2011-06-20", "kind": "voice", "url": "https://www.eltribuno.com/nota/2011-6-20-22-3-0-el-extrano-ovnipuerto-construido-en-cachi" },
+                { "title": "Gestión municipal: “Inquietud por el destino del ovni puerto en Cachi”", "publisher": "El Tribuno", "date": "2017-11-20", "kind": "press", "url": "https://www.eltribuno.com/salta/nota/2017-11-20-0-0-0-inquietud-por-el-destino-del-ovni-puerto-en-cachi" },
+                { "title": "Muerte de Werner: “Falleció el suizo Terry Jaisli”", "publisher": "El Tribuno", "date": "2021-12-27", "kind": "press", "url": "https://www.eltribuno.com/nota/2021-12-27-9-36-0-fallecio-el-suizo-terry-jaisli-creador-el-ovnipuerto-de-cachi-un-hombre-que-dejo-su-huella-en-salta" },
+                { "title": "“Cachi. El misterio del suizo que construyó un ovnipuerto y desapareció”", "publisher": "La Nación — Revista Lugares", "date": "2021-06-09", "kind": "press", "url": "https://www.lanacion.com.ar/revista-lugares/cachi-el-misterio-del-suizo-que-construyo-un-ovnipuerto-y-desaparecio-nid09062021/" },
+                { "title": "Perfil de Werner: “La verdad sobre Terry, el enigmático suizo que vivía bajo tierra”", "publisher": "La Nación", "date": "2023-07-28", "kind": "press", "url": "https://www.lanacion.com.ar/lifestyle/el-ovnipuerto-de-cachi-la-verdad-sobre-terry-el-enigmatico-suizo-que-vivia-bajo-tierra-y-decia-nid28072023/" },
+                { "title": "1º Encuentro de Ovnilogía de la Provincia de Salta", "publisher": "La Hora de Salta", "date": "2011", "kind": "press", "url": "https://www.lahoradesalta.com.ar/cachi-1o-encuentro-de-ovnilogia-de-la-provincia-de-salta/" },
+                { "title": "Obras de suministro de energía eléctrica en nuevo loteo de Cachi", "publisher": "Gobierno de Salta", "date": "2021", "kind": "document", "url": "https://www.salta.gob.ar/prensa/noticias/obras-de-suministro-de-energia-electrica-en-nuevo-loteo-de-cachi-78639" },
+                { "title": "Energía eléctrica para el barrio Ovnipuerto de Cachi", "publisher": "Gobierno de Salta", "date": "2022", "kind": "document", "url": "https://www.salta.gob.ar/prensa/noticias/energia-electrica-para-el-barrio-ovnipuerto-de-cachi-80714" },
+                { "title": "Lotes con servicios para 56 familias de Cachi", "publisher": "Gobierno de Salta", "date": "2026", "kind": "document", "url": "https://www.salta.gob.ar/prensa/noticias/el-gobierno-de-la-provincia-beneficio-a-56-familias-de-cachi-con-un-lote-con-servicios-108245" },
+                { "title": "Foto de 2009 del Ovnipuerto", "publisher": "Wikimedia Commons — Nora Aliessi, CC BY 2.0", "date": "2009-08-11", "kind": "archive", "url": "https://commons.wikimedia.org/wiki/File:UFO_landing_strip_in_Cachi,_Argentina.jpg" },
+                { "title": "Antonio Zuleta, entrevista de Cristian Soldano", "publisher": "YouTube", "date": "2018", "kind": "voice", "url": "https://www.youtube.com/watch?v=tPnh8GMCoXQ" }
+            ],
+            "note": "La galería usa solo archivos con licencia Creative Commons, con autoría, licencia y dirección de origen. Las fotografías periodísticas protegidas solo se citan en las fuentes y no se reproducen sin autorización."
+        }
+    ],
+    "epilogue": ["Primero fue un relato.", "Después, una estrella.", "Después, una atracción.", "Después, un barrio.", "La leyenda ganó un lugar."]
+}

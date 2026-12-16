@@ -1,6 +1,7 @@
 import { NightSkyArt, Polaroid } from '@/Components/Ui/Polaroid';
-import { shortDate, t } from '@/i18n/pt-BR';
+import { shortDate, t } from '@/i18n';
 import type { SightingCard } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
 /** One approved report as an instant photo: its first photo, or a drawn sky with the type. */
 export function SightingPolaroid({
@@ -17,7 +18,7 @@ export function SightingPolaroid({
     const type = t.logbook.types[sighting.type];
     return (
         <Polaroid
-            href={`/relatos/${sighting.id}`}
+            href={localizePath(`/relatos/${sighting.id}`)}
             rotate={rotate}
             tape={tape}
             src={sighting.photo}

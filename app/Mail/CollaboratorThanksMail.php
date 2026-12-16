@@ -2,6 +2,7 @@
 
 namespace App\Mail;
 
+use App\Mail\Support\LocalizedMailView;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Mail\Mailable;
@@ -17,11 +18,11 @@ class CollaboratorThanksMail extends Mailable implements ShouldQueue
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'Recebemos sua oferta de ajuda na pesquisa');
+        return new Envelope(subject: __('Recebemos sua oferta de ajuda na pesquisa'));
     }
 
     public function content(): Content
     {
-        return new Content(view: 'mail.collaborator-thanks');
+        return new Content(view: LocalizedMailView::for('mail.collaborator-thanks'));
     }
 }

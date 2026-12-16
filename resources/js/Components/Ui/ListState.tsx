@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react';
 import { Button } from '@/Components/Ui/Button';
 import type { ListRequestStatus } from '@/hooks/useListRequest';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 
-const copy = t.listStatus;
+const copy = lazySection(() => t.listStatus);
 
 type Tone = 'light' | 'dark';
 

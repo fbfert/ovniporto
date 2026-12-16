@@ -1,3 +1,4 @@
+import type { Locale } from '@/i18n/locales';
 import type { PhotoSources } from '@/Components/Ui/Picture';
 import type { ImageCredit } from '@/types/origin';
 
@@ -84,10 +85,14 @@ export interface PageSeo {
     type: string;
     robots: string;
     jsonLd: Record<string, unknown>[];
+    /** The same page in each language (hreflang); empty on pages that exist only in Portuguese. */
+    alternates: { locale: Locale; href: string }[];
 }
 
 export interface SharedProps {
     appUrl: string;
+    /** The page's language; Portuguese on pages that exist only in Portuguese (checkout, panel). */
+    locale: Locale;
     seo: PageSeo;
     community: CommunityLinks;
     currentUrl: string;

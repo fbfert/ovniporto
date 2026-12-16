@@ -5,11 +5,12 @@ import { HistoricalCaseArt } from '@/Components/Sightings/HistoricalCases';
 import { Button } from '@/Components/Ui/Button';
 import { Section } from '@/Components/Ui/Section';
 import { Display, Eyebrow } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { HistoricalCase as Case } from '@/types/historical';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.historical;
+const copy = lazySection(() => t.historical);
 
 interface Neighbour {
     slug: string;
@@ -31,7 +32,7 @@ function NeighbourLink({ item, label, align }: { item: Neighbour | null; label: 
 
     return (
         <Link
-            href={`/mapa/casos/${item.slug}`}
+            href={localizePath(`/mapa/casos/${item.slug}`)}
             className={`group flex min-h-11 flex-col justify-center ${align === 'right' ? 'items-end text-right' : ''}`}
         >
             <span className="text-[0.85rem] text-night/60">{label}</span>
@@ -47,7 +48,7 @@ export default function HistoricalCase({ case: item, region, previous, next, pos
             <Section tone="light" innerClassName="pt-32! sm:pt-36!">
                 <nav aria-label={t.logbookPage.title} className="text-[0.9rem]">
                     <Link
-                        href="/mapa#casos-historicos"
+                        href={localizePath('/mapa#casos-historicos')}
                         className="font-semibold text-horizon underline underline-offset-4"
                     >
                         {t.logbookPage.title}
@@ -144,8 +145,8 @@ export default function HistoricalCase({ case: item, region, previous, next, pos
                         {copy.reportTitle}
                     </p>
                     <div className="flex flex-wrap items-center gap-4">
-                        <Button href="/relatar">{copy.report}</Button>
-                        <Button href="/mapa#casos-historicos" variant="ghost">
+                        <Button href={localizePath('/relatar')}>{copy.report}</Button>
+                        <Button href={localizePath('/mapa#casos-historicos')} variant="ghost">
                             {copy.back}
                         </Button>
                     </div>

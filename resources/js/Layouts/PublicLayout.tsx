@@ -1,11 +1,12 @@
 import type { ReactNode } from 'react';
 import { Footer } from '@/Components/Layout/Footer';
 import { Header } from '@/Components/Layout/Header';
+import { LanguageSuggestion } from '@/Components/Layout/LanguageSuggestion';
 import { SmoothScroll } from '@/Components/Layout/SmoothScroll';
 import { CartDrawerProvider } from '@/Components/Store/CartContext';
 import { CartDrawer } from '@/Components/Store/CartDrawer';
 import { FlashToasts, ToastProvider } from '@/Components/Ui/Toast';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 export function PublicLayout({ children }: { children: ReactNode }) {
     return (
@@ -25,6 +26,7 @@ export function PublicLayout({ children }: { children: ReactNode }) {
                 </main>
                 <Footer />
                 <CartDrawer />
+                <LanguageSuggestion />
             </CartDrawerProvider>
         </ToastProvider>
     );

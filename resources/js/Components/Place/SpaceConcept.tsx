@@ -1,7 +1,7 @@
 import { ConceptImage } from '@/Components/Ui/ConceptImage';
 import { ContentImage, hasConcept } from '@/Components/Ui/Picture';
 import { Badge } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import type { PlaceSpace } from '@/types';
 
 /**

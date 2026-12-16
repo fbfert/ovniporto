@@ -3,7 +3,7 @@ import { CameraIcon } from '@/Components/Icons';
 import { Button } from '@/Components/Ui/Button';
 import { Modal } from '@/Components/Ui/Modal';
 import { ContentImage } from '@/Components/Ui/Picture';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 
 export interface SitePhoto {
     url: string;
@@ -12,7 +12,7 @@ export interface SitePhoto {
     takenAt: string | null;
 }
 
-const copy = t.placePage;
+const copy = lazySection(() => t.placePage);
 
 /** Real photos of the land, as thumbnails that open in an accessible lightbox. Empty: a dashed frame, never borrowed images. */
 export function SitePhotos({ photos, className = '' }: { photos: SitePhoto[]; className?: string }) {

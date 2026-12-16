@@ -21,6 +21,8 @@ use App\Domain\Content\Contracts\MarkdownRenderer;
 use App\Domain\Content\Contracts\OgCardRepository;
 use App\Domain\Content\Contracts\OgImageRenderer;
 use App\Domain\Content\Contracts\PublishedContentIndex;
+use App\Domain\Localization\Contracts\TranslatableSourceRepository;
+use App\Domain\Localization\Contracts\TranslationRepository;
 use App\Domain\Manual\Contracts\ManualLibrary;
 use App\Domain\Map\Contracts\Geocoder;
 use App\Domain\Members\Contracts\IdentityProvider;
@@ -129,6 +131,8 @@ use App\Infrastructure\Persistence\Eloquent\EloquentReturnRequestRepository;
 use App\Infrastructure\Persistence\Eloquent\EloquentSightingReadRepository;
 use App\Infrastructure\Persistence\Eloquent\EloquentSightingWriteRepository;
 use App\Infrastructure\Persistence\Eloquent\EloquentSitePhotoRepository;
+use App\Infrastructure\Persistence\Eloquent\EloquentTranslatableSourceRepository;
+use App\Infrastructure\Persistence\Eloquent\EloquentTranslationRepository;
 use App\Infrastructure\Persistence\Eloquent\EloquentWaitlistRepository;
 use App\Infrastructure\Privacy\CodePrivacyPractices;
 use App\Infrastructure\Privacy\DatabaseConsentLedger;
@@ -168,6 +172,8 @@ class DomainServiceProvider extends ServiceProvider
     /** @var array<class-string, class-string> */
     public array $bindings = [
         ContentBlockRepository::class => EloquentContentBlockRepository::class,
+        TranslationRepository::class => EloquentTranslationRepository::class,
+        TranslatableSourceRepository::class => EloquentTranslatableSourceRepository::class,
         EditorialListRepository::class => EloquentEditorialListRepository::class,
         MarkdownRenderer::class => CommonMarkRenderer::class,
         ConsentLedger::class => DatabaseConsentLedger::class,

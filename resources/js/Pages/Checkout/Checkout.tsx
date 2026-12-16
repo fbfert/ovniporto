@@ -6,12 +6,13 @@ import { Button } from '@/Components/Ui/Button';
 import { CheckboxField, TextField } from '@/Components/Ui/Fields';
 import { Section } from '@/Components/Ui/Section';
 import { Display } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { lazySection, money, t } from '@/i18n';
 import { HttpError, postJson } from '@/lib/http';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { SharedProps } from '@/types';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.checkout;
+const copy = lazySection(() => t.checkout);
 
 type Step = 1 | 2 | 3;
 
@@ -205,7 +206,7 @@ export default function Checkout({ customer, signedIn, shippingAvailable }: Prop
                                 <p className="rounded-2xl bg-night-blue px-4 py-3 text-sm text-moonlight/80">
                                     {copy.guestHint}{' '}
                                     <Link
-                                        href="/entrar"
+                                        href={localizePath('/entrar')}
                                         className="font-semibold text-beam-glow underline underline-offset-4"
                                     >
                                         {copy.signIn}

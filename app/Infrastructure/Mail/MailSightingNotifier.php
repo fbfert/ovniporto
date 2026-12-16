@@ -2,8 +2,10 @@
 
 namespace App\Infrastructure\Mail;
 
+use App\Domain\Localization\SiteLocale;
 use App\Domain\Members\MemberRole;
 use App\Domain\Sightings\Contracts\SightingNotifier;
+use App\Http\Localization\LocalizedRoutes;
 use App\Mail\SightingApprovedMail;
 use App\Mail\SightingAwaitingModerationMail;
 use App\Mail\SightingChangesRequestedMail;
@@ -34,7 +36,7 @@ final class MailSightingNotifier implements SightingNotifier
     {
         $this->toAuthor($sightingId, fn (Sighting $s) => new SightingApprovedMail(
             $s->public_nickname,
-            route('sightings.show', $s->id),
+            route(LocalizedRoutes::name('sightings.show', self::localeOf($s)), $s->id),
         ));
     }
 
@@ -43,7 +45,7 @@ final class MailSightingNotifier implements SightingNotifier
         $this->toAuthor($sightingId, fn (Sighting $s) => new SightingChangesRequestedMail(
             $s->public_nickname,
             $message,
-            route('report.edit', $s->id),
+            route(LocalizedRoutes::name('report.edit', self::localeOf($s)), $s->id),
         ));
     }
 
@@ -52,13 +54,19 @@ final class MailSightingNotifier implements SightingNotifier
         $this->toAuthor($sightingId, fn (Sighting $s) => new SightingRejectedMail($s->public_nickname, $reason));
     }
 
+    /** The author's language: the one they last read the site in. */
+    private static function localeOf(Sighting $sighting): SiteLocale
+    {
+        return SiteLocale::tryFrom((string) $sighting->member?->locale) ?? SiteLocale::default();
+    }
+
     /** @param callable(Sighting): Mailable $mail */
     private function toAuthor(int $sightingId, callable $mail): ?Sighting
     {
         $sighting = Sighting::query()->with('member')->find($sightingId);
         // An anonymized author has no e-mail left: the decision stands, nobody is told.
         if ($sighting?->member?->email !== null) {
-            Mail::to($sighting->member->email)->queue($mail($sighting));
+            Mail::to($sighting->member->email)->locale(self::localeOf($sighting)->laravel())->queue($mail($sighting));
         }
 
         return $sighting;

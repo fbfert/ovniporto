@@ -12,14 +12,15 @@ import { ChipGroup } from '@/Components/Ui/Fields';
 import { Section } from '@/Components/Ui/Section';
 import { Display } from '@/Components/Ui/Typography';
 import { useListRequest } from '@/hooks/useListRequest';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
 import type { SightingCard } from '@/types';
 import type { HistoricalSection } from '@/types/historical';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.logbookPage;
+const copy = lazySection(() => t.logbookPage);
 const ALL = 'all';
-const TYPE_OPTIONS = [
+const typeOptions = () => [
     { value: ALL, label: copy.allTypes },
     ...Object.entries(t.logbook.types).map(([value, label]) => ({ value, label })),
 ];
@@ -43,7 +44,7 @@ export default function Logbook({ filters, total, pins, cards, page, hasMore, hi
     const applyFilters = (periodo: string, tipo: string | null) =>
         list.run((callbacks) =>
             router.get(
-                '/mapa',
+                localizePath('/mapa'),
                 { periodo, ...(tipo ? { tipo } : {}) },
                 {
                     preserveState: true,
@@ -91,7 +92,7 @@ export default function Logbook({ filters, total, pins, cards, page, hasMore, hi
                         tone="dark"
                         label={copy.typeLabel}
                         hideLabel
-                        options={TYPE_OPTIONS}
+                        options={typeOptions()}
                         value={filters.tipo ?? ALL}
                         onChange={(tipo) => applyFilters(filters.periodo, tipo === ALL ? null : tipo)}
                         className="rounded-[26px] bg-night/80 p-1.5 backdrop-blur-[8px]"
@@ -130,7 +131,7 @@ export default function Logbook({ filters, total, pins, cards, page, hasMore, hi
                         <div className="mt-10 rounded-[22px] border-2 border-dashed border-moonlight/20 p-10 text-center">
                             <p className="font-script text-2xl text-beam-glow">{copy.empty}</p>
                             <div className="mt-5">
-                                <Button href="/relatar">{copy.reportLong}</Button>
+                                <Button href={localizePath('/relatar')}>{copy.reportLong}</Button>
                             </div>
                         </div>
                     }
@@ -159,7 +160,7 @@ export default function Logbook({ filters, total, pins, cards, page, hasMore, hi
             <HistoricalCases section={historical} />
 
             <div className="fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 lg:hidden">
-                <Button href="/relatar" size="lg" className="h-14 shadow-beam">
+                <Button href={localizePath('/relatar')} size="lg" className="h-14 shadow-beam">
                     {copy.report}
                 </Button>
             </div>

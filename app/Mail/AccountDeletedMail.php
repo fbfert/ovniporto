@@ -2,6 +2,7 @@
 
 namespace App\Mail;
 
+use App\Mail\Support\LocalizedMailView;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Mail\Mailable;
@@ -16,11 +17,11 @@ class AccountDeletedMail extends Mailable implements ShouldQueue
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'Sua conta no OVNIPORTO foi excluída');
+        return new Envelope(subject: __('Sua conta no OVNIPORTO foi excluída'));
     }
 
     public function content(): Content
     {
-        return new Content(view: 'mail.account-deleted');
+        return new Content(view: LocalizedMailView::for('mail.account-deleted'));
     }
 }

@@ -2,13 +2,14 @@ import { Head, Link, router } from '@inertiajs/react';
 import type { ReactNode } from 'react';
 import { ConfirmButton } from '@/Components/Panel/ConfirmButton';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
+import { ptBR } from '@/i18n/pt-BR';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.collaborators;
 const common = t.panel.content;
 const areaLabels: Record<string, string> = Object.fromEntries(
-    t.collaborator.areaOptions.map((option) => [option.value, option.label]),
+    ptBR.collaborator.areaOptions.map((option) => [option.value, option.label]),
 );
 
 interface Collaborator {

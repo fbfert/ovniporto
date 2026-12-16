@@ -6,7 +6,7 @@ import { PanelSection } from '@/Components/Panel/PanelSection';
 import { Button } from '@/Components/Ui/Button';
 import { SelectField, TextField } from '@/Components/Ui/Fields';
 import { Display } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.diary;

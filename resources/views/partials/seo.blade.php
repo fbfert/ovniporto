@@ -4,7 +4,16 @@
 <link rel="canonical" href="{{ $seo['canonical'] }}">
 <meta property="og:type" content="{{ $seo['type'] === 'article' ? 'article' : 'website' }}">
 <meta property="og:site_name" content="OVNIPORTO Lages">
-<meta property="og:locale" content="pt_BR">
+<meta property="og:locale" content="{{ $seo['ogLocale'] ?? 'pt_BR' }}">
+@foreach ($seo['alternates'] ?? [] as $alternate)
+@if ($alternate['locale'] !== ($seo['locale'] ?? 'pt-BR'))
+<meta property="og:locale:alternate" content="{{ \App\Domain\Localization\SiteLocale::from($alternate['locale'])->openGraph() }}">
+@endif
+<link rel="alternate" hreflang="{{ $alternate['locale'] }}" href="{{ $alternate['href'] }}">
+@if ($alternate['locale'] === 'pt-BR')
+<link rel="alternate" hreflang="x-default" href="{{ $alternate['href'] }}">
+@endif
+@endforeach
 <meta property="og:title" content="{{ $seo['fullTitle'] }}">
 <meta property="og:description" content="{{ $seo['description'] }}">
 <meta property="og:url" content="{{ $seo['canonical'] }}">

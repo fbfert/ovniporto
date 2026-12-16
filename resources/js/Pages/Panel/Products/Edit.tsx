@@ -7,7 +7,7 @@ import { Button } from '@/Components/Ui/Button';
 import { CheckboxField, SelectField, TextareaField, TextField } from '@/Components/Ui/Fields';
 import { TicketCard } from '@/Components/Ui/TicketCard';
 import { Display } from '@/Components/Ui/Typography';
-import { money, t } from '@/i18n/pt-BR';
+import { money, t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.products;

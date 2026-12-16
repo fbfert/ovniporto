@@ -1,10 +1,10 @@
 import { useId, useState } from 'react';
 import { CameraIcon, CloseIcon } from '@/Components/Icons';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { browserPipeline, discardPhoto, preparePhoto, UnreadablePhotoError, type PhotoPipeline } from '@/lib/photos';
 import { isKept, type DraftUpdate, type ReportDraft } from './draft';
 
-const copy = t.report.photos;
+const copy = lazySection(() => t.report.photos);
 
 /**
  * Up to 3 optional photos. Each one is read for a suggestion, re-encoded

@@ -2,6 +2,7 @@
 
 namespace App\Mail;
 
+use App\Mail\Support\LocalizedMailView;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Mail\Mailable;
@@ -18,7 +19,7 @@ class ConfirmWaitlistMail extends Mailable implements ShouldQueue
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'Confirme: avise-me quando a pista abrir');
+        return new Envelope(subject: __('Confirme: avise-me quando a pista abrir'));
     }
 
     /** Mail apps show their own "unsubscribe": it opens the same confirmation page. */
@@ -29,6 +30,6 @@ class ConfirmWaitlistMail extends Mailable implements ShouldQueue
 
     public function content(): Content
     {
-        return new Content(view: 'mail.waitlist-confirm');
+        return new Content(view: LocalizedMailView::for('mail.waitlist-confirm'));
     }
 }

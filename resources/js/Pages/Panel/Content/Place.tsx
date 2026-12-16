@@ -6,7 +6,7 @@ import { Button } from '@/Components/Ui/Button';
 import { hasConcept, Picture } from '@/Components/Ui/Picture';
 import { SelectField, TextareaField, TextField } from '@/Components/Ui/Fields';
 import { Badge, Display } from '@/Components/Ui/Typography';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import { PanelLayout } from '@/Layouts/PanelLayout';
 
 const copy = t.panel.place;

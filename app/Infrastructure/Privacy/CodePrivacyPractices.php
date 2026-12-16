@@ -6,18 +6,18 @@ use App\Domain\Privacy\Contracts\PrivacyPractices;
 use App\Infrastructure\Identity\GoogleIdentityProvider;
 use App\Infrastructure\Sightings\SightingPhotoUrls;
 
-/** Texts from lang/pt_BR/privacy.php, numbers from the constants and settings that enforce them. */
+/** Texts from lang/{locale}/privacy.php, numbers from the constants and settings that enforce them. */
 final class CodePrivacyPractices implements PrivacyPractices
 {
     public function title(): string
     {
-        return (string) trans('privacy.title', [], 'pt_BR');
+        return (string) trans('privacy.title');
     }
 
     public function all(): array
     {
         /** @var list<string> $lines */
-        $lines = trans('privacy.practices', [], 'pt_BR');
+        $lines = trans('privacy.practices');
         $values = [
             ':minutes' => (string) SightingPhotoUrls::SIGNED_MINUTES,
             ':scopes' => implode(', ', GoogleIdentityProvider::SCOPES),

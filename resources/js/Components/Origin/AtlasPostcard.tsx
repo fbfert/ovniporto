@@ -1,18 +1,20 @@
 import { ConceptImage } from '@/Components/Ui/ConceptImage';
 import { hasConcept, type ConceptSlug } from '@/Components/Ui/Picture';
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 
 /**
  * Cases whose postcard comes from another series: Cachi shares the night star of /origem, and Lages,
  * still a project, shows the concept of the future site (badge "conceito", never "ilustração").
  */
-const SHARED: Record<string, { slug: string; badge: string }> = {
-    cachi: { slug: 'stone-star-night', badge: t.concept.illustration },
-    lages: { slug: 'overview', badge: t.concept.badge },
+const SHARED: Record<string, { slug: string; badge: () => string }> = {
+    cachi: { slug: 'stone-star-night', badge: () => t.concept.illustration },
+    lages: { slug: 'overview', badge: () => t.concept.badge },
 };
 
 function postcardFor(caseSlug: string): { slug: ConceptSlug; badge: string } | null {
-    const { slug, badge } = SHARED[caseSlug] ?? { slug: `atlas-ill-${caseSlug}`, badge: t.concept.illustration };
+    const shared = SHARED[caseSlug];
+    const slug = shared?.slug ?? `atlas-ill-${caseSlug}`;
+    const badge = shared ? shared.badge() : t.concept.illustration;
 
     return hasConcept(slug) ? { slug, badge } : null;
 }

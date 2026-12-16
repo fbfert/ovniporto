@@ -7,10 +7,11 @@ import { Button } from '@/Components/Ui/Button';
 import type { ManifestEntry } from '@/Components/Ui/Picture';
 import { Badge, Display, Eyebrow } from '@/Components/Ui/Typography';
 import manifest from '@/data/concept.json';
-import { t } from '@/i18n/pt-BR';
+import { lazySection, t } from '@/i18n';
 import { PublicLayout } from '@/Layouts/PublicLayout';
+import { localizePath } from '@/i18n/paths';
 
-const copy = t.origin.relatoPage;
+const copy = lazySection(() => t.origin.relatoPage);
 
 /**
  * The short paragraphs ("Nada.", "Altas.", "Magras.") arrive marked as beats by the server and are
@@ -115,15 +116,15 @@ export default function Relato({ relatoHtml }: { relatoHtml: string | null }) {
                     </p>
                     <p className="max-w-[48ch] leading-relaxed text-moonlight/75">{copy.endBody}</p>
                     <div className="mt-4 flex flex-wrap items-center justify-center gap-5">
-                        <Button href="/relatar" size="lg">
+                        <Button href={localizePath('/relatar')} size="lg">
                             {copy.report}
                         </Button>
-                        <Button href="/origem/cachi" variant="ghost" tone="dark">
+                        <Button href={localizePath('/origem/cachi')} variant="ghost" tone="dark">
                             {copy.toCachi}
                         </Button>
                     </div>
                     <Link
-                        href="/origem"
+                        href={localizePath('/origem')}
                         className="inline-flex min-h-11 items-center px-3 font-semibold text-moonlight/80 underline underline-offset-4 hover:text-beam-glow"
                     >
                         {copy.toOrigin}

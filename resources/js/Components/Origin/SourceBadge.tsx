@@ -1,4 +1,4 @@
-import { t } from '@/i18n/pt-BR';
+import { t } from '@/i18n';
 import type { GradeMeaning, SourceKindLabel } from '@/types/origin';
 
 /** Colour helps, words decide: each kind has its tint, and its name is always written. */
