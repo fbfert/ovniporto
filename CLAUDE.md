@@ -34,7 +34,9 @@ Nenhuma arrecadação de dinheiro para a obra antes de existir orçamento: /apoi
 
 ## Código
 - Código, comentários, nomes de variáveis, funções, classes, commits e migrations em INGLÊS.
-- Textos de interface em português do Brasil, centralizados em resources/js/i18n/pt-BR.ts.
+- Textos de interface centralizados em resources/js/i18n/: pt-BR.ts é a fonte; es.ts (espanhol neutro) e en.ts (inglês americano) têm exatamente as mesmas chaves, exceto o painel, que é só em português. Texto novo entra nos três arquivos no mesmo commit, seguindo docs/i18n-glossary.md.
+- Idiomas do site público: português na raiz, espanhol em /es e inglês em /en, com caminhos traduzidos em resources/js/i18n/paths.json. Link público interno passa por localizePath(); rota pública nova entra no LocalizedRoutes::group e na tabela de caminhos. Carrinho, checkout, pedidos, devoluções e painel ficam só em português.
+- Conteúdo editável traduzível: as traduções vivem na tabela translations (tela /painel/traducoes); campo novo exibido ao público entra em TranslatableSubject. Mensagens de validação e toasts em português ganham versão em lang/es.json e lang/en.json; e-mail novo de membro ganha as views mail/es e mail/en.
 - Clean Code: funções pequenas, nomes claros, sem duplicação. Sem "any" no TypeScript.
 - Componentes React em resources/js/Components/<Area>/<Name>.tsx, páginas em resources/js/Pages/.
 - Commits em inglês, imperativo, curtos: "Add sighting submission wizard".
