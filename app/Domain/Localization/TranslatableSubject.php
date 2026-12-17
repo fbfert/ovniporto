@@ -30,7 +30,7 @@ enum TranslatableSubject: string
             self::SitePhoto => ['alt', 'caption'],
             self::ConstructionPost => ['title', 'excerpt', 'body', 'cover_alt'],
             self::RegionPartner => ['short_description'],
-            self::Product => ['name', 'short_description', 'description'],
+            self::Product => ['name', 'short_description', 'description', 'label'],
             self::ProductVariant => ['name'],
             self::ProductImage => ['alt'],
         };

@@ -1661,6 +1661,7 @@ export const ptBR = {
                 excerpt: 'Resumo',
                 cover_alt: 'Texto alternativo da capa',
                 short_description: 'Descrição curta',
+                label: 'Etiqueta do card',
             },
             save: 'Salvar tradução',
         },

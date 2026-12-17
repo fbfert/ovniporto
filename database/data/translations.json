@@ -582,5 +582,45 @@
         "source": "Único",
         "es": "Único",
         "en": "One size"
+    },
+    {
+        "subject": "product",
+        "key": "kit-5-adesivos-ovniporto-10x10cm",
+        "field": "name",
+        "source": "Kit 5 adesivos OVNIPORTO 10x10cm",
+        "es": "Kit de 5 stickers OVNIPORTO 10x10 cm",
+        "en": "OVNIPORTO 5-sticker kit, 10x10 cm"
+    },
+    {
+        "subject": "product",
+        "key": "kit-5-adesivos-ovniporto-10x10cm",
+        "field": "short_description",
+        "source": "Kit 5 adesivos",
+        "es": "Kit de 5 stickers",
+        "en": "5-sticker kit"
+    },
+    {
+        "subject": "product",
+        "key": "kit-5-adesivos-ovniporto-10x10cm",
+        "field": "description",
+        "source": "Receba em casa 5 adesivos 10x10 cm do OVNIPORTO. Parte do valor será utilizado na execução do projeto da pista de pouso.",
+        "es": "Recibe en casa 5 stickers del OVNIPORTO de 10x10 cm. Parte del valor se destinará a la ejecución del proyecto de la pista de aterrizaje.",
+        "en": "Get 5 OVNIPORTO stickers, 10x10 cm, delivered to your door. Part of the price goes toward building the landing strip project."
+    },
+    {
+        "subject": "product",
+        "key": "kit-5-adesivos-ovniporto-10x10cm",
+        "field": "label",
+        "source": "ADESIVOS",
+        "es": "STICKERS",
+        "en": "STICKERS"
+    },
+    {
+        "subject": "product_image",
+        "key": "products/270290c0-da68-4128-b2a2-96be6d6262b1.webp",
+        "field": "alt",
+        "source": "adesivo",
+        "es": "sticker del OVNIPORTO",
+        "en": "OVNIPORTO sticker"
     }
 ]

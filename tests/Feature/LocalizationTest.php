@@ -17,6 +17,7 @@ use App\Models\ContentBlock;
 use App\Models\Faq;
 use App\Models\Member;
 use App\Models\PlaceSpace;
+use App\Models\Product;
 use App\Models\Sighting;
 use App\Models\Translation;
 use Illuminate\Support\Facades\Mail;
@@ -189,3 +190,11 @@ it('writes every member e-mail in the language of the member', function (string 
             ->and($translated[1])->not->toBe($portuguese[1], $mail::class.': body');
     }
 })->with(['es', 'en']);
+
+it('translates the product label shown on the store card', function () {
+    $product = Product::query()->create(['name' => 'Kit 5 adesivos', 'slug' => 'kit-teste', 'description' => 'Cinco adesivos.', 'short_description' => 'Kit', 'price_cents' => 3000, 'kind' => 'stock', 'production_days' => 0, 'weight_grams' => 50, 'is_active' => true, 'label' => 'ADESIVOS', 'sort_order' => 1]);
+    Translation::query()->create(['subject_type' => 'product', 'subject_id' => $product->id, 'field' => 'label', 'locale' => 'en', 'value' => 'STICKERS', 'source_hash' => sha1('ADESIVOS')]);
+
+    $this->get('/en/store')->assertInertia(fn (Assert $p) => $p->where('products', fn ($products) => collect($products)->firstWhere('slug', 'kit-teste')['label'] === 'STICKERS'));
+    $this->get('/loja')->assertInertia(fn (Assert $p) => $p->where('products', fn ($products) => collect($products)->firstWhere('slug', 'kit-teste')['label'] === 'ADESIVOS'));
+});
